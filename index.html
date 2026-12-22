@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a0a10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Mi panel deportivo</title>
+<style>
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-400.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(fonts/barlow-500.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-600.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-500.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-600.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-700.woff2) format('woff2')}
+/* Layout idea: tablero oscuro de app deportiva. Cabecera fija con fecha, pestañas por deporte, tarjetas con hora grande a la izquierda. */
+:root {
+  --bg: #1a0a10;
+  --surface: #27111a;
+  --surface2: #331824;
+  --line: #4a2433;
+  --text: #f6ecef;
+  --muted: #c4a3ae;
+  --accent: #ffb020;
+  --good: #34d399;
+  --bad: #f87171;
+  --info: #60a5fa;
+  --display: 'Barlow Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --body: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  --c-nba: #ff8a3d;
+  --c-fut: #38bdf8;
+  --c-ten: #d4e157;
+  --c-mot: #fb7185;
+  --c-rug: #a78bfa;
+  --c-mlb: #2dd4bf;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { isolation: isolate; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+}
+
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.045;background-repeat:repeat;background-size:150px 150px;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 18%,transparent 45%,transparent 70%,#000 100%);mask-image:linear-gradient(to bottom,#000 0,#000 18%,transparent 45%,transparent 70%,#000 100%)}
+body[data-view=motor]::before{background-size:60px 60px}
+body[data-view=nba]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2260%22%20r%3D%2238%22/%3E%3Cpath%20d%3D%22M22%2060h76M60%2022v76M32%2032c18%2014%2018%2042%200%2056M88%2032c-18%2014-18%2042%200%2056%22/%3E%3C/svg%3E")}
+body[data-view=liga]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2260%22%20r%3D%2238%22/%3E%3Cpath%20d%3D%22M22%2060h76M60%2022v76M32%2032c18%2014%2018%2042%200%2056M88%2032c-18%2014-18%2042%200%2056%22/%3E%3C/svg%3E")}
+body[data-view=futbol]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2260%22%20r%3D%2238%22/%3E%3Cpath%20d%3D%22M60%2042l16%2012-6%2019H50l-6-19zM60%2042V22M76%2054l20-6M70%2073l12%2016M50%2073L38%2089M44%2054l-20-6%22/%3E%3C/svg%3E")}
+body[data-view=tenis]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2260%22%20r%3D%2238%22/%3E%3Cpath%20d%3D%22M26%2036c20%2014%2020%2034%200%2048M94%2036c-20%2014-20%2034%200%2048%22/%3E%3C/svg%3E")}
+body[data-view=motor]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Cpath%20d%3D%22M0%200h20v20H0zM40%200h20v20H40zM20%2020h20v20H20zM60%2020h20v20H60zM0%2040h20v20H0zM40%2040h20v20H40z%22/%3E%3C/svg%3E")}
+body[data-view=rugby]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2260%22%20rx%3D%2246%22%20ry%3D%2226%22%20transform%3D%22rotate%28-35%2060%2060%29%22/%3E%3Cpath%20d%3D%22M44%2076l32-32M52%2080l8-8M68%2048l8-8M56%2064l8-8%22%20/%3E%3C/svg%3E")}
+body[data-view=manana]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2260%22%20r%3D%2238%22/%3E%3Cpath%20d%3D%22M22%2060h76M60%2022v76%22/%3E%3C/svg%3E")}
+body[data-view=hoy]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.5%22%3E%3Cpath%20d%3D%22M10%20100h100M10%20100V60h100v40M10%2080h100M60%2060v40%22/%3E%3C/svg%3E")}
+a { color: var(--info); }
+header.top {
+  padding: 18px 16px 10px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.eyebrow { font-family: var(--display); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-size: 14px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 38px; line-height: 1.05; margin: 2px 0 6px; text-wrap: balance; }
+.stamp { color: var(--muted); font-size: 14px; }
+nav.tabs {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+nav.tabs .row {
+  max-width: 760px; margin: 0 auto;
+  display: flex; gap: 6px; overflow-x: auto;
+  padding: 8px 16px;
+  scrollbar-width: none;
+}
+nav.tabs .row::-webkit-scrollbar { display: none; }
+nav.tabs button {
+  flex: 0 0 auto;
+  font-family: var(--display); font-weight: 600; font-size: 18px; letter-spacing: .03em;
+  color: var(--muted); background: transparent;
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 14px; cursor: pointer;
+}
+nav.tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #1a1200; }
+nav.tabs button:hover { color: var(--text); }
+nav.tabs button[aria-selected="true"]:hover { color: #1a1200; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--info); outline-offset: 2px; }
+main { max-width: 760px; margin: 0 auto; padding: 14px 16px 48px; display: flex; flex-direction: column; gap: 18px; }
+section { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 24px; margin: 0; letter-spacing: .02em; text-wrap: balance; }
+h2 small { font-weight: 500; color: var(--muted); font-size: 16px; margin-left: 6px; letter-spacing: 0; }
+p.note { color: var(--muted); font-size: 14px; margin: 0; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+/* Tarjeta de evento */
+.ev {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  padding: 12px; position: relative; overflow: hidden;
+}
+.ev::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--stripe, var(--line)); }
+.ev.nba { --stripe: var(--c-nba); } .ev.fut { --stripe: var(--c-fut); } .ev.ten { --stripe: var(--c-ten); }
+.ev.mot { --stripe: var(--c-mot); } .ev.rug { --stripe: var(--c-rug); } .ev.mlb { --stripe: var(--c-mlb); }
+.ev.done { background: transparent; }
+.time { font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; padding-left: 4px; }
+.time small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 4px; letter-spacing: .04em; }
+.body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tag { font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--stripe, var(--muted)); }
+.title { font-family: var(--display); font-weight: 600; font-size: 22px; line-height: 1.15; text-wrap: balance; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 12.5px; font-weight: 500; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--text); background: var(--surface2); white-space: nowrap; }
+.chip.espn { border-color: #2b5da8; color: #a9c8ff; background: #10244a; }
+.chip.lp { border-color: #4a3f86; color: #cfc6ff; background: #1c1840; }
+.chip.f1 { border-color: #8a2b3d; color: #ffc0cb; background: #3a1119; }
+.chip.unk { border-style: dashed; color: var(--muted); background: transparent; }
+.chip.night { border-color: #5d4a12; color: #ffd98a; background: #2a2208; }
+.chip.live { border-color: #8a2b3d; color: #ffb3c0; background: #3a1119; }
+.chip.win { border-color: #1d6b50; color: #8ff0c8; background: #0d2b22; }
+.chip.loss { border-color: #7a2c2c; color: #ffb4b4; background: #301212; }
+.star { color: var(--accent); font-size: 16px; line-height: 1; }
+.countdown { font-size: 13px; color: var(--muted); }
+
+/* NBA */
+.game { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--c-nba); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.game .head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.game .head .time { padding-left: 0; font-size: 28px; }
+.team { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.badge { flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 16px; letter-spacing: .02em; background: var(--surface2); border: 1px solid var(--line); color: var(--muted); }
+.team.mine .badge { color: var(--text); border-color: var(--c-nba); }
+.team .nm { font-family: var(--display); font-weight: 600; font-size: 21px; line-height: 1.1; min-width: 0; }
+.team .nm small { display: block; font-family: var(--body); font-weight: 400; font-size: 12.5px; color: var(--muted); }
+.team .grow { flex: 1 1 auto; min-width: 0; }
+.dots { display: inline-flex; gap: 5px; align-items: center; }
+.dot { width: 13px; height: 13px; border-radius: 50%; display: inline-block; }
+.dot.w { background: var(--good); }
+.dot.l { background: var(--bad); }
+.wp { display: flex; flex-direction: column; gap: 4px; }
+.wp .bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: var(--line); }
+.wp .bar i { display: block; height: 100%; }
+.wp .bar i:first-child { background: var(--info); }
+.wp .bar i:last-child { background: #3a4a6b; }
+.wp .lbl { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+.callout { border: 1px solid #5d4a12; background: #1d1807; border-radius: 12px; padding: 12px; font-size: 14.5px; display: flex; flex-direction: column; gap: 4px; }
+.callout b { font-family: var(--display); font-size: 17px; letter-spacing: .03em; color: #ffd98a; font-weight: 600; }
+.panel { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px; font-size: 14.5px; display: flex; flex-direction: column; gap: 6px; }
+
+/* Tablas de liga */
+.tbl { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.tr { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 9px 12px; border-top: 1px solid var(--line); font-size: 15px; }
+.tr:first-child { border-top: 0; }
+.tr.mine { background: var(--surface2); }
+.tr .t { font-family: var(--display); font-weight: 700; font-size: 20px; font-variant-numeric: tabular-nums; }
+.tr .m { min-width: 0; }
+.tr .m b { font-family: var(--display); font-weight: 600; font-size: 18px; }
+.tr .r { text-align: right; font-size: 12.5px; color: var(--muted); }
+
+/* Marcadores en vivo / tenis */
+.score { font-variant-numeric: tabular-nums; font-weight: 600; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: var(--surface); font-size: 14px; display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 200px; }
+.pill b { font-family: var(--display); font-size: 18px; font-weight: 600; }
+.pill span { color: var(--muted); font-size: 13px; }
+footer { max-width: 760px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 12.5px; }
+@media (min-width: 560px) { h1 { font-size: 46px; } }
+@media (prefers-reduced-motion: no-preference) { nav.tabs button { transition: background .15s, color .15s; } }
+
+.score { margin-left: auto; font-family: var(--display); font-weight: 700; font-size: 26px; font-variant-numeric: tabular-nums; padding-left: 8px; }
+.score.lose { color: var(--muted); font-weight: 500; }
+.banner { border: 1px solid #8a2b3d; background: #3a1119; border-radius: 12px; padding: 10px 12px; font-size: 14px; margin-bottom: 12px; }
+.banner b { font-family: var(--display); font-size: 16px; color: #ffb3c0; }
+.stamp-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#refresh { flex: 0 0 auto; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: 600 16px var(--display); letter-spacing: .03em; cursor: pointer; }
+#refresh:disabled { color: var(--muted); }
+#status { color: #ffd98a; font-size: 14px; }
+#status:empty { display: none; }
+header.top { padding-top: calc(18px + env(safe-area-inset-top)); }
+nav.tabs { padding-top: env(safe-area-inset-top); }
+nav.tabs button { min-height: 44px; }
+nav.tabs .row { flex-wrap: nowrap; }
+.ev { grid-template-columns: 74px minmax(0, 1fr); }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="eyebrow" id="eyebrow"></div>
+  <h1>Mi panel deportivo</h1>
+  <div class="stamp-row"><div class="stamp" id="stamp"></div><button type="button" id="refresh">Actualizar</button></div>
+  <div id="status" role="status"></div>
+</header>
+<nav class="tabs" aria-label="Secciones">
+  <div class="row" role="tablist" id="tabs"></div>
+</nav>
+<main id="view" aria-live="polite"></main>
+<footer>
+  Se actualiza solo todos los días. Fuentes: feed de datos deportivos y medios de Argentina. "Canal sin confirmar" = no pude verificarlo para Argentina.
+</footer>
+<script type="application/json" id="snap">{"dateLabel": "Martes 22 de diciembre de 2026", "hoy": {"events": [], "note": "Martes solo de NBA: no hay partidos confirmados de fútbol, tenis, motor ni rugby para lo que seguís (no se pudo verificar fuente oficial de cada calendario para hoy).", "off": [{"b": "Real Madrid", "s": "Parón invernal. Próximo: domingo 3 de enero vs Getafe, 12:15 (canal sin confirmar)."}, {"b": "Como", "s": "Sin partido hoy. Próximo: domingo 3 de enero vs Lecce, 11:00 (canal sin confirmar)."}, {"b": "River", "s": "Campeón del Trofeo de Campeones. Supercopas ante Boca sin fecha confirmada."}, {"b": "Deportivo Morón", "s": "Eliminado del Reducido. Sin próximos partidos conocidos."}, {"b": "Tenis", "s": "Receso de temporada: sin partidos confirmados del top-10 ni de argentinos hoy."}, {"b": "Colapinto y Duerksen", "s": "Temporada cerrada."}, {"b": "Los Pumas y Pumas 7s", "s": "Sin partidos. Pumas 7s: próxima etapa en Singapur, 30 y 31 de enero."}, {"b": "Dodgers y Phillies", "s": "Temporada baja de MLB."}]}, "nba": {"callout": {"b": "Lakers suman 5 seguidas y Heat 13 de local", "s": "Lakers 109-108 a Pacers (39 de Doncic) y Heat 128-122 a Bulls. Spurs 118-103 a Bucks sin Wembanyama. Sixers cayeron 96-107 en Charlotte y Wolves 113-119 ante Suns."}, "form": {}, "note": "Martes con 4 partidos en el día argentino. Pacers 108-109 Lakers (00:00) y Nuggets 126-88 Clippers (00:30) ya terminaron. Quedan Raptors en Wizards (21:00) y Pistons en Thunder (22:00). Pistons en Thunder sale además por NBC/Peacock en EE.UU. (no lo tenés); acá va por League Pass. Mavericks en Warriors es a las 00:30 del miércoles 23 (League Pass). Forma de los últimos 5 no disponible.", "stand": {"Este": [{"c": "BOS", "l": 8, "w": 21}, {"c": "MIA", "l": 9, "w": 20}, {"c": "PHI", "l": 10, "w": 19}, {"c": "ATL", "l": 11, "w": 17}, {"c": "DET", "l": 12, "w": 16}, {"c": "ORL", "l": 13, "w": 15}, {"c": "NYK", "l": 14, "w": 15}, {"c": "CLE", "l": 17, "w": 13}, {"c": "TOR", "l": 16, "w": 12}, {"c": "CHI", "l": 17, "w": 12}, {"c": "IND", "l": 17, "w": 12}, {"c": "BKN", "l": 18, "w": 11}, {"c": "CHA", "l": 18, "w": 10}, {"c": "WAS", "l": 19, "w": 10}, {"c": "MIL", "l": 26, "w": 5}], "Oeste": [{"c": "SAS", "l": 6, "w": 25}, {"c": "LAL", "l": 6, "w": 23}, {"c": "HOU", "l": 8, "w": 21}, {"c": "MIN", "l": 10, "w": 20}, {"c": "MEM", "l": 11, "w": 20}, {"c": "DAL", "l": 11, "w": 16}, {"c": "POR", "l": 12, "w": 17}, {"c": "DEN", "l": 12, "w": 15}, {"c": "OKC", "l": 13, "w": 15}, {"c": "GSW", "l": 13, "w": 15}, {"c": "PHX", "l": 14, "w": 15}, {"c": "NOP", "l": 23, "w": 8}, {"c": "UTA", "l": 23, "w": 7}, {"c": "LAC", "l": 23, "w": 5}, {"c": "SAC", "l": 24, "w": 4}]}, "today": [{"a": "IND", "ch": "lp", "h": "LAL", "sc": {"a": 108, "h": 109}, "st": "final", "t": "2026-12-22T00:00:00-03:00"}, {"a": "DEN", "ch": "lp", "h": "LAC", "sc": {"a": 126, "h": 88}, "st": "final", "t": "2026-12-22T00:30:00-03:00"}, {"a": "TOR", "ch": "lp", "h": "WAS", "st": "sched", "t": "2026-12-22T21:00:00-03:00"}, {"a": "DET", "ch": "lp", "h": "OKC", "st": "sched", "t": "2026-12-22T22:00:00-03:00"}], "tomorrow": [{"a": "DAL", "ch": "lp", "h": "GSW", "st": "sched", "t": "2026-12-23T00:30:00-03:00"}, {"a": "DET", "ch": "lp", "h": "ATL", "st": "sched", "t": "2026-12-23T21:00:00-03:00"}, {"a": "CHA", "ch": "lp", "h": "ORL", "st": "sched", "t": "2026-12-23T21:00:00-03:00"}, {"a": "CLE", "ch": "lp", "h": "WAS", "st": "sched", "t": "2026-12-23T21:00:00-03:00"}, {"a": "POR", "ch": "lp", "h": "BOS", "st": "sched", "t": "2026-12-23T21:30:00-03:00"}, {"a": "SAS", "ch": "lp", "h": "BKN", "st": "sched", "t": "2026-12-23T21:30:00-03:00"}, {"a": "CHI", "ch": "lp", "h": "MIA", "st": "sched", "t": "2026-12-23T21:30:00-03:00"}, {"a": "UTA", "ch": "lp", "h": "NYK", "st": "sched", "t": "2026-12-23T21:30:00-03:00"}, {"a": "HOU", "ch": "lp", "h": "PHI", "st": "sched", "t": "2026-12-23T21:30:00-03:00"}, {"a": "TOR", "ch": "lp", "h": "MEM", "st": "sched", "t": "2026-12-23T22:00:00-03:00"}, {"a": "MIN", "ch": "lp", "h": "MIL", "st": "sched", "t": "2026-12-23T22:00:00-03:00"}, {"a": "OKC", "ch": "lp", "h": "NOP", "st": "sched", "t": "2026-12-23T22:00:00-03:00"}, {"a": "IND", "ch": "lp", "h": "PHX", "st": "sched", "t": "2026-12-23T23:00:00-03:00"}], "yesterday": [{"c": "PHI", "r": "L", "x": "96-107 en Hornets"}, {"c": "CLE", "r": "W", "x": "107-100 vs Knicks"}, {"c": "MIA", "r": "W", "x": "128-122 vs Bulls"}, {"c": "MIN", "r": "L", "x": "113-119 vs Suns"}, {"c": "SAS", "r": "W", "x": "118-103 vs Bucks"}]}, "stamp": "", "tabs": {"futbol": [{"h": "Real Madrid", "items": [{"b": "Próximo: Real Madrid vs Getafe", "k": "panel", "s": "Domingo 3 de enero, 12:15, LaLiga. Canal sin confirmar. En Copa del Rey ya clasificó a octavos; rival y fecha sin confirmar."}, {"chips": [{"k": "espn", "x": "Disney+ Premium"}], "dur": 120, "k": "ev", "res": "0-3", "resk": "win", "sport": "fut", "st": "final", "sub": "Doblete de Mbappé y gol de Bellingham. 2° con 43 puntos, a 8 del Barcelona.", "t": "2026-12-20T17:00:00-03:00", "tag": "LaLiga · domingo 20", "title": "Deportivo La Coruña vs Real Madrid"}]}, {"h": "River", "items": [{"b": "Sin partidos hasta 2027", "k": "panel", "s": "Supercopa Argentina y Supercopa Internacional ante Boca: sin fecha confirmada."}, {"chips": [{"k": "espn", "x": "ESPN Premium / TNT Sports"}], "dur": 135, "k": "ev", "res": "0-4", "resk": "win", "sport": "fut", "st": "final", "sub": "River campeón con goles de Driussi, Almada, Montiel y Correa.", "t": "2026-12-19T19:30:00-03:00", "tag": "Trofeo de Campeones · sábado 19", "title": "Belgrano vs River"}]}, {"h": "Como", "items": [{"b": "Próximo: Como vs Lecce", "k": "panel", "s": "Domingo 3 de enero, 11:00, Serie A. Canal sin confirmar."}, {"chips": [{"k": "unk", "x": "Canal sin confirmar"}], "dur": 120, "k": "ev", "res": "1-1", "sport": "fut", "st": "final", "sub": "Pulisic abrió y Nico Paz empató.", "t": "2026-12-19T14:00:00-03:00", "tag": "Serie A · sábado 19", "title": "Milan vs Como"}]}, {"h": "Deportivo Morón", "items": [{"b": "Eliminado del Reducido", "k": "panel", "s": "Sin próximos partidos conocidos."}]}], "manana": {"label": "miércoles 23", "note": "Horarios NBA del miércoles 23 según calendario de la liga (a las 00:00 del jueves 24 arrancan Nuggets en Lakers y 00:30 Warriors en Clippers). Sin eventos de fútbol, tenis o motor confirmados.", "rows": [{"right": "League Pass", "t": "00:30", "what": "Mavericks en Warriors", "who": "NBA"}, {"right": "League Pass", "t": "21:00", "what": "Pistons en Hawks", "who": "NBA"}, {"right": "League Pass", "t": "21:00", "what": "Hornets en Magic", "who": "NBA"}, {"right": "League Pass", "t": "21:00", "what": "Cavaliers en Wizards", "who": "NBA"}, {"right": "League Pass", "t": "21:30", "what": "Trail Blazers en Celtics", "who": "NBA"}, {"right": "League Pass", "t": "21:30", "what": "Spurs en Nets", "who": "NBA"}, {"right": "League Pass", "t": "21:30", "what": "Bulls en Heat", "who": "NBA"}, {"right": "League Pass", "t": "21:30", "what": "Jazz en Knicks", "who": "NBA"}, {"right": "League Pass", "t": "21:30", "what": "Rockets en 76ers", "who": "NBA"}, {"right": "League Pass", "t": "22:00", "what": "Raptors en Grizzlies", "who": "NBA"}, {"right": "League Pass", "t": "22:00", "what": "Timberwolves en Bucks", "who": "NBA"}, {"right": "League Pass", "t": "22:00", "what": "Thunder en Pelicans", "who": "NBA"}, {"right": "League Pass", "t": "23:00", "what": "Pacers en Suns", "who": "NBA"}]}, "motor": [{"h": "Temporada cerrada", "items": [{"b": "Colapinto", "k": "panel", "s": "Cerró 2026 en el puesto 12 con 35 puntos."}, {"b": "Duerksen", "k": "panel", "s": "Cerró los tests de F2 en Yas Marina con Hitech. Sin actividad."}]}], "rugby": [{"h": "Pumas 7s", "items": [{"b": "Campeones en Ciudad del Cabo", "k": "panel", "s": "Final: Argentina 24-17 Sudáfrica. Próxima etapa: Singapur, 30 y 31 de enero."}]}, {"h": "Los Pumas", "items": [{"b": "Sin partidos", "k": "panel", "s": "No hay partidos conocidos del seleccionado de XV para lo que queda del año."}]}, {"h": "MLB", "items": [{"b": "Temporada baja", "k": "panel", "s": "Dodgers y Phillies no tienen partidos."}]}], "tenis": [{"h": "Hoy", "items": [{"b": "Receso de temporada", "k": "panel", "s": "Sin partidos confirmados del top-10 ATP ni de argentinos hoy. Los torneos de la gira de Oceanía arrancan a fin de año."}]}, {"h": "Lo último", "items": [{"b": "Domingo 20", "k": "panel", "s": "Roca Batalla ganó el Challenger de Blumenau (4-6 6-3 6-3 a Kicker) y Ficovich fue campeón en La Paz II."}]}]}, "updated": "2026-12-22T08:55:00-03:00", "v": 1}</script>
+<script>
+/* ---------- Datos fijos ---------- */
+var TEAMS = {
+  ATL:'Atlanta Hawks', BKN:'Brooklyn Nets', BOS:'Boston Celtics', CHA:'Charlotte Hornets', CHI:'Chicago Bulls',
+  CLE:'Cleveland Cavaliers', DEN:'Denver Nuggets', DET:'Detroit Pistons', GSW:'Golden State Warriors',
+  HOU:'Houston Rockets', IND:'Indiana Pacers', LAC:'LA Clippers', LAL:'Los Angeles Lakers', MEM:'Memphis Grizzlies',
+  MIA:'Miami Heat', MIL:'Milwaukee Bucks', MIN:'Minnesota Timberwolves', NOP:'New Orleans Pelicans', NYK:'New York Knicks',
+  OKC:'Oklahoma City Thunder', ORL:'Orlando Magic', PHI:'Philadelphia 76ers', PHX:'Phoenix Suns', POR:'Portland Trail Blazers',
+  SAC:'Sacramento Kings', DAL:'Dallas Mavericks', SAS:'San Antonio Spurs', TOR:'Toronto Raptors', UTA:'Utah Jazz', WAS:'Washington Wizards'
+};
+var NICK = {
+  ATL:'Hawks', BKN:'Nets', BOS:'Celtics', CHA:'Hornets', CHI:'Bulls', CLE:'Cavaliers', DEN:'Nuggets', DET:'Pistons',
+  GSW:'Warriors', HOU:'Rockets', IND:'Pacers', LAC:'Clippers', LAL:'Lakers', MEM:'Grizzlies', MIA:'Heat', MIL:'Bucks',
+  MIN:'Timberwolves', NOP:'Pelicans', NYK:'Knicks', OKC:'Thunder', ORL:'Magic', PHI:'76ers', PHX:'Suns', POR:'Trail Blazers',
+  SAC:'Kings', DAL:'Mavericks', SAS:'Spurs', TOR:'Raptors', UTA:'Jazz', WAS:'Wizards'
+};
+var MINE = ['BOS','PHI','CLE','DET','MIA','MIN','OKC','GSW','LAL','SAS'];
+var FAV = ['GSW','MIA'];
+var CHAN = {
+  lp:['lp','League Pass'],
+  ntv:['lp','League Pass · también NBA TV'],
+  tv:['espn','League Pass · también TNT Sports / HBO Max'],
+  espn:['espn','League Pass · también ESPN / Disney+'],
+  unk:['lp','League Pass']
+};
+var LEGEND = '<div class="legend"><span><i class="dot w"></i> ganó</span><span><i class="dot l"></i> perdió</span><span>Últimos 5, el más reciente a la derecha</span></div>';
+
+/* ---------- Datos del día (vienen de la base; si no hay, usa la copia embebida) ---------- */
+var D = JSON.parse(document.getElementById('snap').textContent);
+
+/* ---------- Utilidades ---------- */
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c];
+  });
+}
+function hhmm(t) { t = String(t || ''); return t.length > 5 ? t.slice(11, 16) : t; }
+function isMine(code) { return MINE.indexOf(code) >= 0; }
+function isFav(code) { return FAV.indexOf(code) >= 0; }
+function nick(code) { return NICK[code] || code; }
+function lateNight(iso) { return hhmm(iso) >= '21:30'; }
+function dots(arr) {
+  var words = { W: 'victoria', L: 'derrota' };
+  var label = 'Últimos 5, de más viejo a más reciente: ' + arr.map(function (x) { return words[x]; }).join(', ');
+  return '<span class="dots" role="img" aria-label="' + esc(label) + '">' +
+    arr.map(function (x) { return '<i class="dot ' + (x === 'W' ? 'w' : 'l') + '"></i>'; }).join('') + '</span>';
+}
+function chip(kind, text) { return '<span class="chip ' + esc(kind) + '">' + esc(text) + '</span>'; }
+function chipsFrom(arr) { return (arr || []).map(function (c) { return chip(c.k || '', c.x || ''); }); }
+function countdownSpan(iso, dur) {
+  return '<span class="countdown" data-t="' + esc(iso) + '" data-dur="' + (dur || 150) + '"></span>';
+}
+function updateCountdowns() {
+  var now = Date.now();
+  var els = document.querySelectorAll('.countdown[data-t]');
+  for (var i = 0; i < els.length; i++) {
+    var el = els[i];
+    var start = Date.parse(el.getAttribute('data-t'));
+    var dur = parseInt(el.getAttribute('data-dur'), 10) * 60000;
+    var diff = start - now, txt;
+    if (diff > 0) {
+      var m = Math.round(diff / 60000);
+      var d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), mm = m % 60;
+      txt = 'empieza en ' + (d ? d + ' d ' : '') + (h ? h + ' h ' : '') + mm + ' min';
+    } else if (now < start + dur) {
+      txt = 'en juego (estimado)';
+    } else {
+      txt = 'ya terminó; el resultado aparece en la próxima actualización';
+    }
+    el.textContent = txt;
+  }
+}
+function chanChip(g) { var c = CHAN[g.ch] || CHAN.lp; return chip(c[0], c[1]); }
+function chanText(g) { return (CHAN[g.ch] || CHAN.lp)[1]; }
+function vsTitle(g) { return nick(g.a) + ' vs ' + nick(g.h); }
+function fullVs(g) { return TEAMS[g.a] + ' vs ' + TEAMS[g.h] + ' (local)'; }
+function wonOfLast5(code) {
+  var f = (D.nba.form || {})[code];
+  if (!f) return null;
+  return f.filter(function (x) { return x === 'W'; }).length;
+}
+function formSub(g) {
+  var parts = [];
+  [g.a, g.h].forEach(function (c) {
+    if (isMine(c)) {
+      var w = wonOfLast5(c);
+      if (w !== null) parts.push(nick(c) + ' ganó ' + w + ' de los últimos 5.');
+    }
+  });
+  if (g.wp && g.st !== 'final') {
+    var fa = g.wp.a >= g.wp.h;
+    parts.push('Favorito según el feed: ' + nick(fa ? g.a : g.h) + ' (' + Math.round(fa ? g.wp.a : g.wp.h) + '%).');
+  }
+  return parts.join(' ');
+}
+function scoreLine(g) {
+  return nick(g.a) + ' ' + g.sc.a + ' - ' + g.sc.h + ' ' + nick(g.h);
+}
+function staleBanner() {
+  var t = Date.parse(D.updated || '');
+  if (!t || Date.now() - t < 20 * 3600000) return '';
+  return '<div class="banner"><b>Datos de un día anterior</b><br>La actualización automática de hoy todavía no llegó. Lo que ves es de ' + esc(D.dateLabel || '') + '.</div>';
+}
+function updatedLabel() {
+  var t = Date.parse(D.updated || '');
+  if (!t) return D.stamp || '';
+  var f = new Intl.DateTimeFormat('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', weekday: 'long', hour: '2-digit', minute: '2-digit', hour12: false });
+  return 'Hora de Argentina (UTC−3). Actualizado: ' + f.format(new Date(t)).replace(',', '') + '.';
+}
+
+/* ---------- Componentes ---------- */
+function evCard(o) {
+  var done = o.st === 'final';
+  var cls = 'ev ' + o.sport + (done ? ' done' : '');
+  var chips = (o.chips || []).join('');
+  var cd = o.t && !done ? countdownSpan(o.t, o.dur) : '';
+  return '<article class="' + cls + '">' +
+    '<div class="time">' + esc(hhmm(o.t)) + '<small>hs</small></div>' +
+    '<div class="body">' +
+      '<div class="tag">' + esc(o.tag) + '</div>' +
+      '<div class="title">' + esc(o.title) + '</div>' +
+      (o.sub ? '<div class="sub">' + esc(o.sub) + '</div>' : '') +
+      (chips ? '<div class="chips">' + chips + '</div>' : '') +
+      cd +
+    '</div></article>';
+}
+function evFromData(e) {
+  var chips = chipsFrom(e.chips);
+  if (e.st === 'final' && e.res) chips.unshift(chip(e.resk || '', e.res));
+  if (e.st === 'live') chips.unshift(chip('live', 'En juego'));
+  return evCard({ sport:e.sport, t:e.t, dur:e.dur, st:e.st, tag:e.tag, title:e.title, sub:e.sub, chips:chips });
+}
+function teamRow(code, showForm, score, state) {
+  var mine = isMine(code);
+  var star = isFav(code) ? ' <span class="star" title="Favorito" aria-label="Favorito">★</span>' : '';
+  var sc = '';
+  if (score != null) sc = '<span class="score' + (state === 'lose' ? ' lose' : '') + '">' + esc(score) + '</span>';
+  var form = (D.nba.form || {})[code];
+  return '<div class="team' + (mine ? ' mine' : '') + '">' +
+    '<span class="badge">' + esc(code) + '</span>' +
+    '<span class="nm grow">' + esc(TEAMS[code] || code) + star + (mine ? '<small>Tu equipo</small>' : '') + '</span>' +
+    (showForm && form ? dots(form) : '') + sc +
+    '</div>';
+}
+function nbaGame(g) {
+  var final = g.st === 'final', live = g.st === 'live';
+  var late = !final && lateNight(g.t) ? chip('night', 'Termina pasada la medianoche') : '';
+  var wp = g.wp && !final ? '<div class="wp"><div class="bar"><i style="width:' + g.wp.a + '%"></i><i style="width:' + g.wp.h + '%"></i></div>' +
+    '<div class="lbl"><span>' + esc(nick(g.a)) + ' ' + Math.round(g.wp.a) + '%</span><span>Prob. de ganar</span><span>' + esc(nick(g.h)) + ' ' + Math.round(g.wp.h) + '%</span></div></div>' : '';
+  var sa = null, sh = null, ra = '', rh = '';
+  if (g.sc) { sa = g.sc.a; sh = g.sc.h; if (final) { ra = sa > sh ? 'win' : 'lose'; rh = sh > sa ? 'win' : 'lose'; } }
+  return '<article class="game">' +
+    '<div class="head"><span class="time">' + esc(hhmm(g.t)) + '</span><span class="sub">hs</span>' +
+    (final ? chip('', 'Final') : live ? chip('live', 'En juego') : '') + chanChip(g) + late +
+    (final || live ? '' : countdownSpan(g.t, 150)) + '</div>' +
+    '<div class="sub" style="padding:0 0 6px">' + esc(vsTitle(g)) + '</div>' +
+    teamRow(g.a, true, sa, ra) + teamRow(g.h, true, sh, rh) + wp + '</article>';
+}
+function nbaRows(list) {
+  return '<div class="tbl">' + list.map(function (g) {
+    var mine = isMine(g.a) || isMine(g.h);
+    var star = (isFav(g.a) || isFav(g.h)) ? ' <span class="star" aria-label="Favorito">★</span>' : '';
+    var right = g.st === 'final' && g.sc
+      ? '<b style="font-size:16px;color:var(--text)">' + g.sc.a + ' - ' + g.sc.h + '</b><br>final'
+      : (lateNight(g.t) ? 'termina pasada la medianoche<br>' : '') + esc(chanText(g));
+    return '<div class="tr' + (mine ? ' mine' : '') + '">' +
+      '<span class="t">' + esc(hhmm(g.t)) + '</span>' +
+      '<span class="m"><b>' + esc(vsTitle(g)) + '</b>' + star + '<div class="sub">' + esc(fullVs(g)) + '</div></span>' +
+      '<span class="r">' + right + '</span></div>';
+  }).join('') + '</div>';
+}
+function fmtGap(x) { return x === 0 ? 'igualados' : '+' + String(x).replace('.', ','); }
+function standTable(list) {
+  return '<div class="tbl">' + list.map(function (r, i) {
+    var nxt = list[i + 1];
+    var gap = nxt ? ((r.w - nxt.w) + (nxt.l - r.l)) / 2 : null;
+    var star = isFav(r.c) ? ' <span class="star" aria-label="Favorito">★</span>' : '';
+    return '<div class="tr' + (isMine(r.c) ? ' mine' : '') + '"><span class="t">' + (i + 1) + '</span>' +
+      '<span class="m"><b>' + esc(nick(r.c)) + '</b>' + star + '<div class="sub">' + esc(TEAMS[r.c] || r.c) + '</div></span>' +
+      '<span class="r"><b style="font-size:16px;color:var(--text)">' + r.w + '-' + r.l + '</b><br>' + (gap === null ? '—' : fmtGap(gap)) + '</span></div>';
+  }).join('') + '</div>';
+}
+function pill(p) { return '<div class="pill"><b>' + esc(p.b) + '</b><span>' + esc(p.s) + '</span></div>'; }
+function yesterdayPills() {
+  return (D.nba.yesterday || []).map(function (y) {
+    var star = isFav(y.c) ? ' ★' : '';
+    return '<div class="pill"><b>' + esc(nick(y.c)) + star + '</b><span>' + (y.r === 'W' ? chip('win', 'Ganó') : chip('loss', 'Perdió')) + ' ' + esc(y.x) + '</span></div>';
+  }).join('');
+}
+function renderItem(it) {
+  if (it.k === 'ev') return evFromData(it);
+  if (it.k === 'callout') return '<div class="callout"><b>' + esc(it.b) + '</b><span>' + esc(it.s) + '</span></div>';
+  if (it.k === 'pill') return pill(it);
+  return '<div class="panel"><b>' + esc(it.b) + '</b><span>' + esc(it.s) + '</span></div>';
+}
+function renderSections(secs) {
+  return (secs || []).map(function (s) {
+    var items = s.items || [];
+    var hasPill = items.some(function (i) { return i.k === 'pill'; });
+    var body = hasPill ? '<div class="pill-row">' + items.map(renderItem).join('') + '</div>' : items.map(renderItem).join('');
+    return '<section>' + (s.h ? '<h2>' + esc(s.h) + (s.small ? ' <small>' + esc(s.small) + '</small>' : '') + '</h2>' : '') + body +
+      (s.note ? '<p class="note">' + esc(s.note) + '</p>' : '') + '</section>';
+  }).join('');
+}
+function trackedToday() {
+  return (D.nba.today || []).filter(function (g) { return isMine(g.a) || isMine(g.h); });
+}
+function nbaEv(g) {
+  var fav = isFav(g.a) || isFav(g.h);
+  var final = g.st === 'final';
+  var chips = [];
+  if (final && g.sc) {
+    var mineA = isMine(g.a), mineH = isMine(g.h);
+    var aWon = g.sc.a > g.sc.h;
+    if (mineA !== mineH) chips.push(((mineA && aWon) || (mineH && !aWon)) ? chip('win', 'Ganó ' + (mineA ? nick(g.a) : nick(g.h))) : chip('loss', 'Perdió ' + (mineA ? nick(g.a) : nick(g.h))));
+    else chips.push(chip('', 'Final'));
+  } else {
+    chips.push(chanChip(g));
+    if (g.st === 'live') chips.unshift(chip('live', 'En juego'));
+    if (lateNight(g.t)) chips.push(chip('night', 'Termina pasada la medianoche'));
+  }
+  return evCard({
+    sport:'nba', t:g.t, dur:150, st:g.st,
+    tag: 'NBA' + (fav ? ' · Favorito ★' : ''),
+    title: final && g.sc ? scoreLine(g) : vsTitle(g),
+    sub: final ? fullVs(g) : formSub(g),
+    chips: chips
+  });
+}
+
+/* ---------- Vistas ---------- */
+var VIEWS = {};
+
+VIEWS.hoy = function () {
+  var items = [];
+  trackedToday().forEach(function (g) { items.push({ t:g.t, done:g.st === 'final', html:nbaEv(g) }); });
+  ((D.hoy || {}).events || []).forEach(function (e) { items.push({ t:e.t, done:e.st === 'final', html:evFromData(e) }); });
+  items.sort(function (a, b) { return a.t < b.t ? -1 : a.t > b.t ? 1 : 0; });
+  var pend = items.filter(function (i) { return !i.done; });
+  var done = items.filter(function (i) { return i.done; });
+  var off = ((D.hoy || {}).off || []).map(pill).join('');
+  return staleBanner() +
+    '<section><h2>Lo que viene hoy <small>' + pend.length + ' de tus equipos</small></h2>' +
+    (pend.length ? pend.map(function (i) { return i.html; }).join('') : '<div class="callout"><b>Nada pendiente</b><span>Ya terminó todo lo de tus equipos por hoy.</span></div>') + '</section>' +
+    (done.length ? '<section><h2>Ya terminó hoy</h2>' + done.map(function (i) { return i.html; }).join('') + '</section>' : '') +
+    '<section><h2>Ayer, tus equipos <small>NBA</small></h2><div class="pill-row">' + yesterdayPills() + '</div></section>' +
+    (off ? '<section><h2>Hoy no juegan</h2><div class="pill-row">' + off + '</div></section>' : '') +
+    (D.hoy && D.hoy.note ? '<p class="note">' + esc(D.hoy.note) + '</p>' : '');
+};
+
+VIEWS.nba = function () {
+  var today = trackedToday();
+  return staleBanner() + '<section><h2>NBA hoy <small>solo tus equipos</small></h2>' +
+    (D.nba.callout ? '<div class="callout"><b>' + esc(D.nba.callout.b) + '</b><span>' + esc(D.nba.callout.s) + '</span></div>' : '') +
+    (today.length ? today.map(nbaGame).join('') : '<div class="callout"><b>Sin partidos</b><span>Ninguno de tus equipos juega hoy.</span></div>') +
+    LEGEND +
+    (D.nba.note ? '<p class="note">' + esc(D.nba.note) + '</p>' : '') +
+    '</section>' +
+    '<section><h2>Ayer, tus equipos</h2><div class="pill-row">' + yesterdayPills() + '</div></section>' +
+    '<p class="note">Para ver todos los partidos y la tabla de posiciones, usá la pestaña Liga NBA.</p>';
+};
+
+VIEWS.liga = function () {
+  var st = D.nba.stand || {};
+  return staleBanner() + '<section><h2>Liga NBA <small>hoy</small></h2>' + nbaRows(D.nba.today || []) +
+    '<p class="note">Los partidos de tus equipos aparecen resaltados. ★ marca a tus favoritos. Local es el segundo equipo.</p></section>' +
+    '<section><h2>Posiciones <small>Oeste</small></h2>' + standTable(st.Oeste || []) + '</section>' +
+    '<section><h2>Posiciones <small>Este</small></h2>' + standTable(st.Este || []) +
+    '<p class="note">A la derecha: récord (ganados-perdidos) y partidos de ventaja sobre el equipo de la posición siguiente. Posiciones 1 a 6 clasifican directo; 7 a 10 van al play-in.</p></section>' +
+    '<section><h2>Liga NBA <small>mañana</small></h2>' + nbaRows(D.nba.tomorrow || []) +
+    '<p class="note">El feed puede no mostrar todos los partidos de mañana.</p></section>';
+};
+
+['futbol', 'tenis', 'motor', 'rugby'].forEach(function (k) {
+  VIEWS[k] = function () { return staleBanner() + renderSections(((D.tabs || {})[k]) || []); };
+});
+
+VIEWS.manana = function () {
+  var rows = [];
+  (D.nba.tomorrow || []).filter(function (g) { return isMine(g.a) || isMine(g.h); }).forEach(function (g) {
+    var star = (isFav(g.a) || isFav(g.h)) ? ' ★' : '';
+    rows.push({ t:g.t, who:vsTitle(g) + star, what:'NBA · ' + fullVs(g), right:chanText(g) });
+  });
+  var hasNba = (D.nba.tomorrow || []).length > 0;
+  (((D.tabs || {}).manana || {}).rows || []).forEach(function (r) {
+    if (hasNba && /^NBA\b/.test(String(r.who) + '')) return;
+    if (hasNba && /^NBA\b/.test(String(r.what) + '')) return;
+    rows.push(r);
+  });
+  rows.sort(function (a, b) { var x = hhmm(a.t), y = hhmm(b.t); return x < y ? -1 : x > y ? 1 : 0; });
+  var html = rows.map(function (r) {
+    return '<div class="tr mine"><span class="t">' + esc(hhmm(r.t)) + '</span><span class="m"><b>' + esc(r.who) + '</b><div class="sub">' + esc(r.what) + '</div></span><span class="r">' + esc(r.right) + '</span></div>';
+  }).join('');
+  var m = (D.tabs || {}).manana || {};
+  return staleBanner() + '<section><h2>Mañana <small>' + esc(m.label || '') + '</small></h2>' +
+    (html ? '<div class="tbl">' + html + '</div>' : '<div class="callout"><b>Sin datos</b><span>No encontré partidos de tus equipos para mañana.</span></div>') +
+    (m.note ? '<p class="note">' + esc(m.note) + '</p>' : '') + '</section>';
+};
+
+/* ---------- Navegación ---------- */
+var TABS = [
+  ['hoy','Hoy'], ['nba','NBA'], ['liga','Liga NBA'], ['futbol','Fútbol'],
+  ['tenis','Tenis'], ['motor','Motor'], ['rugby','Rugby y MLB'], ['manana','Mañana']
+];
+function currentId() {
+  var h = (location.hash || '').replace('#', '');
+  return VIEWS[h] ? h : 'hoy';
+}
+function paintHeader() {
+  document.getElementById('eyebrow').textContent = D.dateLabel || '';
+  document.getElementById('stamp').textContent = updatedLabel();
+}
+function render(keepScroll) {
+  var id = currentId();
+  document.body.setAttribute('data-view', id);
+  paintHeader();
+  document.getElementById('view').innerHTML = VIEWS[id]();
+  var btns = document.querySelectorAll('#tabs button');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].setAttribute('aria-selected', btns[i].getAttribute('data-id') === id ? 'true' : 'false');
+  }
+  var on = document.querySelector('#tabs [aria-selected=true]'), box = on.parentNode;
+  box.scrollLeft = on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
+  updateCountdowns();
+  if (!keepScroll) window.scrollTo(0, 0);
+}
+var loading = false;
+function loadData(manual) {
+  if (loading) return;
+  loading = true;
+  var btn = document.getElementById('refresh'), status = document.getElementById('status');
+  if (manual) { btn.disabled = true; btn.textContent = 'Buscando…'; }
+  fetch('data/today.json', { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    var saved = r.headers.get('x-saved-copy') === '1';
+    return r.json().then(function (d) {
+      if (!d || d.v !== 1 || !d.nba) throw new Error('formato');
+      var old = Date.parse(D.updated) || 0, now = Date.parse(d.updated) || 0;
+      if (now > old) { D = d; render(true); }
+      status.textContent = saved ? 'Sin conexión. Ves lo último que se guardó.' : (manual && now <= old ? 'Ya tenés la última versión.' : '');
+    });
+  }).catch(function () {
+    status.textContent = 'No se pudieron traer datos nuevos. Ves lo último que se guardó.';
+  }).then(function () {
+    loading = false; btn.disabled = false; btn.textContent = 'Actualizar';
+  });
+}
+(function init() {
+  var box = document.getElementById('tabs');
+  box.innerHTML = TABS.map(function (t) {
+    return '<button type="button" role="tab" data-id="' + t[0] + '" aria-selected="false">' + t[1] + '</button>';
+  }).join('');
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    var id = b.getAttribute('data-id');
+    if (location.hash === '#' + id) { render(); } else { location.hash = id; }
+  });
+  window.addEventListener('hashchange', function () { render(); });
+  render();
+  setInterval(updateCountdowns, 30000);
+  document.getElementById('refresh').addEventListener('click', function () { loadData(true); });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) { render(true); loadData(); } });
+  window.addEventListener('online', function () { loadData(); });
+  setInterval(function () { if (!document.hidden) loadData(); }, 300000);
+  loadData();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+})();
+
+</script>
+</body>
+</html>

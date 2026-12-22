@@ -1,0 +1,618 @@
+{
+ "dateLabel": "Martes 22 de diciembre de 2026",
+ "hoy": {
+  "events": [],
+  "note": "Martes solo de NBA: no hay partidos confirmados de fútbol, tenis, motor ni rugby para lo que seguís (no se pudo verificar fuente oficial de cada calendario para hoy).",
+  "off": [
+   {
+    "b": "Real Madrid",
+    "s": "Parón invernal. Próximo: domingo 3 de enero vs Getafe, 12:15 (canal sin confirmar)."
+   },
+   {
+    "b": "Como",
+    "s": "Sin partido hoy. Próximo: domingo 3 de enero vs Lecce, 11:00 (canal sin confirmar)."
+   },
+   {
+    "b": "River",
+    "s": "Campeón del Trofeo de Campeones. Supercopas ante Boca sin fecha confirmada."
+   },
+   {
+    "b": "Deportivo Morón",
+    "s": "Eliminado del Reducido. Sin próximos partidos conocidos."
+   },
+   {
+    "b": "Tenis",
+    "s": "Receso de temporada: sin partidos confirmados del top-10 ni de argentinos hoy."
+   },
+   {
+    "b": "Colapinto y Duerksen",
+    "s": "Temporada cerrada."
+   },
+   {
+    "b": "Los Pumas y Pumas 7s",
+    "s": "Sin partidos. Pumas 7s: próxima etapa en Singapur, 30 y 31 de enero."
+   },
+   {
+    "b": "Dodgers y Phillies",
+    "s": "Temporada baja de MLB."
+   }
+  ]
+ },
+ "nba": {
+  "callout": {
+   "b": "Lakers suman 5 seguidas y Heat 13 de local",
+   "s": "Lakers 109-108 a Pacers (39 de Doncic) y Heat 128-122 a Bulls. Spurs 118-103 a Bucks sin Wembanyama. Sixers cayeron 96-107 en Charlotte y Wolves 113-119 ante Suns."
+  },
+  "form": {},
+  "note": "Martes con 4 partidos en el día argentino. Pacers 108-109 Lakers (00:00) y Nuggets 126-88 Clippers (00:30) ya terminaron. Quedan Raptors en Wizards (21:00) y Pistons en Thunder (22:00). Pistons en Thunder sale además por NBC/Peacock en EE.UU. (no lo tenés); acá va por League Pass. Mavericks en Warriors es a las 00:30 del miércoles 23 (League Pass). Forma de los últimos 5 no disponible.",
+  "stand": {
+   "Este": [
+    {
+     "c": "BOS",
+     "l": 8,
+     "w": 21
+    },
+    {
+     "c": "MIA",
+     "l": 9,
+     "w": 20
+    },
+    {
+     "c": "PHI",
+     "l": 10,
+     "w": 19
+    },
+    {
+     "c": "ATL",
+     "l": 11,
+     "w": 17
+    },
+    {
+     "c": "DET",
+     "l": 12,
+     "w": 16
+    },
+    {
+     "c": "ORL",
+     "l": 13,
+     "w": 15
+    },
+    {
+     "c": "NYK",
+     "l": 14,
+     "w": 15
+    },
+    {
+     "c": "CLE",
+     "l": 17,
+     "w": 13
+    },
+    {
+     "c": "TOR",
+     "l": 16,
+     "w": 12
+    },
+    {
+     "c": "CHI",
+     "l": 17,
+     "w": 12
+    },
+    {
+     "c": "IND",
+     "l": 17,
+     "w": 12
+    },
+    {
+     "c": "BKN",
+     "l": 18,
+     "w": 11
+    },
+    {
+     "c": "CHA",
+     "l": 18,
+     "w": 10
+    },
+    {
+     "c": "WAS",
+     "l": 19,
+     "w": 10
+    },
+    {
+     "c": "MIL",
+     "l": 26,
+     "w": 5
+    }
+   ],
+   "Oeste": [
+    {
+     "c": "SAS",
+     "l": 6,
+     "w": 25
+    },
+    {
+     "c": "LAL",
+     "l": 6,
+     "w": 23
+    },
+    {
+     "c": "HOU",
+     "l": 8,
+     "w": 21
+    },
+    {
+     "c": "MIN",
+     "l": 10,
+     "w": 20
+    },
+    {
+     "c": "MEM",
+     "l": 11,
+     "w": 20
+    },
+    {
+     "c": "DAL",
+     "l": 11,
+     "w": 16
+    },
+    {
+     "c": "POR",
+     "l": 12,
+     "w": 17
+    },
+    {
+     "c": "DEN",
+     "l": 12,
+     "w": 15
+    },
+    {
+     "c": "OKC",
+     "l": 13,
+     "w": 15
+    },
+    {
+     "c": "GSW",
+     "l": 13,
+     "w": 15
+    },
+    {
+     "c": "PHX",
+     "l": 14,
+     "w": 15
+    },
+    {
+     "c": "NOP",
+     "l": 23,
+     "w": 8
+    },
+    {
+     "c": "UTA",
+     "l": 23,
+     "w": 7
+    },
+    {
+     "c": "LAC",
+     "l": 23,
+     "w": 5
+    },
+    {
+     "c": "SAC",
+     "l": 24,
+     "w": 4
+    }
+   ]
+  },
+  "today": [
+   {
+    "a": "IND",
+    "ch": "lp",
+    "h": "LAL",
+    "sc": {
+     "a": 108,
+     "h": 109
+    },
+    "st": "final",
+    "t": "2026-12-22T00:00:00-03:00"
+   },
+   {
+    "a": "DEN",
+    "ch": "lp",
+    "h": "LAC",
+    "sc": {
+     "a": 126,
+     "h": 88
+    },
+    "st": "final",
+    "t": "2026-12-22T00:30:00-03:00"
+   },
+   {
+    "a": "TOR",
+    "ch": "lp",
+    "h": "WAS",
+    "st": "sched",
+    "t": "2026-12-22T21:00:00-03:00"
+   },
+   {
+    "a": "DET",
+    "ch": "lp",
+    "h": "OKC",
+    "st": "sched",
+    "t": "2026-12-22T22:00:00-03:00"
+   }
+  ],
+  "tomorrow": [
+   {
+    "a": "DAL",
+    "ch": "lp",
+    "h": "GSW",
+    "st": "sched",
+    "t": "2026-12-23T00:30:00-03:00"
+   },
+   {
+    "a": "DET",
+    "ch": "lp",
+    "h": "ATL",
+    "st": "sched",
+    "t": "2026-12-23T21:00:00-03:00"
+   },
+   {
+    "a": "CHA",
+    "ch": "lp",
+    "h": "ORL",
+    "st": "sched",
+    "t": "2026-12-23T21:00:00-03:00"
+   },
+   {
+    "a": "CLE",
+    "ch": "lp",
+    "h": "WAS",
+    "st": "sched",
+    "t": "2026-12-23T21:00:00-03:00"
+   },
+   {
+    "a": "POR",
+    "ch": "lp",
+    "h": "BOS",
+    "st": "sched",
+    "t": "2026-12-23T21:30:00-03:00"
+   },
+   {
+    "a": "SAS",
+    "ch": "lp",
+    "h": "BKN",
+    "st": "sched",
+    "t": "2026-12-23T21:30:00-03:00"
+   },
+   {
+    "a": "CHI",
+    "ch": "lp",
+    "h": "MIA",
+    "st": "sched",
+    "t": "2026-12-23T21:30:00-03:00"
+   },
+   {
+    "a": "UTA",
+    "ch": "lp",
+    "h": "NYK",
+    "st": "sched",
+    "t": "2026-12-23T21:30:00-03:00"
+   },
+   {
+    "a": "HOU",
+    "ch": "lp",
+    "h": "PHI",
+    "st": "sched",
+    "t": "2026-12-23T21:30:00-03:00"
+   },
+   {
+    "a": "TOR",
+    "ch": "lp",
+    "h": "MEM",
+    "st": "sched",
+    "t": "2026-12-23T22:00:00-03:00"
+   },
+   {
+    "a": "MIN",
+    "ch": "lp",
+    "h": "MIL",
+    "st": "sched",
+    "t": "2026-12-23T22:00:00-03:00"
+   },
+   {
+    "a": "OKC",
+    "ch": "lp",
+    "h": "NOP",
+    "st": "sched",
+    "t": "2026-12-23T22:00:00-03:00"
+   },
+   {
+    "a": "IND",
+    "ch": "lp",
+    "h": "PHX",
+    "st": "sched",
+    "t": "2026-12-23T23:00:00-03:00"
+   }
+  ],
+  "yesterday": [
+   {
+    "c": "PHI",
+    "r": "L",
+    "x": "96-107 en Hornets"
+   },
+   {
+    "c": "CLE",
+    "r": "W",
+    "x": "107-100 vs Knicks"
+   },
+   {
+    "c": "MIA",
+    "r": "W",
+    "x": "128-122 vs Bulls"
+   },
+   {
+    "c": "MIN",
+    "r": "L",
+    "x": "113-119 vs Suns"
+   },
+   {
+    "c": "SAS",
+    "r": "W",
+    "x": "118-103 vs Bucks"
+   }
+  ]
+ },
+ "stamp": "",
+ "tabs": {
+  "futbol": [
+   {
+    "h": "Real Madrid",
+    "items": [
+     {
+      "b": "Próximo: Real Madrid vs Getafe",
+      "k": "panel",
+      "s": "Domingo 3 de enero, 12:15, LaLiga. Canal sin confirmar. En Copa del Rey ya clasificó a octavos; rival y fecha sin confirmar."
+     },
+     {
+      "chips": [
+       {
+        "k": "espn",
+        "x": "Disney+ Premium"
+       }
+      ],
+      "dur": 120,
+      "k": "ev",
+      "res": "0-3",
+      "resk": "win",
+      "sport": "fut",
+      "st": "final",
+      "sub": "Doblete de Mbappé y gol de Bellingham. 2° con 43 puntos, a 8 del Barcelona.",
+      "t": "2026-12-20T17:00:00-03:00",
+      "tag": "LaLiga · domingo 20",
+      "title": "Deportivo La Coruña vs Real Madrid"
+     }
+    ]
+   },
+   {
+    "h": "River",
+    "items": [
+     {
+      "b": "Sin partidos hasta 2027",
+      "k": "panel",
+      "s": "Supercopa Argentina y Supercopa Internacional ante Boca: sin fecha confirmada."
+     },
+     {
+      "chips": [
+       {
+        "k": "espn",
+        "x": "ESPN Premium / TNT Sports"
+       }
+      ],
+      "dur": 135,
+      "k": "ev",
+      "res": "0-4",
+      "resk": "win",
+      "sport": "fut",
+      "st": "final",
+      "sub": "River campeón con goles de Driussi, Almada, Montiel y Correa.",
+      "t": "2026-12-19T19:30:00-03:00",
+      "tag": "Trofeo de Campeones · sábado 19",
+      "title": "Belgrano vs River"
+     }
+    ]
+   },
+   {
+    "h": "Como",
+    "items": [
+     {
+      "b": "Próximo: Como vs Lecce",
+      "k": "panel",
+      "s": "Domingo 3 de enero, 11:00, Serie A. Canal sin confirmar."
+     },
+     {
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Canal sin confirmar"
+       }
+      ],
+      "dur": 120,
+      "k": "ev",
+      "res": "1-1",
+      "sport": "fut",
+      "st": "final",
+      "sub": "Pulisic abrió y Nico Paz empató.",
+      "t": "2026-12-19T14:00:00-03:00",
+      "tag": "Serie A · sábado 19",
+      "title": "Milan vs Como"
+     }
+    ]
+   },
+   {
+    "h": "Deportivo Morón",
+    "items": [
+     {
+      "b": "Eliminado del Reducido",
+      "k": "panel",
+      "s": "Sin próximos partidos conocidos."
+     }
+    ]
+   }
+  ],
+  "manana": {
+   "label": "miércoles 23",
+   "note": "Horarios NBA del miércoles 23 según calendario de la liga (a las 00:00 del jueves 24 arrancan Nuggets en Lakers y 00:30 Warriors en Clippers). Sin eventos de fútbol, tenis o motor confirmados.",
+   "rows": [
+    {
+     "right": "League Pass",
+     "t": "00:30",
+     "what": "Mavericks en Warriors",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:00",
+     "what": "Pistons en Hawks",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:00",
+     "what": "Hornets en Magic",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:00",
+     "what": "Cavaliers en Wizards",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:30",
+     "what": "Trail Blazers en Celtics",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:30",
+     "what": "Spurs en Nets",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:30",
+     "what": "Bulls en Heat",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:30",
+     "what": "Jazz en Knicks",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "21:30",
+     "what": "Rockets en 76ers",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "22:00",
+     "what": "Raptors en Grizzlies",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "22:00",
+     "what": "Timberwolves en Bucks",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "22:00",
+     "what": "Thunder en Pelicans",
+     "who": "NBA"
+    },
+    {
+     "right": "League Pass",
+     "t": "23:00",
+     "what": "Pacers en Suns",
+     "who": "NBA"
+    }
+   ]
+  },
+  "motor": [
+   {
+    "h": "Temporada cerrada",
+    "items": [
+     {
+      "b": "Colapinto",
+      "k": "panel",
+      "s": "Cerró 2026 en el puesto 12 con 35 puntos."
+     },
+     {
+      "b": "Duerksen",
+      "k": "panel",
+      "s": "Cerró los tests de F2 en Yas Marina con Hitech. Sin actividad."
+     }
+    ]
+   }
+  ],
+  "rugby": [
+   {
+    "h": "Pumas 7s",
+    "items": [
+     {
+      "b": "Campeones en Ciudad del Cabo",
+      "k": "panel",
+      "s": "Final: Argentina 24-17 Sudáfrica. Próxima etapa: Singapur, 30 y 31 de enero."
+     }
+    ]
+   },
+   {
+    "h": "Los Pumas",
+    "items": [
+     {
+      "b": "Sin partidos",
+      "k": "panel",
+      "s": "No hay partidos conocidos del seleccionado de XV para lo que queda del año."
+     }
+    ]
+   },
+   {
+    "h": "MLB",
+    "items": [
+     {
+      "b": "Temporada baja",
+      "k": "panel",
+      "s": "Dodgers y Phillies no tienen partidos."
+     }
+    ]
+   }
+  ],
+  "tenis": [
+   {
+    "h": "Hoy",
+    "items": [
+     {
+      "b": "Receso de temporada",
+      "k": "panel",
+      "s": "Sin partidos confirmados del top-10 ATP ni de argentinos hoy. Los torneos de la gira de Oceanía arrancan a fin de año."
+     }
+    ]
+   },
+   {
+    "h": "Lo último",
+    "items": [
+     {
+      "b": "Domingo 20",
+      "k": "panel",
+      "s": "Roca Batalla ganó el Challenger de Blumenau (4-6 6-3 6-3 a Kicker) y Ficovich fue campeón en La Paz II."
+     }
+    ]
+   }
+  ]
+ },
+ "updated": "2026-12-22T08:55:00-03:00",
+ "v": 1
+}
