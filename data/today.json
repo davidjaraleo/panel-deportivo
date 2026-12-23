@@ -1,8 +1,8 @@
 {
- "dateLabel": "Martes 22 de diciembre de 2026",
+ "dateLabel": "Miércoles 23 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Martes solo de NBA: no hay partidos confirmados de fútbol, tenis, motor ni rugby para lo que seguís (no se pudo verificar fuente oficial de cada calendario para hoy).",
+  "note": "Miércoles de NBA: no hay eventos conocidos de fútbol, tenis, motor ni rugby para lo que seguís. Los calendarios fuera de NBA no se revisaron de nuevo en este cierre; el armado completo es a las 8:43.",
   "off": [
    {
     "b": "Real Madrid",
@@ -22,7 +22,7 @@
    },
    {
     "b": "Tenis",
-    "s": "Receso de temporada: sin partidos confirmados del top-10 ni de argentinos hoy."
+    "s": "Receso de temporada: sin partidos conocidos del top-10 ni de argentinos hoy."
    },
    {
     "b": "Colapinto y Duerksen",
@@ -40,11 +40,11 @@
  },
  "nba": {
   "callout": {
-   "b": "Lakers suman 5 seguidas y Heat 13 de local",
-   "s": "Lakers 109-108 a Pacers (39 de Doncic) y Heat 128-122 a Bulls. Spurs 118-103 a Bucks sin Wembanyama. Sixers cayeron 96-107 en Charlotte y Wolves 113-119 ante Suns."
+   "b": "Pistons ganan en Oklahoma City",
+   "s": "Detroit venció 127-117 al Thunder. Wizards 109-102 a Raptors. Warriors juega en este momento contra Dallas."
   },
   "form": {},
-  "note": "Martes con 4 partidos en el día argentino. Pacers 108-109 Lakers (00:00) y Nuggets 126-88 Clippers (00:30) ya terminaron. Quedan Raptors en Wizards (21:00) y Pistons en Thunder (22:00). Pistons en Thunder sale además por NBC/Peacock en EE.UU. (no lo tenés); acá va por League Pass. Mavericks en Warriors es a las 00:30 del miércoles 23 (League Pass). Forma de los últimos 5 no disponible.",
+  "note": "Mavericks en Warriors sigue en juego: 98-88 para Dallas en el último dato visto (3er cuarto, falta 1:18). Esta noche hay 12 partidos desde las 21:00; Rockets en 76ers y Nuggets en Lakers (00:00 del jueves) van por Prime Video en EE.UU., acá por League Pass. Posiciones calculadas con los resultados del martes, sin el partido en juego. El jueves 24 solo quedan los tres de la madrugada. Forma de los últimos 5 no disponible.",
   "stand": {
    "Este": [
     {
@@ -70,7 +70,7 @@
     {
      "c": "DET",
      "l": 12,
-     "w": 16
+     "w": 17
     },
     {
      "c": "ORL",
@@ -89,7 +89,7 @@
     },
     {
      "c": "TOR",
-     "l": 16,
+     "l": 17,
      "w": 12
     },
     {
@@ -108,13 +108,13 @@
      "w": 11
     },
     {
-     "c": "CHA",
-     "l": 18,
-     "w": 10
-    },
-    {
      "c": "WAS",
      "l": 19,
+     "w": 11
+    },
+    {
+     "c": "CHA",
+     "l": 18,
      "w": 10
     },
     {
@@ -165,13 +165,13 @@
      "w": 15
     },
     {
-     "c": "OKC",
+     "c": "GSW",
      "l": 13,
      "w": 15
     },
     {
-     "c": "GSW",
-     "l": 13,
+     "c": "OKC",
+     "l": 14,
      "w": 15
     },
     {
@@ -203,48 +203,14 @@
   },
   "today": [
    {
-    "a": "IND",
-    "ch": "lp",
-    "h": "LAL",
-    "sc": {
-     "a": 108,
-     "h": 109
-    },
-    "st": "final",
-    "t": "2026-12-22T00:00:00-03:00"
-   },
-   {
-    "a": "DEN",
-    "ch": "lp",
-    "h": "LAC",
-    "sc": {
-     "a": 126,
-     "h": 88
-    },
-    "st": "final",
-    "t": "2026-12-22T00:30:00-03:00"
-   },
-   {
-    "a": "TOR",
-    "ch": "lp",
-    "h": "WAS",
-    "st": "sched",
-    "t": "2026-12-22T21:00:00-03:00"
-   },
-   {
-    "a": "DET",
-    "ch": "lp",
-    "h": "OKC",
-    "st": "sched",
-    "t": "2026-12-22T22:00:00-03:00"
-   }
-  ],
-  "tomorrow": [
-   {
     "a": "DAL",
     "ch": "lp",
     "h": "GSW",
-    "st": "sched",
+    "sc": {
+     "a": 98,
+     "h": 88
+    },
+    "st": "live",
     "t": "2026-12-23T00:30:00-03:00"
    },
    {
@@ -332,31 +298,44 @@
     "t": "2026-12-23T23:00:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "DAL",
+    "ch": "lp",
+    "h": "SAC",
+    "st": "sched",
+    "t": "2026-12-24T00:00:00-03:00"
+   },
+   {
+    "a": "DEN",
+    "ch": "lp",
+    "h": "LAL",
+    "st": "sched",
+    "t": "2026-12-24T00:00:00-03:00"
+   },
+   {
+    "a": "GSW",
+    "ch": "lp",
+    "h": "LAC",
+    "st": "sched",
+    "t": "2026-12-24T00:30:00-03:00"
+   }
+  ],
   "yesterday": [
    {
-    "c": "PHI",
+    "c": "LAL",
+    "r": "W",
+    "x": "109-108 vs Pacers"
+   },
+   {
+    "c": "DET",
+    "r": "W",
+    "x": "127-117 en Thunder"
+   },
+   {
+    "c": "OKC",
     "r": "L",
-    "x": "96-107 en Hornets"
-   },
-   {
-    "c": "CLE",
-    "r": "W",
-    "x": "107-100 vs Knicks"
-   },
-   {
-    "c": "MIA",
-    "r": "W",
-    "x": "128-122 vs Bulls"
-   },
-   {
-    "c": "MIN",
-    "r": "L",
-    "x": "113-119 vs Suns"
-   },
-   {
-    "c": "SAS",
-    "r": "W",
-    "x": "118-103 vs Bucks"
+    "x": "117-127 vs Pistons"
    }
   ]
  },
@@ -458,88 +437,9 @@
    }
   ],
   "manana": {
-   "label": "miércoles 23",
-   "note": "Horarios NBA del miércoles 23 según calendario de la liga (a las 00:00 del jueves 24 arrancan Nuggets en Lakers y 00:30 Warriors en Clippers). Sin eventos de fútbol, tenis o motor confirmados.",
-   "rows": [
-    {
-     "right": "League Pass",
-     "t": "00:30",
-     "what": "Mavericks en Warriors",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:00",
-     "what": "Pistons en Hawks",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:00",
-     "what": "Hornets en Magic",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:00",
-     "what": "Cavaliers en Wizards",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:30",
-     "what": "Trail Blazers en Celtics",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:30",
-     "what": "Spurs en Nets",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:30",
-     "what": "Bulls en Heat",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:30",
-     "what": "Jazz en Knicks",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "21:30",
-     "what": "Rockets en 76ers",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "22:00",
-     "what": "Raptors en Grizzlies",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "22:00",
-     "what": "Timberwolves en Bucks",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "22:00",
-     "what": "Thunder en Pelicans",
-     "who": "NBA"
-    },
-    {
-     "right": "League Pass",
-     "t": "23:00",
-     "what": "Pacers en Suns",
-     "who": "NBA"
-    }
-   ]
+   "label": "jueves 24",
+   "note": "Nochebuena: la NBA solo tiene los partidos de las 00:00 y 00:30. Sin eventos conocidos de fútbol, tenis, motor o rugby.",
+   "rows": []
   },
   "motor": [
    {
@@ -597,7 +497,7 @@
      {
       "b": "Receso de temporada",
       "k": "panel",
-      "s": "Sin partidos confirmados del top-10 ATP ni de argentinos hoy. Los torneos de la gira de Oceanía arrancan a fin de año."
+      "s": "Sin partidos conocidos del top-10 ATP ni de argentinos hoy. Los torneos de la gira de Oceanía arrancan a fin de año."
      }
     ]
    },
@@ -613,6 +513,6 @@
    }
   ]
  },
- "updated": "2026-12-22T08:55:00-03:00",
+ "updated": "2026-12-23T02:42:00-03:00",
  "v": 1
 }
