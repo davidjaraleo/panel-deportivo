@@ -1,8 +1,8 @@
 {
- "dateLabel": "Miércoles 23 de diciembre de 2026",
+ "dateLabel": "Jueves 24 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Miércoles de NBA: no se encontraron partidos de fútbol, tenis, motor ni rugby para lo que seguís.",
+  "note": "Nochebuena: de lo que seguís solo hay NBA de la medianoche. El armado completo se hace a las 8:43.",
   "off": [
    {
     "b": "Real Madrid",
@@ -40,86 +40,86 @@
  },
  "nba": {
   "callout": {
-   "b": "Dallas le gana a Golden State",
-   "s": "Mavericks 128-118 a Warriors, que jugaron sin Curry. Flagg metió 29 puntos; Podziemski, 29 puntos y 11 asistencias."
+   "b": "Boston ganó su décimo seguido",
+   "s": "Celtics 107-104 a Portland en tiempo extra. Heat (110-143 con Bulls) y 76ers (97-124 con Rockets) perdieron por paliza."
   },
   "form": {},
-  "note": "Esta noche hay 12 partidos desde las 21:00 y tres más a la medianoche. Rockets en 76ers y Nuggets en Lakers van por Prime Video en EE.UU., acá por League Pass. El jueves 24 no hay otros partidos. Navidad (ABC/ESPN en EE.UU., canal local sin confirmar): Spurs en Knicks 14:00, Heat en Celtics 16:30, 76ers en Lakers 19:00, Thunder en Timberwolves 22:00 y Nuggets en Warriors 00:30 del sábado. Forma de los últimos 5 no disponible.",
+  "note": "Los tres partidos de medianoche seguían en juego al cierre, con parciales que pueden estar atrasados: Nuggets 107-82 a Lakers y Mavericks 90-87 a Kings al final del tercer cuarto; Clippers 66-57 a Warriors en el tercero. Posiciones sin esos tres partidos, calculadas con los resultados. Mañana es Navidad (ABC/ESPN en EE.UU., canal local sin confirmar); Nuggets en Warriors va a las 00:30 del sábado. Forma de los últimos 5 no disponible.",
   "stand": {
    "Este": [
     {
      "c": "BOS",
      "l": 8,
-     "w": 21
+     "w": 22
     },
     {
      "c": "MIA",
-     "l": 9,
+     "l": 10,
      "w": 20
     },
     {
      "c": "PHI",
-     "l": 10,
+     "l": 11,
      "w": 19
     },
     {
      "c": "ATL",
      "l": 11,
-     "w": 17
+     "w": 18
     },
     {
      "c": "DET",
-     "l": 12,
+     "l": 13,
      "w": 17
     },
     {
      "c": "ORL",
-     "l": 13,
+     "l": 14,
      "w": 15
     },
     {
      "c": "NYK",
-     "l": 14,
+     "l": 15,
      "w": 15
     },
     {
      "c": "CLE",
      "l": 17,
-     "w": 13
-    },
-    {
-     "c": "TOR",
-     "l": 17,
-     "w": 12
+     "w": 14
     },
     {
      "c": "CHI",
      "l": 17,
-     "w": 12
+     "w": 13
     },
     {
      "c": "IND",
      "l": 17,
-     "w": 12
+     "w": 13
     },
     {
-     "c": "BKN",
+     "c": "TOR",
      "l": 18,
-     "w": 11
-    },
-    {
-     "c": "WAS",
-     "l": 19,
-     "w": 11
+     "w": 12
     },
     {
      "c": "CHA",
      "l": 18,
-     "w": 10
+     "w": 11
+    },
+    {
+     "c": "BKN",
+     "l": 19,
+     "w": 11
+    },
+    {
+     "c": "WAS",
+     "l": 20,
+     "w": 11
     },
     {
      "c": "MIL",
-     "l": 26,
+     "l": 27,
      "w": 5
     }
    ],
@@ -127,7 +127,7 @@
     {
      "c": "SAS",
      "l": 6,
-     "w": 25
+     "w": 26
     },
     {
      "c": "LAL",
@@ -137,17 +137,17 @@
     {
      "c": "HOU",
      "l": 8,
-     "w": 21
+     "w": 22
     },
     {
      "c": "MIN",
      "l": 10,
-     "w": 20
+     "w": 21
     },
     {
      "c": "MEM",
      "l": 11,
-     "w": 20
+     "w": 21
     },
     {
      "c": "DAL",
@@ -156,7 +156,7 @@
     },
     {
      "c": "POR",
-     "l": 12,
+     "l": 13,
      "w": 17
     },
     {
@@ -167,7 +167,7 @@
     {
      "c": "OKC",
      "l": 14,
-     "w": 15
+     "w": 16
     },
     {
      "c": "GSW",
@@ -176,18 +176,18 @@
     },
     {
      "c": "PHX",
-     "l": 14,
+     "l": 15,
      "w": 15
-    },
-    {
-     "c": "NOP",
-     "l": 23,
-     "w": 8
     },
     {
      "c": "UTA",
      "l": 23,
-     "w": 7
+     "w": 8
+    },
+    {
+     "c": "NOP",
+     "l": 24,
+     "w": 8
     },
     {
      "c": "LAC",
@@ -205,137 +205,112 @@
    {
     "a": "DAL",
     "ch": "lp",
-    "h": "GSW",
-    "sc": {
-     "a": 128,
-     "h": 118
-    },
-    "st": "final",
-    "t": "2026-12-23T00:30:00-03:00"
-   },
-   {
-    "a": "DET",
-    "ch": "lp",
-    "h": "ATL",
-    "st": "sched",
-    "t": "2026-12-23T21:00:00-03:00"
-   },
-   {
-    "a": "CHA",
-    "ch": "lp",
-    "h": "ORL",
-    "st": "sched",
-    "t": "2026-12-23T21:00:00-03:00"
-   },
-   {
-    "a": "CLE",
-    "ch": "lp",
-    "h": "WAS",
-    "st": "sched",
-    "t": "2026-12-23T21:00:00-03:00"
-   },
-   {
-    "a": "POR",
-    "ch": "lp",
-    "h": "BOS",
-    "st": "sched",
-    "t": "2026-12-23T21:30:00-03:00"
-   },
-   {
-    "a": "SAS",
-    "ch": "lp",
-    "h": "BKN",
-    "st": "sched",
-    "t": "2026-12-23T21:30:00-03:00"
-   },
-   {
-    "a": "CHI",
-    "ch": "lp",
-    "h": "MIA",
-    "st": "sched",
-    "t": "2026-12-23T21:30:00-03:00"
-   },
-   {
-    "a": "UTA",
-    "ch": "lp",
-    "h": "NYK",
-    "st": "sched",
-    "t": "2026-12-23T21:30:00-03:00"
-   },
-   {
-    "a": "HOU",
-    "ch": "lp",
-    "h": "PHI",
-    "st": "sched",
-    "t": "2026-12-23T21:30:00-03:00"
-   },
-   {
-    "a": "TOR",
-    "ch": "lp",
-    "h": "MEM",
-    "st": "sched",
-    "t": "2026-12-23T22:00:00-03:00"
-   },
-   {
-    "a": "MIN",
-    "ch": "lp",
-    "h": "MIL",
-    "st": "sched",
-    "t": "2026-12-23T22:00:00-03:00"
-   },
-   {
-    "a": "OKC",
-    "ch": "lp",
-    "h": "NOP",
-    "st": "sched",
-    "t": "2026-12-23T22:00:00-03:00"
-   },
-   {
-    "a": "IND",
-    "ch": "lp",
-    "h": "PHX",
-    "st": "sched",
-    "t": "2026-12-23T23:00:00-03:00"
-   }
-  ],
-  "tomorrow": [
-   {
-    "a": "DAL",
-    "ch": "lp",
     "h": "SAC",
-    "st": "sched",
+    "sc": {
+     "a": 90,
+     "h": 87
+    },
+    "st": "live",
     "t": "2026-12-24T00:00:00-03:00"
    },
    {
     "a": "DEN",
     "ch": "lp",
     "h": "LAL",
-    "st": "sched",
+    "sc": {
+     "a": 107,
+     "h": 82
+    },
+    "st": "live",
     "t": "2026-12-24T00:00:00-03:00"
    },
    {
     "a": "GSW",
     "ch": "lp",
     "h": "LAC",
-    "st": "sched",
+    "sc": {
+     "a": 57,
+     "h": 66
+    },
+    "st": "live",
     "t": "2026-12-24T00:30:00-03:00"
+   }
+  ],
+  "tomorrow": [
+   {
+    "a": "SAS",
+    "ch": "lp",
+    "h": "NYK",
+    "st": "sched",
+    "t": "2026-12-25T14:00:00-03:00"
+   },
+   {
+    "a": "MIA",
+    "ch": "lp",
+    "h": "BOS",
+    "st": "sched",
+    "t": "2026-12-25T16:30:00-03:00"
+   },
+   {
+    "a": "PHI",
+    "ch": "lp",
+    "h": "LAL",
+    "st": "sched",
+    "t": "2026-12-25T19:00:00-03:00"
+   },
+   {
+    "a": "OKC",
+    "ch": "lp",
+    "h": "MIN",
+    "st": "sched",
+    "t": "2026-12-25T22:00:00-03:00"
    }
   ],
   "yesterday": [
    {
-    "c": "LAL",
+    "c": "GSW",
+    "r": "L",
+    "x": "118-128 vs Mavericks"
+   },
+   {
+    "c": "BOS",
     "r": "W",
-    "x": "109-108 vs Pacers"
+    "x": "107-104 vs Trail Blazers"
+   },
+   {
+    "c": "MIA",
+    "r": "L",
+    "x": "110-143 vs Bulls"
+   },
+   {
+    "c": "PHI",
+    "r": "L",
+    "x": "97-124 vs Rockets"
+   },
+   {
+    "c": "CLE",
+    "r": "W",
+    "x": "125-112 en Wizards"
    },
    {
     "c": "DET",
+    "r": "L",
+    "x": "102-129 en Hawks"
+   },
+   {
+    "c": "SAS",
     "r": "W",
-    "x": "127-117 en Thunder"
+    "x": "94-90 en Nets"
+   },
+   {
+    "c": "MIN",
+    "r": "W",
+    "x": "104-96 en Bucks"
    },
    {
     "c": "OKC",
-    "r": "L",
-    "x": "117-127 vs Pistons"
+    "r": "W",
+    "x": "108-98 en Pelicans"
    }
   ]
  },
@@ -447,8 +422,8 @@
    }
   ],
   "manana": {
-   "label": "jueves 24",
-   "note": "Nochebuena: la NBA solo tiene los partidos de las 00:00 y 00:30. Sin eventos conocidos de fútbol, tenis, motor o rugby.",
+   "label": "viernes 25",
+   "note": "Navidad: sin eventos conocidos de fútbol, tenis, motor o rugby. La NBA tiene su jornada especial desde las 14:00.",
    "rows": []
   },
   "motor": [
@@ -528,6 +503,6 @@
    }
   ]
  },
- "updated": "2026-12-23T08:54:00-03:00",
+ "updated": "2026-12-24T02:37:00-03:00",
  "v": 1
 }
