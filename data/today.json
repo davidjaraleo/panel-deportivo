@@ -2,7 +2,7 @@
  "dateLabel": "Jueves 24 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Nochebuena: de lo que seguís solo hay NBA de la medianoche. El armado completo se hace a las 8:43.",
+  "note": "Nochebuena: de lo que seguís solo hubo NBA a la medianoche.",
   "off": [
    {
     "b": "Real Madrid",
@@ -14,7 +14,7 @@
    },
    {
     "b": "River",
-    "s": "Vuelve a entrenar el 5 y 6 de enero. Ponzio renovó hasta fines de 2028."
+    "s": "Vuelve a entrenar el 5 y 6 de enero. Según Infobae, negocia por el delantero Álex Arce."
    },
    {
     "b": "Deportivo Morón",
@@ -41,10 +41,10 @@
  "nba": {
   "callout": {
    "b": "Boston ganó su décimo seguido",
-   "s": "Celtics 107-104 a Portland en tiempo extra. Heat (110-143 con Bulls) y 76ers (97-124 con Rockets) perdieron por paliza."
+   "s": "Celtics 107-104 a Portland en tiempo extra. Anoche Warriors cayó 109-114 en Clippers y Nuggets le ganó 132-110 a Lakers."
   },
   "form": {},
-  "note": "Los tres partidos de medianoche seguían en juego al cierre, con parciales que pueden estar atrasados: Nuggets 107-82 a Lakers y Mavericks 90-87 a Kings al final del tercer cuarto; Clippers 66-57 a Warriors en el tercero. Posiciones sin esos tres partidos, calculadas con los resultados. Mañana es Navidad (ABC/ESPN en EE.UU., canal local sin confirmar); Nuggets en Warriors va a las 00:30 del sábado. Forma de los últimos 5 no disponible.",
+  "note": "Esta noche no hay partidos de NBA en la agenda. Mañana, Navidad, los juegos van también por Disney+ Premium. Nuggets en Warriors va a las 00:30 del sábado. Forma de los últimos 5 no disponible.",
   "stand": {
    "Este": [
     {
@@ -131,7 +131,7 @@
     },
     {
      "c": "LAL",
-     "l": 6,
+     "l": 7,
      "w": 23
     },
     {
@@ -152,17 +152,17 @@
     {
      "c": "DAL",
      "l": 11,
-     "w": 17
+     "w": 18
+    },
+    {
+     "c": "DEN",
+     "l": 12,
+     "w": 16
     },
     {
      "c": "POR",
      "l": 13,
      "w": 17
-    },
-    {
-     "c": "DEN",
-     "l": 12,
-     "w": 15
     },
     {
      "c": "OKC",
@@ -171,7 +171,7 @@
     },
     {
      "c": "GSW",
-     "l": 14,
+     "l": 15,
      "w": 15
     },
     {
@@ -192,11 +192,11 @@
     {
      "c": "LAC",
      "l": 23,
-     "w": 5
+     "w": 6
     },
     {
      "c": "SAC",
-     "l": 24,
+     "l": 25,
      "w": 4
     }
    ]
@@ -207,10 +207,10 @@
     "ch": "lp",
     "h": "SAC",
     "sc": {
-     "a": 90,
-     "h": 87
+     "a": 117,
+     "h": 111
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-24T00:00:00-03:00"
    },
    {
@@ -218,10 +218,10 @@
     "ch": "lp",
     "h": "LAL",
     "sc": {
-     "a": 107,
-     "h": 82
+     "a": 132,
+     "h": 110
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-24T00:00:00-03:00"
    },
    {
@@ -229,38 +229,38 @@
     "ch": "lp",
     "h": "LAC",
     "sc": {
-     "a": 57,
-     "h": 66
+     "a": 109,
+     "h": 114
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-24T00:30:00-03:00"
    }
   ],
   "tomorrow": [
    {
     "a": "SAS",
-    "ch": "lp",
+    "ch": "espn",
     "h": "NYK",
     "st": "sched",
     "t": "2026-12-25T14:00:00-03:00"
    },
    {
     "a": "MIA",
-    "ch": "lp",
+    "ch": "espn",
     "h": "BOS",
     "st": "sched",
     "t": "2026-12-25T16:30:00-03:00"
    },
    {
     "a": "PHI",
-    "ch": "lp",
+    "ch": "espn",
     "h": "LAL",
     "st": "sched",
     "t": "2026-12-25T19:00:00-03:00"
    },
    {
     "a": "OKC",
-    "ch": "lp",
+    "ch": "espn",
     "h": "MIN",
     "st": "sched",
     "t": "2026-12-25T22:00:00-03:00"
@@ -320,6 +320,11 @@
    {
     "h": "River",
     "items": [
+     {
+      "b": "Mercado de pases",
+      "k": "panel",
+      "s": "Según Infobae, River comprará otro 15% del pase de Tobías Andrada e inició gestiones por Álex Arce, de Independiente Rivadavia, que pediría 7 millones de dólares."
+     },
      {
       "b": "Plan 2027",
       "k": "panel",
@@ -503,6 +508,6 @@
    }
   ]
  },
- "updated": "2026-12-24T02:37:00-03:00",
+ "updated": "2026-12-24T08:51:00-03:00",
  "v": 1
 }
