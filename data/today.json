@@ -1,8 +1,8 @@
 {
- "dateLabel": "Jueves 24 de diciembre de 2026",
+ "dateLabel": "Viernes 25 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Nochebuena: de lo que seguís solo hubo NBA a la medianoche.",
+  "note": "Navidad: de lo que seguís solo hay NBA. El armado completo se hace a las 8:43.",
   "off": [
    {
     "b": "Real Madrid",
@@ -14,7 +14,7 @@
    },
    {
     "b": "River",
-    "s": "Vuelve a entrenar el 5 y 6 de enero. Según Infobae, negocia por el delantero Álex Arce."
+    "s": "Vuelve a entrenar el 5 y 6 de enero."
    },
    {
     "b": "Deportivo Morón",
@@ -40,11 +40,11 @@
  },
  "nba": {
   "callout": {
-   "b": "Boston ganó su décimo seguido",
-   "s": "Celtics 107-104 a Portland en tiempo extra. Anoche Warriors cayó 109-114 en Clippers y Nuggets le ganó 132-110 a Lakers."
+   "b": "Navidad con NBA desde las 14:00",
+   "s": "Spurs en Knicks, Heat en Celtics a las 16:30, Sixers en Lakers a las 19:00 y Thunder en Timberwolves a las 22:00. Nuggets en Warriors va a las 00:30 del sábado."
   },
   "form": {},
-  "note": "Esta noche no hay partidos de NBA en la agenda. Mañana, Navidad, los juegos van también por Disney+ Premium. Nuggets en Warriors va a las 00:30 del sábado. Forma de los últimos 5 no disponible.",
+  "note": "Los juegos de Navidad van también por Disney+ Premium. Los resultados de ayer son de la medianoche del miércoles al jueves; no hubo más partidos, así que las posiciones no cambian. Forma de los últimos 5 no disponible.",
   "stand": {
    "Este": [
     {
@@ -203,41 +203,6 @@
   },
   "today": [
    {
-    "a": "DAL",
-    "ch": "lp",
-    "h": "SAC",
-    "sc": {
-     "a": 117,
-     "h": 111
-    },
-    "st": "final",
-    "t": "2026-12-24T00:00:00-03:00"
-   },
-   {
-    "a": "DEN",
-    "ch": "lp",
-    "h": "LAL",
-    "sc": {
-     "a": 132,
-     "h": 110
-    },
-    "st": "final",
-    "t": "2026-12-24T00:00:00-03:00"
-   },
-   {
-    "a": "GSW",
-    "ch": "lp",
-    "h": "LAC",
-    "sc": {
-     "a": 109,
-     "h": 114
-    },
-    "st": "final",
-    "t": "2026-12-24T00:30:00-03:00"
-   }
-  ],
-  "tomorrow": [
-   {
     "a": "SAS",
     "ch": "espn",
     "h": "NYK",
@@ -266,51 +231,74 @@
     "t": "2026-12-25T22:00:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "DEN",
+    "ch": "espn",
+    "h": "GSW",
+    "st": "sched",
+    "t": "2026-12-26T00:30:00-03:00"
+   },
+   {
+    "a": "POR",
+    "ch": "lp",
+    "h": "WAS",
+    "st": "sched",
+    "t": "2026-12-26T15:00:00-03:00"
+   },
+   {
+    "a": "CHA",
+    "ch": "lp",
+    "h": "ATL",
+    "st": "sched",
+    "t": "2026-12-26T17:30:00-03:00"
+   },
+   {
+    "a": "IND",
+    "ch": "lp",
+    "h": "UTA",
+    "st": "sched",
+    "t": "2026-12-26T19:00:00-03:00"
+   },
+   {
+    "a": "NOP",
+    "ch": "lp",
+    "h": "BKN",
+    "st": "sched",
+    "t": "2026-12-26T20:00:00-03:00"
+   },
+   {
+    "a": "TOR",
+    "ch": "lp",
+    "h": "ORL",
+    "st": "sched",
+    "t": "2026-12-26T21:00:00-03:00"
+   },
+   {
+    "a": "DET",
+    "ch": "lp",
+    "h": "CHI",
+    "st": "sched",
+    "t": "2026-12-26T22:00:00-03:00"
+   },
+   {
+    "a": "PHX",
+    "ch": "ntv",
+    "h": "DAL",
+    "st": "sched",
+    "t": "2026-12-26T22:00:00-03:00"
+   }
+  ],
   "yesterday": [
+   {
+    "c": "LAL",
+    "r": "L",
+    "x": "110-132 vs Nuggets"
+   },
    {
     "c": "GSW",
     "r": "L",
-    "x": "118-128 vs Mavericks"
-   },
-   {
-    "c": "BOS",
-    "r": "W",
-    "x": "107-104 vs Trail Blazers"
-   },
-   {
-    "c": "MIA",
-    "r": "L",
-    "x": "110-143 vs Bulls"
-   },
-   {
-    "c": "PHI",
-    "r": "L",
-    "x": "97-124 vs Rockets"
-   },
-   {
-    "c": "CLE",
-    "r": "W",
-    "x": "125-112 en Wizards"
-   },
-   {
-    "c": "DET",
-    "r": "L",
-    "x": "102-129 en Hawks"
-   },
-   {
-    "c": "SAS",
-    "r": "W",
-    "x": "94-90 en Nets"
-   },
-   {
-    "c": "MIN",
-    "r": "W",
-    "x": "104-96 en Bucks"
-   },
-   {
-    "c": "OKC",
-    "r": "W",
-    "x": "108-98 en Pelicans"
+    "x": "109-114 en Clippers"
    }
   ]
  },
@@ -427,8 +415,8 @@
    }
   ],
   "manana": {
-   "label": "viernes 25",
-   "note": "Navidad: sin eventos conocidos de fútbol, tenis, motor o rugby. La NBA tiene su jornada especial desde las 14:00.",
+   "label": "sábado 26",
+   "note": "Sin eventos conocidos de fútbol, tenis, motor o rugby de lo que seguís. El armado completo se hace a las 8:43.",
    "rows": []
   },
   "motor": [
@@ -508,6 +496,6 @@
    }
   ]
  },
- "updated": "2026-12-24T08:51:00-03:00",
+ "updated": "2026-12-25T02:41:00-03:00",
  "v": 1
 }
