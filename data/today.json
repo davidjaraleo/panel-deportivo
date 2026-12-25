@@ -40,21 +40,21 @@
  },
  "nba": {
   "callout": {
-   "b": "Navidad con NBA desde las 14:00",
-   "s": "Spurs en Knicks, Heat en Celtics a las 16:30, Sixers en Lakers a las 19:00 y Thunder en Timberwolves a las 22:00. Nuggets en Warriors va a las 00:30 del sábado."
+   "b": "Navidad NBA: ganaron Spurs y Celtics",
+   "s": "Spurs 93-91 en Knicks y Celtics 131-85 a Heat. Sixers en Lakers está en juego; Thunder en Timberwolves va a las 22:00 y Nuggets en Warriors a las 00:30 del sábado."
   },
   "form": {},
-  "note": "Los partidos de Navidad van también por ESPN (Disney+ Premium). Ayer jugaron de tus equipos Lakers y Warriors (arranques de la medianoche del miércoles al jueves). Posiciones al 25 de diciembre, sin cambios. Celtics llega con 10 triunfos seguidos.",
+  "note": "Los partidos de Navidad van también por ESPN (Disney+ Premium). Ayer jugaron de tus equipos Lakers y Warriors (arranques de la medianoche del miércoles al jueves). Posiciones con los dos partidos de Navidad ya terminados. Celtics encadena 11 triunfos seguidos.",
   "stand": {
    "Este": [
     {
      "c": "BOS",
      "l": 8,
-     "w": 22
+     "w": 23
     },
     {
      "c": "MIA",
-     "l": 10,
+     "l": 11,
      "w": 20
     },
     {
@@ -79,7 +79,7 @@
     },
     {
      "c": "NYK",
-     "l": 15,
+     "l": 16,
      "w": 15
     },
     {
@@ -127,7 +127,7 @@
     {
      "c": "SAS",
      "l": 6,
-     "w": 26
+     "w": 27
     },
     {
      "c": "LAL",
@@ -206,21 +206,29 @@
     "a": "SAS",
     "ch": "espn",
     "h": "NYK",
-    "st": "sched",
+    "sc": {
+     "a": 93,
+     "h": 91
+    },
+    "st": "final",
     "t": "2026-12-25T14:00:00-03:00"
    },
    {
     "a": "MIA",
     "ch": "espn",
     "h": "BOS",
-    "st": "sched",
+    "sc": {
+     "a": 85,
+     "h": 131
+    },
+    "st": "final",
     "t": "2026-12-25T16:30:00-03:00"
    },
    {
     "a": "PHI",
     "ch": "espn",
     "h": "LAL",
-    "st": "sched",
+    "st": "live",
     "t": "2026-12-25T19:00:00-03:00"
    },
    {
@@ -501,6 +509,6 @@
    }
   ]
  },
- "updated": "2026-12-25T08:52:10-03:00",
+ "updated": "2026-12-25T19:29:00-03:00",
  "v": 1
 }
