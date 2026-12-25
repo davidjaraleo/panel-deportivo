@@ -2,7 +2,7 @@
  "dateLabel": "Viernes 25 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Navidad: de lo que seguís solo hay NBA. El armado completo se hace a las 8:43.",
+  "note": "Navidad: de lo que seguís solo hay NBA.",
   "off": [
    {
     "b": "Real Madrid",
@@ -44,7 +44,7 @@
    "s": "Spurs en Knicks, Heat en Celtics a las 16:30, Sixers en Lakers a las 19:00 y Thunder en Timberwolves a las 22:00. Nuggets en Warriors va a las 00:30 del sábado."
   },
   "form": {},
-  "note": "Los juegos de Navidad van también por Disney+ Premium. Los resultados de ayer son de la medianoche del miércoles al jueves; no hubo más partidos, así que las posiciones no cambian. Forma de los últimos 5 no disponible.",
+  "note": "Los partidos de Navidad van también por ESPN (Disney+ Premium). Ayer jugaron de tus equipos Lakers y Warriors (arranques de la medianoche del miércoles al jueves). Posiciones al 25 de diciembre, sin cambios. Celtics llega con 10 triunfos seguidos.",
   "stand": {
    "Este": [
     {
@@ -311,7 +311,7 @@
      {
       "b": "Mercado de pases",
       "k": "panel",
-      "s": "Según Infobae, River comprará otro 15% del pase de Tobías Andrada e inició gestiones por Álex Arce, de Independiente Rivadavia, que pediría 7 millones de dólares."
+      "s": "Según Infobae, River comprará otro 15% del pase de Tobías Andrada, inició gestiones por Álex Arce (Independiente Rivadavia pediría 7 millones de dólares) y no usaría la opción de compra por Fausto Vera."
      },
      {
       "b": "Plan 2027",
@@ -416,7 +416,7 @@
   ],
   "manana": {
    "label": "sábado 26",
-   "note": "Sin eventos conocidos de fútbol, tenis, motor o rugby de lo que seguís. El armado completo se hace a las 8:43.",
+   "note": "Sin eventos conocidos de fútbol, tenis, motor o rugby de lo que seguís.",
    "rows": []
   },
   "motor": [
@@ -483,6 +483,11 @@
     "h": "Lo último",
     "items": [
      {
+      "b": "Sinner, en duda para Australia",
+      "k": "panel",
+      "s": "Según EFE (25 de diciembre), Sinner se operó la rodilla el 24 de noviembre y su estado de cara al Abierto de Australia es una incógnita."
+     },
+     {
       "b": "Récord argentino en Challengers",
       "k": "panel",
       "s": "Argentina cerró 2026 con 24 títulos Challenger; Díaz Acosta ganó seis."
@@ -496,6 +501,6 @@
    }
   ]
  },
- "updated": "2026-12-25T02:41:00-03:00",
+ "updated": "2026-12-25T08:52:10-03:00",
  "v": 1
 }
