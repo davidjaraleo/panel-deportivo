@@ -1,8 +1,8 @@
 {
- "dateLabel": "Viernes 25 de diciembre de 2026",
+ "dateLabel": "Sábado 26 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Navidad: de lo que seguís solo hay NBA.",
+  "note": "De lo que seguís, hoy solo se conoce actividad de NBA. El armado completo es a las 8:43.",
   "off": [
    {
     "b": "Real Madrid",
@@ -40,11 +40,11 @@
  },
  "nba": {
   "callout": {
-   "b": "Navidad NBA: ganaron Spurs y Celtics",
-   "s": "Spurs 93-91 en Knicks y Celtics 131-85 a Heat. Sixers en Lakers está en juego; Thunder en Timberwolves va a las 22:00 y Nuggets en Warriors a las 00:30 del sábado."
+   "b": "Sixers aplastó a Lakers en Navidad: 126-104",
+   "s": "Thunder ganó 114-107 en Timberwolves. Warriors vs Nuggets seguía en juego: 84-92 al cierre del tercer cuarto."
   },
   "form": {},
-  "note": "Los partidos de Navidad van también por ESPN (Disney+ Premium). Ayer jugaron de tus equipos Lakers y Warriors (arranques de la medianoche del miércoles al jueves). Posiciones con los dos partidos de Navidad ya terminados. Celtics encadena 11 triunfos seguidos.",
+  "note": "Warriors vs Nuggets no había terminado al actualizar (84-92 tras tres cuartos). Posiciones con los resultados de Navidad menos ese partido. Horarios en hora argentina; el armado completo es a las 8:43.",
   "stand": {
    "Este": [
     {
@@ -60,7 +60,7 @@
     {
      "c": "PHI",
      "l": 11,
-     "w": 19
+     "w": 20
     },
     {
      "c": "ATL",
@@ -73,14 +73,14 @@
      "w": 17
     },
     {
-     "c": "ORL",
-     "l": 14,
-     "w": 15
+     "c": "NYK",
+     "l": 15,
+     "w": 16
     },
     {
-     "c": "NYK",
-     "l": 16,
-     "w": 15
+     "c": "ORL",
+     "l": 15,
+     "w": 14
     },
     {
      "c": "CLE",
@@ -131,7 +131,7 @@
     },
     {
      "c": "LAL",
-     "l": 7,
+     "l": 8,
      "w": 23
     },
     {
@@ -141,7 +141,7 @@
     },
     {
      "c": "MIN",
-     "l": 10,
+     "l": 11,
      "w": 21
     },
     {
@@ -167,7 +167,7 @@
     {
      "c": "OKC",
      "l": 14,
-     "w": 16
+     "w": 17
     },
     {
      "c": "GSW",
@@ -203,48 +203,14 @@
   },
   "today": [
    {
-    "a": "SAS",
-    "ch": "espn",
-    "h": "NYK",
-    "sc": {
-     "a": 93,
-     "h": 91
-    },
-    "st": "final",
-    "t": "2026-12-25T14:00:00-03:00"
-   },
-   {
-    "a": "MIA",
-    "ch": "espn",
-    "h": "BOS",
-    "sc": {
-     "a": 85,
-     "h": 131
-    },
-    "st": "final",
-    "t": "2026-12-25T16:30:00-03:00"
-   },
-   {
-    "a": "PHI",
-    "ch": "espn",
-    "h": "LAL",
-    "st": "live",
-    "t": "2026-12-25T19:00:00-03:00"
-   },
-   {
-    "a": "OKC",
-    "ch": "espn",
-    "h": "MIN",
-    "st": "sched",
-    "t": "2026-12-25T22:00:00-03:00"
-   }
-  ],
-  "tomorrow": [
-   {
     "a": "DEN",
     "ch": "espn",
     "h": "GSW",
-    "st": "sched",
+    "sc": {
+     "a": 92,
+     "h": 84
+    },
+    "st": "live",
     "t": "2026-12-26T00:30:00-03:00"
    },
    {
@@ -297,16 +263,134 @@
     "t": "2026-12-26T22:00:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "MEM",
+    "ch": "lp",
+    "h": "LAC",
+    "st": "sched",
+    "t": "2026-12-27T00:30:00-03:00"
+   },
+   {
+    "a": "OKC",
+    "ch": "lp",
+    "h": "HOU",
+    "st": "sched",
+    "t": "2026-12-27T17:30:00-03:00"
+   },
+   {
+    "a": "UTA",
+    "ch": "lp",
+    "h": "SAC",
+    "st": "sched",
+    "t": "2026-12-27T20:00:00-03:00"
+   },
+   {
+    "a": "MIL",
+    "ch": "lp",
+    "h": "ORL",
+    "st": "sched",
+    "t": "2026-12-27T20:00:00-03:00"
+   },
+   {
+    "a": "BKN",
+    "ch": "lp",
+    "h": "NYK",
+    "st": "sched",
+    "t": "2026-12-27T20:00:00-03:00"
+   },
+   {
+    "a": "CHA",
+    "ch": "lp",
+    "h": "MIA",
+    "st": "sched",
+    "t": "2026-12-27T20:00:00-03:00"
+   },
+   {
+    "a": "WAS",
+    "ch": "lp",
+    "h": "CLE",
+    "st": "sched",
+    "t": "2026-12-27T20:00:00-03:00"
+   },
+   {
+    "a": "ATL",
+    "ch": "lp",
+    "h": "SAS",
+    "st": "sched",
+    "t": "2026-12-27T21:00:00-03:00"
+   },
+   {
+    "a": "POR",
+    "ch": "lp",
+    "h": "DET",
+    "st": "sched",
+    "t": "2026-12-27T21:00:00-03:00"
+   },
+   {
+    "a": "IND",
+    "ch": "lp",
+    "h": "DEN",
+    "st": "sched",
+    "t": "2026-12-27T22:00:00-03:00"
+   },
+   {
+    "a": "MIN",
+    "ch": "lp",
+    "h": "GSW",
+    "st": "sched",
+    "t": "2026-12-27T22:30:00-03:00"
+   },
+   {
+    "a": "MEM",
+    "ch": "ntv",
+    "h": "LAL",
+    "st": "sched",
+    "t": "2026-12-27T23:00:00-03:00"
+   },
+   {
+    "a": "PHI",
+    "ch": "lp",
+    "h": "LAC",
+    "st": "sched",
+    "t": "2026-12-27T23:00:00-03:00"
+   }
+  ],
   "yesterday": [
+   {
+    "c": "SAS",
+    "r": "W",
+    "x": "93-91 en Knicks"
+   },
+   {
+    "c": "BOS",
+    "r": "W",
+    "x": "131-85 vs Heat"
+   },
+   {
+    "c": "MIA",
+    "r": "L",
+    "x": "85-131 en Celtics"
+   },
+   {
+    "c": "PHI",
+    "r": "W",
+    "x": "126-104 en Lakers"
+   },
    {
     "c": "LAL",
     "r": "L",
-    "x": "110-132 vs Nuggets"
+    "x": "104-126 vs 76ers"
    },
    {
-    "c": "GSW",
+    "c": "OKC",
+    "r": "W",
+    "x": "114-107 en Timberwolves"
+   },
+   {
+    "c": "MIN",
     "r": "L",
-    "x": "109-114 en Clippers"
+    "x": "107-114 vs Thunder"
    }
   ]
  },
@@ -423,7 +507,7 @@
    }
   ],
   "manana": {
-   "label": "sábado 26",
+   "label": "domingo 27",
    "note": "Sin eventos conocidos de fútbol, tenis, motor o rugby de lo que seguís.",
    "rows": []
   },
@@ -509,6 +593,6 @@
    }
   ]
  },
- "updated": "2026-12-25T19:29:00-03:00",
+ "updated": "2026-12-26T02:43:00-03:00",
  "v": 1
 }
