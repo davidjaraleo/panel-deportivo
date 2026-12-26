@@ -2,7 +2,7 @@
  "dateLabel": "Sábado 26 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "De lo que seguís, hoy solo se conoce actividad de NBA. El armado completo es a las 8:43.",
+  "note": "De lo que seguís, hoy solo hay actividad de NBA: Pistons visita a Bulls a las 22:00.",
   "off": [
    {
     "b": "Real Madrid",
@@ -22,7 +22,7 @@
    },
    {
     "b": "Tenis",
-    "s": "Receso de temporada: sin partidos conocidos del top-10 ni de argentinos hoy."
+    "s": "Receso de temporada: sin partidos conocidos del top-10 ATP ni de argentinos hoy."
    },
    {
     "b": "Colapinto y Duerksen",
@@ -40,11 +40,11 @@
  },
  "nba": {
   "callout": {
-   "b": "Sixers aplastó a Lakers en Navidad: 126-104",
-   "s": "Thunder ganó 114-107 en Timberwolves. Warriors vs Nuggets seguía en juego: 84-92 al cierre del tercer cuarto."
+   "b": "Nuggets le ganó 116-108 a Warriors en Navidad",
+   "s": "Triple-doble de Jokic (22 puntos, 14 rebotes, 14 asistencias), 27 de Murray y 23 de Curry. Además, Sixers 126-104 a Lakers y Thunder 114-107 en Timberwolves."
   },
   "form": {},
-  "note": "Warriors vs Nuggets no había terminado al actualizar (84-92 tras tres cuartos). Posiciones con los resultados de Navidad menos ese partido. Horarios en hora argentina; el armado completo es a las 8:43.",
+  "note": "Posiciones calculadas con todos los resultados de Navidad. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -157,7 +157,7 @@
     {
      "c": "DEN",
      "l": 12,
-     "w": 16
+     "w": 17
     },
     {
      "c": "POR",
@@ -170,13 +170,13 @@
      "w": 17
     },
     {
-     "c": "GSW",
+     "c": "PHX",
      "l": 15,
      "w": 15
     },
     {
-     "c": "PHX",
-     "l": 15,
+     "c": "GSW",
+     "l": 16,
      "w": 15
     },
     {
@@ -207,10 +207,10 @@
     "ch": "espn",
     "h": "GSW",
     "sc": {
-     "a": 92,
-     "h": 84
+     "a": 116,
+     "h": 108
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-26T00:30:00-03:00"
    },
    {
@@ -403,7 +403,7 @@
      {
       "b": "Mercado de pases",
       "k": "panel",
-      "s": "Según Infobae, River comprará otro 15% del pase de Tobías Andrada, inició gestiones por Álex Arce (Independiente Rivadavia pediría 7 millones de dólares) y no usaría la opción de compra por Fausto Vera."
+      "s": "Según Infobae, River abrió negociaciones por Álex Arce (Independiente Rivadavia pide 7 millones de dólares), compraría otro 15% del pase de Tobías Andrada y no usaría la opción de compra por Fausto Vera."
      },
      {
       "b": "Plan 2027",
@@ -499,6 +499,11 @@
     "h": "Deportivo Morón",
     "items": [
      {
+      "b": "Elecciones en el club",
+      "k": "panel",
+      "s": "Según Diario Anticipos, Juan Carlos Pini ganó las elecciones del 20 de diciembre y seguirá como presidente en 2027-2029. Walter Otta continuaría como entrenador."
+     },
+     {
       "b": "Copa Argentina 2027: Instituto vs Deportivo Morón",
       "k": "panel",
       "s": "32avos de final, a partido único. Fecha, hora, sede y canal sin confirmar."
@@ -593,6 +598,6 @@
    }
   ]
  },
- "updated": "2026-12-26T02:43:00-03:00",
+ "updated": "2026-12-26T08:52:00-03:00",
  "v": 1
 }
