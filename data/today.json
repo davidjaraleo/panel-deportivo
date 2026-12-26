@@ -44,7 +44,7 @@
    "s": "Triple-doble de Jokic (22 puntos, 14 rebotes, 14 asistencias), 27 de Murray y 23 de Curry. Además, Sixers 126-104 a Lakers y Thunder 114-107 en Timberwolves."
   },
   "form": {},
-  "note": "Posiciones calculadas con todos los resultados de Navidad. Horarios en hora argentina.",
+  "note": "Posiciones con Wizards 123-113 Trail Blazers incluido. Marcador en juego según la última consulta. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -108,13 +108,13 @@
      "w": 11
     },
     {
-     "c": "BKN",
-     "l": 19,
-     "w": 11
-    },
-    {
      "c": "WAS",
      "l": 20,
+     "w": 12
+    },
+    {
+     "c": "BKN",
+     "l": 19,
      "w": 11
     },
     {
@@ -161,7 +161,7 @@
     },
     {
      "c": "POR",
-     "l": 13,
+     "l": 14,
      "w": 17
     },
     {
@@ -217,21 +217,29 @@
     "a": "POR",
     "ch": "lp",
     "h": "WAS",
-    "st": "sched",
+    "sc": {
+     "a": 113,
+     "h": 123
+    },
+    "st": "final",
     "t": "2026-12-26T15:00:00-03:00"
    },
    {
     "a": "CHA",
     "ch": "lp",
     "h": "ATL",
-    "st": "sched",
+    "sc": {
+     "a": 97,
+     "h": 96
+    },
+    "st": "live",
     "t": "2026-12-26T17:30:00-03:00"
    },
    {
     "a": "IND",
     "ch": "lp",
     "h": "UTA",
-    "st": "sched",
+    "st": "live",
     "t": "2026-12-26T19:00:00-03:00"
    },
    {
@@ -598,6 +606,6 @@
    }
   ]
  },
- "updated": "2026-12-26T08:52:00-03:00",
+ "updated": "2026-12-26T19:26:00-03:00",
  "v": 1
 }
