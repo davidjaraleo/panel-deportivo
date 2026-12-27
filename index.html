@@ -289,14 +289,41 @@ var NICK = {
   SAC:'Kings', DAL:'Mavericks', SAS:'Spurs', TOR:'Raptors', UTA:'Jazz', WAS:'Wizards'
 };
 var ESTE = ['ATL','BOS','BKN','CHA','CHI','CLE','DET','IND','MIA','MIL','NYK','ORL','PHI','TOR','WAS'];
-/* Lo que se puede seguir además de la NBA. Para sumar uno: agregarlo acá y pedirlo en las tareas que cargan los datos.
+var LIGAS = { arg:'Argentina', premier:'Inglaterra · Premier League', laliga:'España · LaLiga', seriea:'Italia · Serie A',
+  bundesliga:'Alemania · Bundesliga', ligue1:'Francia · Ligue 1' };
+var TORNEO = { premier:'Premier League', laliga:'LaLiga', seriea:'Serie A', bundesliga:'Bundesliga', ligue1:'Ligue 1', champions:'Champions League' };
+/* Lo que se puede seguir además de la NBA. nuevo:true = no viene elegido de entrada. Para sumar uno: agregarlo acá y pedirlo en las tareas que cargan los datos.
    re: cómo se reconoce en los textos de los datos. */
 var CATALOG = [
   { sport:'fut', label:'Fútbol', items:[
-    { id:'river', name:'River Plate', short:'River', ab:'CARP', col:['#f4f4f4','#d0142c'], re:/\bRiver\b/ },
-    { id:'moron', name:'Deportivo Morón', short:'Dep. Morón', ab:'CDM', col:['#c8102e','#ffffff'], re:/Morón/ },
-    { id:'madrid', name:'Real Madrid', short:'Real Madrid', ab:'RMA', col:['#f4f4f4','#c9a227'], re:/Real Madrid/ },
-    { id:'como', name:'Como (Italia)', short:'Como', ab:'COM', col:['#1b4fa0','#ffffff'], re:/(^|[^A-Za-zÀ-ÿ])Como(?![A-Za-zÀ-ÿ])/ } ] },
+    { id:'river', liga:'arg', name:'River Plate', short:'River', ab:'CARP', col:['#f4f4f4','#d0142c'], re:/\bRiver\b/ },
+    { id:'moron', liga:'arg', name:'Deportivo Morón', short:'Dep. Morón', ab:'CDM', col:['#c8102e','#ffffff'], re:/Morón/ },
+    { id:'arsenal', liga:'premier', name:'Arsenal', short:'Arsenal', ab:'ARS', col:['#db0007','#ffffff'], nuevo:true, re:/\bArsenal\b/ },
+    { id:'chelsea', liga:'premier', name:'Chelsea', short:'Chelsea', ab:'CHE', col:['#034694','#ffffff'], nuevo:true, re:/Chelsea/ },
+    { id:'liverpool', liga:'premier', name:'Liverpool', short:'Liverpool', ab:'LIV', col:['#c8102e','#00b2a9'], nuevo:true, re:/Liverpool/ },
+    { id:'mancity', liga:'premier', name:'Manchester City', short:'Man. City', ab:'MCI', col:['#6cabdd','#1c2c5b'], nuevo:true, re:/Man(chester|\.) City/ },
+    { id:'manutd', liga:'premier', name:'Manchester United', short:'Man. United', ab:'MUN', col:['#da291c','#fbe122'], nuevo:true, re:/Man(chester|\.) United/ },
+    { id:'madrid', liga:'laliga', name:'Real Madrid', short:'Real Madrid', ab:'RMA', col:['#f4f4f4','#c9a227'], re:/Real Madrid/ },
+    { id:'barcelona', liga:'laliga', name:'Barcelona', short:'Barcelona', ab:'BAR', col:['#a50044','#004d98'], nuevo:true, re:/Barcelona/ },
+    { id:'atletico', liga:'laliga', name:'Atlético de Madrid', short:'Atlético Madrid', ab:'ATM', col:['#cb3524','#ffffff'], nuevo:true, re:/Atlético( de)? Madrid/ },
+    { id:'athletic', liga:'laliga', name:'Athletic de Bilbao', short:'Athletic', ab:'ATH', col:['#ee2523','#ffffff'], nuevo:true, re:/Athletic( Club| de| Bilbao)/ },
+    { id:'sevilla', liga:'laliga', name:'Sevilla', short:'Sevilla', ab:'SEV', col:['#f4f4f4','#d8202a'], nuevo:true, re:/Sevilla/ },
+    { id:'juventus', liga:'seriea', name:'Juventus', short:'Juventus', ab:'JUV', col:['#111111','#ffffff'], nuevo:true, re:/Juventus/ },
+    { id:'inter', liga:'seriea', name:'Inter', short:'Inter', ab:'INT', col:['#0068a8','#111111'], nuevo:true, re:/\bInter(?! (Miami|de Porto))\b/ },
+    { id:'milan', liga:'seriea', name:'Milan', short:'Milan', ab:'MIL', col:['#fb090b','#111111'], nuevo:true, re:/\bMilan\b/ },
+    { id:'napoli', liga:'seriea', name:'Napoli', short:'Napoli', ab:'NAP', col:['#12a0d7','#ffffff'], nuevo:true, re:/Napoli|Nápoles/ },
+    { id:'roma', liga:'seriea', name:'Roma', short:'Roma', ab:'ROM', col:['#8e1f2f','#f0bc42'], nuevo:true, re:/\bRoma\b/ },
+    { id:'como', liga:'seriea', name:'Como (Italia)', short:'Como', ab:'COM', col:['#1b4fa0','#ffffff'], re:/(^|[^A-Za-zÀ-ÿ])Como(?![A-Za-zÀ-ÿ])/ },
+    { id:'bayern', liga:'bundesliga', name:'Bayern Múnich', short:'Bayern', ab:'BAY', col:['#dc052d','#0066b2'], nuevo:true, re:/Bayern/ },
+    { id:'dortmund', liga:'bundesliga', name:'Borussia Dortmund', short:'Dortmund', ab:'BVB', col:['#fde100','#111111'], nuevo:true, re:/Dortmund/ },
+    { id:'leverkusen', liga:'bundesliga', name:'Bayer Leverkusen', short:'Leverkusen', ab:'B04', col:['#e32221','#111111'], nuevo:true, re:/Leverkusen/ },
+    { id:'leipzig', liga:'bundesliga', name:'RB Leipzig', short:'Leipzig', ab:'RBL', col:['#f4f4f4','#dd0741'], nuevo:true, re:/Leipzig/ },
+    { id:'frankfurt', liga:'bundesliga', name:'Eintracht Frankfurt', short:'Frankfurt', ab:'SGE', col:['#111111','#e1000f'], nuevo:true, re:/Frankfurt/ },
+    { id:'psg', liga:'ligue1', name:'Paris Saint-Germain', short:'PSG', ab:'PSG', col:['#004170','#da291c'], nuevo:true, re:/PSG|Paris Saint-Germain/ },
+    { id:'marsella', liga:'ligue1', name:'Olympique de Marsella', short:'Marsella', ab:'OM', col:['#f4f4f4','#2faee0'], nuevo:true, re:/Marsella|Marseille/ },
+    { id:'lyon', liga:'ligue1', name:'Olympique de Lyon', short:'Lyon', ab:'OL', col:['#f4f4f4','#14387f'], nuevo:true, re:/\bLyon\b/ },
+    { id:'monaco', liga:'ligue1', name:'Mónaco', short:'Mónaco', ab:'ASM', col:['#e63031','#ffffff'], nuevo:true, re:/M[oó]naco/ },
+    { id:'lille', liga:'ligue1', name:'Lille', short:'Lille', ab:'LIL', col:['#e01e13','#24216a'], nuevo:true, re:/Lille/ } ] },
   { sport:'ten', label:'Tenis', items:[
     { id:'tenis', name:'Top 10 ATP y argentinos', short:'Top 10 y argentinos', ab:'ATP', col:['#4b6b1e','#d4e157'], re:/\bTenis\b/i } ] },
   { sport:'mot', label:'Automovilismo', items:[
@@ -320,8 +347,7 @@ var COL = {
 };
 /* Todavía sin datos: se muestran en gris para saber qué viene. */
 var SOON = {
-  fut:[['BOC','Boca'], ['RAC','Racing'], ['IND','Independiente'], ['SLO','San Lorenzo'], ['BAR','Barcelona'], ['ATM','Atlético Madrid'],
-    ['INT','Inter'], ['JUV','Juventus'], ['LIV','Liverpool'], ['MCI','Man. City']]
+  fut:[['BOC','Boca'], ['RAC','Racing'], ['IND','Independiente'], ['SLO','San Lorenzo']]
 };
 var SOON_SPORTS = ['Fútbol americano (NFL)', 'Hockey sobre hielo (NHL)', 'Golf', 'UFC y artes marciales', 'Boxeo', 'Vóley', 'Hockey sobre césped', 'MotoGP'];
 var ITEMS = [];
@@ -333,7 +359,7 @@ var MINE, FAV, OTHER;
 function setDefaults() {
   MINE = ['BOS','PHI','CLE','DET','MIA','MIN','OKC','GSW','LAL','SAS'];
   FAV = ['GSW','MIA'];
-  OTHER = ITEMS.map(function (i) { return i.id; });
+  OTHER = ITEMS.filter(function (i) { return !i.nuevo; }).map(function (i) { return i.id; });
 }
 function loadPicks() {
   setDefaults();
@@ -353,17 +379,18 @@ function followsSport(sport) {
   if (sport === 'nba') return MINE.length > 0;
   return ITEMS.some(function (i) { return i.sport === sport && follows(i.id); });
 }
-function named(text) { return ITEMS.filter(function (i) { return i.re.test(text || ''); }); }
+function item(id) { return ITEMS.filter(function (i) { return i.id === id; })[0]; }
+function named(text, sport) { return ITEMS.filter(function (i) { return (!sport || i.sport === sport) && i.re.test(text || ''); }); }
 /* Si el texto nombra algo del catálogo, manda eso; si no, alcanza con seguir ese deporte. */
 function wanted(text, sport) {
-  var n = named(text);
+  var n = named(text, sport);
   if (n.length) return n.some(function (i) { return follows(i.id); });
   return !sport || followsSport(sport);
 }
 function filterSections(secs, sport) {
   return (secs || []).map(function (s) {
     var sp = sport === 'rug' && /MLB|béisbol/i.test(s.h || '') ? 'mlb' : sport;
-    if (named(s.h).length) return wanted(s.h, sp) ? s : null;
+    if (named(s.h, sp).length) return wanted(s.h, sp) ? s : null;
     var items = (s.items || []).filter(function (i) { return wanted([i.b, i.title, i.tag].join(' '), i.sport || sp); });
     return items.length ? Object.assign({}, s, { items:items }) : null;
   }).filter(Boolean);
@@ -376,7 +403,7 @@ function rowSport(r) {
   return '';
 }
 /* Las notas generales hablan de toda la selección original: se ocultan si se sacó algo de ella. */
-function generalNote(x) { return x && OTHER.length === ITEMS.length && MINE.length ? '<p class="note">' + esc(x) + '</p>' : ''; }
+function generalNote(x) { return x && MINE.length && ITEMS.every(function (i) { return i.nuevo || follows(i.id); }) ? '<p class="note">' + esc(x) + '</p>' : ''; }
 loadPicks();
 var CHAN = {
   lp:['lp','League Pass'],
@@ -395,6 +422,7 @@ function legend(draws) {
 
 /* ---------- Datos del día (vienen de la base; si no hay, usa la copia embebida) ---------- */
 var D = JSON.parse(document.getElementById('snap').textContent);
+var F = {};
 
 /* ---------- Utilidades ---------- */
 function esc(s) {
@@ -555,8 +583,48 @@ function renderItem(it) {
   return '<div class="panel"><b>' + esc(it.b) + '</b><span>' + esc(it.s) + '</span></div>';
 }
 function clubForm(h) {
-  var n = named(h);
-  return n.length === 1 ? dots((D.forma || {})[n[0].id]) : '';
+  var n = named(h, 'fut');
+  return n.length === 1 ? clubTag(n[0].id) : '';
+}
+/* ---------- Fútbol europeo (data/futbol.json) ---------- */
+function clubTag(id) {
+  var t = (F.tabla || {})[id];
+  return dots((F.forma || {})[id] || (item(id).liga === 'arg' ? (D.forma || {})[id] : null)) + (t ? ' <small>' + t[0] + '° · ' + t[4] + ' pts</small>' : '');
+}
+function clubName(x) { var i = item(x); return i ? i.name.replace(' (Italia)', '') : x; }
+function dayName(iso) {
+  return new Intl.DateTimeFormat('es-AR', { timeZone:'America/Argentina/Buenos_Aires', weekday:'long', day:'numeric', month:'long' }).format(new Date(iso)).replace(',', '');
+}
+function matchCard(p, id, withDay) {
+  var done = p[4] === 'final', chips = [], mine = id ? [id] : p.slice(2, 4).filter(follows);
+  if (done || p[4] === 'vivo') {
+    var dif = p[5] - p[6], k = '';
+    if (mine.length === 1 && dif) k = (dif > 0) === (p[2] === mine[0]) ? 'win' : 'loss';
+    chips.push(chip(done ? k : 'live', (done ? '' : 'En juego ') + p[5] + '-' + p[6]));
+  }
+  if (!done) chips.push(p[7] ? chip('espn', p[7]) : chip('unk', 'Canal sin confirmar'));
+  return evCard({ sport:'fut', t:p[0], dur:120, st:done ? 'final' : 'sched', tag:(TORNEO[p[1]] || '') + (withDay ? ' · ' + dayName(p[0]) : ''),
+    title:clubName(p[2]) + ' vs ' + clubName(p[3]), sub:'', chips:chips });
+}
+function euroSections() {
+  return ITEMS.filter(function (i) { return i.nuevo && follows(i.id); }).map(function (i) {
+    var ps = (F.partidos || []).filter(function (p) { return p[2] === i.id || p[3] === i.id; });
+    var next = ps.filter(function (p) { return p[4] !== 'final'; })[0], last = ps.filter(function (p) { return p[4] === 'final'; }).pop();
+    return '<section><h2>' + esc(i.name) + clubTag(i.id) + '</h2>' + (next ? matchCard(next, i.id, true) : '<p class="note">Próximo partido sin confirmar.</p>') +
+      (last ? matchCard(last, i.id, true) : '') + '</section>';
+  }).join('');
+}
+/* Partidos de un día que no estén ya entre los eventos cargados a mano. */
+function euroOn(day, texts) {
+  return (F.partidos || []).filter(function (p) {
+    if (p[0].slice(0, 10) !== day || !(follows(p[2]) || follows(p[3]))) return false;
+    return !texts.some(function (t) { return [p[2], p[3]].some(function (x) { var i = item(x); return i && i.re.test(t); }); });
+  });
+}
+function panelDay(plus) {
+  var d = new Date(String(D.updated).slice(0, 10) + 'T12:00:00Z');
+  d.setUTCDate(d.getUTCDate() + (plus || 0));
+  return d.toISOString().slice(0, 10);
 }
 function renderSections(secs) {
   return (secs || []).map(function (s) {
@@ -605,6 +673,8 @@ VIEWS.hoy = function () {
   var items = [];
   trackedToday().forEach(function (g) { items.push({ t:g.t, done:g.st === 'final', html:nbaEv(g) }); });
   ((D.hoy || {}).events || []).filter(function (e) { return wanted([e.title, e.tag].join(' '), e.sport); }).forEach(function (e) { items.push({ t:e.t, done:e.st === 'final', html:evFromData(e) }); });
+  euroOn(panelDay(), ((D.hoy || {}).events || []).filter(function (e) { return e.sport === 'fut'; }).map(function (e) { return e.title; }))
+    .forEach(function (p) { items.push({ t:p[0], done:p[4] === 'final', html:matchCard(p) }); });
   items.sort(function (a, b) { return a.t < b.t ? -1 : a.t > b.t ? 1 : 0; });
   var pend = items.filter(function (i) { return !i.done; });
   var done = items.filter(function (i) { return i.done; });
@@ -644,9 +714,9 @@ VIEWS.liga = function () {
 
 [['futbol','fut'], ['tenis','ten'], ['motor','mot'], ['rugby','rug']].forEach(function (k) {
   VIEWS[k[0]] = function () {
-    var html = renderSections(filterSections((D.tabs || {})[k[0]], k[1]));
+    var html = renderSections(filterSections((D.tabs || {})[k[0]], k[1])) + (k[1] === 'fut' ? euroSections() : '');
     return staleBanner() + (html || '<div class="callout"><b>Sin novedades</b><span>Hoy no hay datos de lo que seguís en esta sección.</span></div>') +
-      (html.indexOf('class="dots"') >= 0 ? legend(true) + '<p class="note">Cuentan todas las competencias. Un partido definido por penales figura como empate.</p>' : '');
+      (html.indexOf('class="dots"') >= 0 ? legend(true) + '<p class="note">En los equipos europeos cuentan los partidos de liga; en River y Morón, todas las competencias. Un partido definido por penales figura como empate.</p>' : '');
   };
 });
 
@@ -662,6 +732,9 @@ VIEWS.manana = function () {
     if (hasNba && /^NBA\b/.test(String(r.what) + '')) return;
     if (!wanted([r.who, r.what].join(' '), rowSport(r))) return;
     rows.push(r);
+  });
+  euroOn(panelDay(1), rows.map(function (r) { return r.who + ' ' + r.what; })).forEach(function (p) {
+    rows.push({ t:p[0], who:clubName(p[2]) + ' vs ' + clubName(p[3]), what:TORNEO[p[1]], right:p[7] || 'Canal sin confirmar' });
   });
   rows.sort(function (a, b) { var x = hhmm(a.t), y = hhmm(b.t); return x < y ? -1 : x > y ? 1 : 0; });
   var html = rows.map(function (r) {
@@ -716,6 +789,11 @@ function group(sport, label, body, all) {
     (all ? '<div class="all"><button type="button" data-all="1">Marcar todos</button><button type="button" data-all="0">Quitar todos</button></div>' : '') + body +
     (soon ? '<h3>Próximamente</h3>' + grid(soon, 'soon') : '') + '</div></details>';
 }
+function byLeague(items) {
+  function tiles(list) { return grid(list.map(function (i) { return optTile(i.id, i.name, i.short, i.ab, i.col, follows(i.id)); }).join('')); }
+  if (!items[0].liga) return tiles(items);
+  return Object.keys(LIGAS).map(function (l) { return '<h3>' + LIGAS[l] + '</h3>' + tiles(items.filter(function (i) { return i.liga === l; })); }).join('');
+}
 function paintMenu() {
   var codes = Object.keys(TEAMS).sort(function (a, b) { return NICK[a] < NICK[b] ? -1 : 1; });
   function conf(este) {
@@ -724,7 +802,7 @@ function paintMenu() {
   }
   var groups = [{ sport:'nba', html:group('nba', 'NBA', '<h3>Conferencia Este</h3>' + conf(true) + '<h3>Conferencia Oeste</h3>' + conf(false), true) }]
     .concat(CATALOG.map(function (g) {
-      return { sport:g.sport, html:group(g.sport, g.label, grid(g.items.map(function (i) { return optTile(i.id, i.name, i.short, i.ab, i.col, follows(i.id)); }).join(''))) };
+      return { sport:g.sport, html:group(g.sport, g.label, byLeague(g.items)) };
     }));
   function pick(on) { return groups.filter(function (g) { return followsSport(g.sport) === on; }).map(function (g) { return g.html; }).join(''); }
   var off = pick(false);
@@ -818,6 +896,9 @@ function loadData(manual) {
   loading = true;
   var btn = document.getElementById('refresh'), status = document.getElementById('status');
   if (manual) { btn.disabled = true; btn.textContent = 'Buscando…'; }
+  fetch('data/futbol.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (f) {
+    if (f && f.v === 1 && f.updated !== F.updated) { F = f; render(true); }
+  }).catch(function () {});
   fetch('data/today.json', { cache: 'no-store' }).then(function (r) {
     if (!r.ok) throw new Error(r.status);
     var saved = r.headers.get('x-saved-copy') === '1';

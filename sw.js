@@ -1,6 +1,6 @@
 // Red primero; si no hay conexión (o tarda más de 5 s), usa la última copia guardada.
-const CACHE = 'panel-v1';
-const FILES = ['./', 'manifest.webmanifest', 'data/today.json', 'icons/icon-192.png',
+const CACHE = 'panel-v2';
+const FILES = ['./', 'manifest.webmanifest', 'data/today.json', 'data/futbol.json', 'icons/icon-192.png',
   'fonts/barlow-400.woff2', 'fonts/barlow-500.woff2', 'fonts/barlow-600.woff2',
   'fonts/barlow-condensed-500.woff2', 'fonts/barlow-condensed-600.woff2', 'fonts/barlow-condensed-700.woff2'];
 
