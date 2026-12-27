@@ -11,9 +11,10 @@
     ],
     "dur": 100,
     "k": "ev",
+    "res": "5-7, 3-6",
     "sport": "ten",
-    "st": "sched",
-    "sub": "Riad. No suma puntos ATP.",
+    "st": "final",
+    "sub": "Ganó Musetti y jugará la semifinal con Alcaraz. No suma puntos ATP.",
     "t": "2026-12-27T13:30:00-03:00",
     "tag": "Six Kings Slam · cuartos · exhibición",
     "title": "Medvedev vs Musetti"
@@ -27,9 +28,11 @@
     ],
     "dur": 100,
     "k": "ev",
+    "res": "7-6, 6-3",
+    "resk": "win",
     "sport": "ten",
-    "st": "sched",
-    "sub": "No antes de las 15:00. No suma puntos ATP.",
+    "st": "final",
+    "sub": "Ganó Zverev y jugará la semifinal con Djokovic. No suma puntos ATP.",
     "t": "2026-12-27T15:00:00-03:00",
     "tag": "Six Kings Slam · cuartos · exhibición",
     "title": "Zverev vs Ruud"
@@ -457,7 +460,11 @@
     "a": "OKC",
     "ch": "lp",
     "h": "HOU",
-    "st": "sched",
+    "sc": {
+     "a": 58,
+     "h": 60
+    },
+    "st": "live",
     "t": "2026-12-27T17:30:00-03:00"
    },
    {
@@ -698,13 +705,13 @@
     {
      "right": "Netflix",
      "t": "13:30",
-     "what": "Alcaraz vs ganador de Medvedev-Musetti",
+     "what": "Musetti vs Alcaraz",
      "who": "Six Kings Slam"
     },
     {
      "right": "Netflix",
      "t": "15:00",
-     "what": "Djokovic vs ganador de Zverev-Ruud",
+     "what": "Zverev vs Djokovic",
      "who": "Six Kings Slam"
     }
    ]
@@ -771,9 +778,10 @@
       ],
       "dur": 100,
       "k": "ev",
+      "res": "5-7, 3-6",
       "sport": "ten",
-      "st": "sched",
-      "sub": "Riad. No suma puntos ATP.",
+      "st": "final",
+      "sub": "Ganó Musetti y jugará la semifinal con Alcaraz. No suma puntos ATP.",
       "t": "2026-12-27T13:30:00-03:00",
       "tag": "Hoy · cuartos",
       "title": "Medvedev vs Musetti"
@@ -787,9 +795,11 @@
       ],
       "dur": 100,
       "k": "ev",
+      "res": "7-6, 6-3",
+      "resk": "win",
       "sport": "ten",
-      "st": "sched",
-      "sub": "No antes de las 15:00.",
+      "st": "final",
+      "sub": "Ganó Zverev y jugará la semifinal con Djokovic. No suma puntos ATP.",
       "t": "2026-12-27T15:00:00-03:00",
       "tag": "Hoy · cuartos",
       "title": "Zverev vs Ruud"
@@ -797,7 +807,7 @@
      {
       "b": "Sigue el torneo",
       "k": "panel",
-      "s": "Semifinales el lunes 28: Alcaraz y Djokovic entran directo. Descanso el martes 29. Final el miércoles 30."
+      "s": "Semifinales el lunes 28: Musetti vs Alcaraz (13:30) y después Zverev vs Djokovic. Descanso el martes 29. Final el miércoles 30."
      }
     ]
    },
@@ -818,7 +828,7 @@
    }
   ]
  },
- "updated": "2026-12-27T08:58:00-03:00",
+ "updated": "2026-12-27T19:28:00-03:00",
  "v": 1,
  "forma": {
   "river": [
