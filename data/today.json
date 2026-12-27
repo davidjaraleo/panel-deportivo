@@ -1,8 +1,41 @@
 {
  "dateLabel": "Domingo 27 de diciembre de 2026",
  "hoy": {
-  "events": [],
-  "note": "De lo que seguís, hoy solo hay actividad de NBA: juegan Thunder, Heat, Cavaliers, Spurs, Pistons, Warriors, Timberwolves, Lakers y Sixers.",
+  "events": [
+   {
+    "chips": [
+     {
+      "k": "unk",
+      "x": "Netflix"
+     }
+    ],
+    "dur": 100,
+    "k": "ev",
+    "sport": "ten",
+    "st": "sched",
+    "sub": "Riad. No suma puntos ATP.",
+    "t": "2026-12-27T13:30:00-03:00",
+    "tag": "Six Kings Slam · cuartos · exhibición",
+    "title": "Medvedev vs Musetti"
+   },
+   {
+    "chips": [
+     {
+      "k": "unk",
+      "x": "Netflix"
+     }
+    ],
+    "dur": 100,
+    "k": "ev",
+    "sport": "ten",
+    "st": "sched",
+    "sub": "No antes de las 15:00. No suma puntos ATP.",
+    "t": "2026-12-27T15:00:00-03:00",
+    "tag": "Six Kings Slam · cuartos · exhibición",
+    "title": "Zverev vs Ruud"
+   }
+  ],
+  "note": "De lo que seguís, hoy hay NBA y el Six Kings Slam de tenis. Netflix no figura entre tus servicios.",
   "off": [
    {
     "b": "Real Madrid",
@@ -19,10 +52,6 @@
    {
     "b": "Deportivo Morón",
     "s": "Jugará con Instituto en 32avos de la Copa Argentina 2027. Fecha sin confirmar."
-   },
-   {
-    "b": "Tenis",
-    "s": "Receso de temporada: sin partidos conocidos del top-10 ATP ni de argentinos hoy."
    },
    {
     "b": "Colapinto y Duerksen",
@@ -44,7 +73,7 @@
    "s": "Isaiah Joe hizo 28 puntos, su mejor marca de la temporada. Además, Mavericks le ganó 117-109 a Suns con 41 puntos y 15 asistencias de Cooper Flagg."
   },
   "form": {},
-  "note": "Grizzlies en Clippers sigue en juego (marcador parcial del último cuarto) y no está contado en las posiciones. Timberwolves en Nuggets del lunes 28 en EE.UU. empieza el martes 29 a las 00:30. Horarios en hora argentina.",
+  "note": "Posiciones con los partidos del sábado 26 en EE.UU. incluidos. Timberwolves en Nuggets del lunes 28 en EE.UU. empieza el martes 29 a las 00:30. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -73,13 +102,13 @@
      "w": 18
     },
     {
-     "c": "NYK",
-     "l": 15,
+     "c": "ORL",
+     "l": 14,
      "w": 16
     },
     {
-     "c": "ORL",
-     "l": 15,
+     "c": "NYK",
+     "l": 16,
      "w": 15
     },
     {
@@ -140,12 +169,12 @@
      "w": 22
     },
     {
-     "c": "MIN",
+     "c": "MEM",
      "l": 11,
-     "w": 21
+     "w": 22
     },
     {
-     "c": "MEM",
+     "c": "MIN",
      "l": 11,
      "w": 21
     },
@@ -170,12 +199,12 @@
      "w": 17
     },
     {
-     "c": "PHX",
+     "c": "GSW",
      "l": 16,
      "w": 15
     },
     {
-     "c": "GSW",
+     "c": "PHX",
      "l": 16,
      "w": 15
     },
@@ -191,7 +220,7 @@
     },
     {
      "c": "LAC",
-     "l": 23,
+     "l": 24,
      "w": 6
     },
     {
@@ -207,10 +236,10 @@
     "ch": "lp",
     "h": "LAC",
     "sc": {
-     "a": 99,
-     "h": 79
+     "a": 122,
+     "h": 100
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-27T00:30:00-03:00"
    },
    {
@@ -453,8 +482,21 @@
   ],
   "manana": {
    "label": "lunes 28",
-   "note": "Sin eventos conocidos de fútbol, tenis, motor o rugby de lo que seguís.",
-   "rows": []
+   "note": "Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
+   "rows": [
+    {
+     "right": "Netflix",
+     "t": "13:30",
+     "what": "Alcaraz vs ganador de Medvedev-Musetti",
+     "who": "Six Kings Slam"
+    },
+    {
+     "right": "Netflix",
+     "t": "15:00",
+     "what": "Djokovic vs ganador de Zverev-Ruud",
+     "who": "Six Kings Slam"
+    }
+   ]
   },
   "motor": [
    {
@@ -507,37 +549,64 @@
   ],
   "tenis": [
    {
-    "h": "Hoy",
+    "h": "Six Kings Slam (exhibición)",
     "items": [
      {
-      "b": "Receso de temporada",
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Netflix"
+       }
+      ],
+      "dur": 100,
+      "k": "ev",
+      "sport": "ten",
+      "st": "sched",
+      "sub": "Riad. No suma puntos ATP.",
+      "t": "2026-12-27T13:30:00-03:00",
+      "tag": "Hoy · cuartos",
+      "title": "Medvedev vs Musetti"
+     },
+     {
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Netflix"
+       }
+      ],
+      "dur": 100,
+      "k": "ev",
+      "sport": "ten",
+      "st": "sched",
+      "sub": "No antes de las 15:00.",
+      "t": "2026-12-27T15:00:00-03:00",
+      "tag": "Hoy · cuartos",
+      "title": "Zverev vs Ruud"
+     },
+     {
+      "b": "Sigue el torneo",
       "k": "panel",
-      "s": "Sin partidos conocidos del top-10 ATP ni de argentinos hoy."
+      "s": "Semifinales el lunes 28: Alcaraz y Djokovic entran directo. Descanso el martes 29. Final el miércoles 30."
      }
     ]
    },
    {
-    "h": "Lo último",
+    "h": "Argentinos en 2027",
     "items": [
+     {
+      "b": "Dónde arrancan",
+      "k": "panel",
+      "s": "Según Infobae: F. Cerúndolo en Adelaida; Etcheverry en la United Cup; Tirante y Báez en Brisbane; Navone, J. M. Cerúndolo y Ugo Carabelli en Auckland. El Australian Open empieza el 17 de enero."
+     },
      {
       "b": "Sinner, en duda para Australia",
       "k": "panel",
       "s": "Según EFE (25 de diciembre), Sinner se operó la rodilla el 24 de noviembre y su estado de cara al Abierto de Australia es una incógnita."
-     },
-     {
-      "b": "Récord argentino en Challengers",
-      "k": "panel",
-      "s": "Argentina cerró 2026 con 24 títulos Challenger; Díaz Acosta ganó seis."
-     },
-     {
-      "b": "Domingo 20",
-      "k": "panel",
-      "s": "Roca Batalla ganó el Challenger de Blumenau (4-6 6-3 6-3 a Kicker) y Ficovich fue campeón en La Paz II."
      }
     ]
    }
   ]
  },
- "updated": "2026-12-27T02:44:00-03:00",
+ "updated": "2026-12-27T08:58:00-03:00",
  "v": 1
 }
