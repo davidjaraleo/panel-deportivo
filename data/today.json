@@ -35,7 +35,7 @@
     "title": "Zverev vs Djokovic"
    }
   ],
-  "note": "De lo que seguís, hoy hay NBA (juegan Celtics y Warriors) y las semifinales del Six Kings Slam. Netflix no figura entre tus servicios.",
+  "note": "De lo que seguís, hoy hay NBA (juegan Celtics, Cavaliers y Warriors) y las semifinales del Six Kings Slam. Netflix no figura entre tus servicios.",
   "off": [
    {
     "b": "Real Madrid",
@@ -385,14 +385,14 @@
      "w": 22
     },
     {
-     "c": "DAL",
-     "l": 11,
-     "w": 19
-    },
-    {
      "c": "MIN",
      "l": 12,
      "w": 21
+    },
+    {
+     "c": "DAL",
+     "l": 11,
+     "w": 19
     },
     {
      "c": "DEN",
@@ -655,6 +655,11 @@
     "h": "River",
     "items": [
      {
+      "b": "Rumor: Kevin Viveros",
+      "k": "panel",
+      "s": "Según MDZ (28 de diciembre), River sigue al delantero colombiano de Athletico Paranaense, que pediría unos 20 millones de dólares, más de lo que el club planea gastar. Sin confirmación oficial."
+     },
+     {
       "b": "Mercado de pases",
       "k": "panel",
       "s": "Según Infobae, River abrió negociaciones por Álex Arce (Independiente Rivadavia pide 7 millones de dólares), compraría otro 15% del pase de Tobías Andrada y no usaría la opción de compra por Fausto Vera."
@@ -893,7 +898,7 @@
      {
       "b": "Lo que viene",
       "k": "panel",
-      "s": "Descanso el martes 29. Final el miércoles 30."
+      "s": "Descanso el martes 29. El miércoles 30: partido por el tercer puesto desde las 13:30 y final no antes de las 15:00."
      }
     ]
    },
@@ -914,7 +919,7 @@
    }
   ]
  },
- "updated": "2026-12-28T02:55:00-03:00",
+ "updated": "2026-12-28T08:52:00-03:00",
  "v": 1,
  "forma": {
   "river": [
