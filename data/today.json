@@ -1,5 +1,5 @@
 {
- "dateLabel": "Domingo 27 de diciembre de 2026",
+ "dateLabel": "Lunes 28 de diciembre de 2026",
  "hoy": {
   "events": [
    {
@@ -11,13 +11,12 @@
     ],
     "dur": 100,
     "k": "ev",
-    "res": "5-7, 3-6",
     "sport": "ten",
-    "st": "final",
-    "sub": "Ganó Musetti y jugará la semifinal con Alcaraz. No suma puntos ATP.",
-    "t": "2026-12-27T13:30:00-03:00",
-    "tag": "Six Kings Slam · cuartos · exhibición",
-    "title": "Medvedev vs Musetti"
+    "st": "sched",
+    "sub": "Exhibición en Riad. No suma puntos ATP.",
+    "t": "2026-12-28T13:30:00-03:00",
+    "tag": "Six Kings Slam · semifinal · exhibición",
+    "title": "Musetti vs Alcaraz"
    },
    {
     "chips": [
@@ -28,17 +27,15 @@
     ],
     "dur": 100,
     "k": "ev",
-    "res": "7-6, 6-3",
-    "resk": "win",
     "sport": "ten",
-    "st": "final",
-    "sub": "Ganó Zverev y jugará la semifinal con Djokovic. No suma puntos ATP.",
-    "t": "2026-12-27T15:00:00-03:00",
-    "tag": "Six Kings Slam · cuartos · exhibición",
-    "title": "Zverev vs Ruud"
+    "st": "sched",
+    "sub": "Exhibición en Riad. No suma puntos ATP.",
+    "t": "2026-12-28T15:00:00-03:00",
+    "tag": "Six Kings Slam · semifinal · exhibición",
+    "title": "Zverev vs Djokovic"
    }
   ],
-  "note": "De lo que seguís, hoy hay NBA y el Six Kings Slam de tenis. Netflix no figura entre tus servicios.",
+  "note": "De lo que seguís, hoy hay NBA (juegan Celtics y Warriors) y las semifinales del Six Kings Slam. Netflix no figura entre tus servicios.",
   "off": [
    {
     "b": "Real Madrid",
@@ -72,23 +69,23 @@
  },
  "nba": {
   "callout": {
-   "b": "Pistons ganó 115-106 en la cancha de Bulls",
-   "s": "Isaiah Joe hizo 28 puntos, su mejor marca de la temporada. Además, Mavericks le ganó 117-109 a Suns con 41 puntos y 15 asistencias de Cooper Flagg."
+   "b": "Warriors le ganó 105-104 a Timberwolves",
+   "s": "Además, 76ers venció 119-117 a Clippers con 39 puntos de Tyrese Maxey, Lakers superó 110-98 a Grizzlies y Heat cayó 123-129 ante Hornets."
   },
   "form": {
    "ATL": [
+    "W",
+    "L",
+    "W",
+    "L",
+    "L"
+   ],
+   "BKN": [
     "W",
     "W",
     "L",
     "W",
     "L"
-   ],
-   "BKN": [
-    "L",
-    "W",
-    "W",
-    "L",
-    "W"
    ],
    "BOS": [
     "W",
@@ -98,8 +95,8 @@
     "W"
    ],
    "CHA": [
-    "W",
     "L",
+    "W",
     "W",
     "W",
     "W"
@@ -112,72 +109,72 @@
     "L"
    ],
    "CLE": [
-    "W",
     "L",
+    "W",
     "W",
     "W",
     "W"
    ],
    "DEN": [
     "L",
-    "L",
+    "W",
     "W",
     "W",
     "W"
    ],
    "DET": [
-    "W",
     "L",
     "W",
     "L",
+    "W",
     "W"
    ],
    "GSW": [
-    "L",
     "W",
     "L",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "HOU": [
-    "L",
     "W",
     "W",
     "L",
-    "W"
+    "W",
+    "L"
    ],
    "IND": [
-    "L",
     "W",
     "L",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "LAC": [
     "L",
     "L",
-    "L",
     "W",
+    "L",
     "L"
    ],
    "LAL": [
     "W",
     "W",
-    "W",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "MEM": [
     "L",
-    "L",
     "W",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "MIA": [
     "W",
     "W",
-    "W",
+    "L",
     "L",
     "L"
    ],
@@ -191,8 +188,8 @@
    "MIN": [
     "L",
     "L",
-    "L",
     "W",
+    "L",
     "L"
    ],
    "NOP": [
@@ -203,31 +200,31 @@
     "L"
    ],
    "NYK": [
-    "W",
     "L",
     "L",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "OKC": [
-    "L",
     "W",
     "L",
+    "W",
     "W",
     "W"
    ],
    "ORL": [
-    "W",
     "L",
     "W",
     "L",
+    "W",
     "W"
    ],
    "PHI": [
-    "L",
     "W",
     "L",
     "L",
+    "W",
     "W"
    ],
    "PHX": [
@@ -239,14 +236,14 @@
    ],
    "POR": [
     "W",
-    "W",
+    "L",
     "L",
     "L",
     "L"
    ],
    "SAC": [
-    "L",
     "W",
+    "L",
     "L",
     "L",
     "L"
@@ -259,7 +256,7 @@
     "W"
    ],
    "SAS": [
-    "L",
+    "W",
     "W",
     "W",
     "W",
@@ -275,19 +272,19 @@
    "UTA": [
     "L",
     "L",
-    "L",
-    "W",
-    "L"
-   ],
-   "WAS": [
-    "W",
-    "L",
     "W",
     "L",
     "W"
+   ],
+   "WAS": [
+    "L",
+    "W",
+    "L",
+    "W",
+    "L"
    ]
   },
-  "note": "Posiciones con los partidos del sábado 26 en EE.UU. incluidos. Timberwolves en Nuggets del lunes 28 en EE.UU. empieza el martes 29 a las 00:30. Horarios en hora argentina.",
+  "note": "Posiciones calculadas sumando los resultados del domingo 27 a la tabla del sábado 26. Timberwolves en Nuggets del lunes 28 en EE.UU. empieza el martes 29 a las 00:30. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -296,43 +293,43 @@
      "w": 23
     },
     {
-     "c": "MIA",
-     "l": 11,
-     "w": 20
-    },
-    {
      "c": "PHI",
      "l": 11,
-     "w": 20
+     "w": 21
     },
     {
-     "c": "ATL",
+     "c": "MIA",
      "l": 12,
-     "w": 18
+     "w": 20
     },
     {
      "c": "DET",
+     "l": 13,
+     "w": 19
+    },
+    {
+     "c": "ATL",
      "l": 13,
      "w": 18
     },
     {
      "c": "ORL",
      "l": 14,
-     "w": 16
+     "w": 17
     },
     {
      "c": "NYK",
      "l": 16,
-     "w": 15
+     "w": 16
     },
     {
      "c": "CLE",
      "l": 17,
-     "w": 14
+     "w": 15
     },
     {
      "c": "IND",
-     "l": 17,
+     "l": 18,
      "w": 14
     },
     {
@@ -343,7 +340,7 @@
     {
      "c": "CHA",
      "l": 18,
-     "w": 12
+     "w": 13
     },
     {
      "c": "TOR",
@@ -352,17 +349,17 @@
     },
     {
      "c": "BKN",
-     "l": 19,
-     "w": 12
-    },
-    {
-     "c": "WAS",
      "l": 20,
      "w": 12
     },
     {
+     "c": "WAS",
+     "l": 21,
+     "w": 12
+    },
+    {
      "c": "MIL",
-     "l": 27,
+     "l": 28,
      "w": 5
     }
    ],
@@ -370,27 +367,22 @@
     {
      "c": "SAS",
      "l": 6,
-     "w": 27
+     "w": 28
     },
     {
      "c": "LAL",
      "l": 8,
-     "w": 23
+     "w": 24
     },
     {
      "c": "HOU",
-     "l": 8,
+     "l": 9,
      "w": 22
     },
     {
      "c": "MEM",
-     "l": 11,
+     "l": 12,
      "w": 22
-    },
-    {
-     "c": "MIN",
-     "l": 11,
-     "w": 21
     },
     {
      "c": "DAL",
@@ -398,24 +390,29 @@
      "w": 19
     },
     {
-     "c": "DEN",
+     "c": "MIN",
      "l": 12,
-     "w": 17
+     "w": 21
     },
     {
-     "c": "POR",
-     "l": 14,
-     "w": 17
+     "c": "DEN",
+     "l": 12,
+     "w": 18
     },
     {
      "c": "OKC",
      "l": 14,
+     "w": 18
+    },
+    {
+     "c": "POR",
+     "l": 15,
      "w": 17
     },
     {
      "c": "GSW",
      "l": 16,
-     "w": 15
+     "w": 16
     },
     {
      "c": "PHX",
@@ -425,7 +422,7 @@
     {
      "c": "UTA",
      "l": 24,
-     "w": 8
+     "w": 9
     },
     {
      "c": "NOP",
@@ -434,118 +431,17 @@
     },
     {
      "c": "LAC",
-     "l": 24,
+     "l": 25,
      "w": 6
     },
     {
      "c": "SAC",
-     "l": 25,
+     "l": 26,
      "w": 4
     }
    ]
   },
   "today": [
-   {
-    "a": "MEM",
-    "ch": "lp",
-    "h": "LAC",
-    "sc": {
-     "a": 122,
-     "h": 100
-    },
-    "st": "final",
-    "t": "2026-12-27T00:30:00-03:00"
-   },
-   {
-    "a": "OKC",
-    "ch": "lp",
-    "h": "HOU",
-    "sc": {
-     "a": 58,
-     "h": 60
-    },
-    "st": "live",
-    "t": "2026-12-27T17:30:00-03:00"
-   },
-   {
-    "a": "UTA",
-    "ch": "lp",
-    "h": "SAC",
-    "st": "sched",
-    "t": "2026-12-27T20:00:00-03:00"
-   },
-   {
-    "a": "MIL",
-    "ch": "lp",
-    "h": "ORL",
-    "st": "sched",
-    "t": "2026-12-27T20:00:00-03:00"
-   },
-   {
-    "a": "BKN",
-    "ch": "lp",
-    "h": "NYK",
-    "st": "sched",
-    "t": "2026-12-27T20:00:00-03:00"
-   },
-   {
-    "a": "CHA",
-    "ch": "lp",
-    "h": "MIA",
-    "st": "sched",
-    "t": "2026-12-27T20:00:00-03:00"
-   },
-   {
-    "a": "WAS",
-    "ch": "lp",
-    "h": "CLE",
-    "st": "sched",
-    "t": "2026-12-27T20:00:00-03:00"
-   },
-   {
-    "a": "ATL",
-    "ch": "lp",
-    "h": "SAS",
-    "st": "sched",
-    "t": "2026-12-27T21:00:00-03:00"
-   },
-   {
-    "a": "POR",
-    "ch": "lp",
-    "h": "DET",
-    "st": "sched",
-    "t": "2026-12-27T21:00:00-03:00"
-   },
-   {
-    "a": "IND",
-    "ch": "lp",
-    "h": "DEN",
-    "st": "sched",
-    "t": "2026-12-27T22:00:00-03:00"
-   },
-   {
-    "a": "MIN",
-    "ch": "lp",
-    "h": "GSW",
-    "st": "sched",
-    "t": "2026-12-27T22:30:00-03:00"
-   },
-   {
-    "a": "MEM",
-    "ch": "ntv",
-    "h": "LAL",
-    "st": "sched",
-    "t": "2026-12-27T23:00:00-03:00"
-   },
-   {
-    "a": "PHI",
-    "ch": "lp",
-    "h": "LAC",
-    "st": "sched",
-    "t": "2026-12-27T23:00:00-03:00"
-   }
-  ],
-  "tomorrow": [
    {
     "a": "NOP",
     "ch": "lp",
@@ -568,16 +464,187 @@
     "t": "2026-12-28T23:00:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "MIN",
+    "ch": "lp",
+    "h": "DEN",
+    "st": "sched",
+    "t": "2026-12-29T00:30:00-03:00"
+   },
+   {
+    "a": "CHI",
+    "ch": "lp",
+    "h": "ATL",
+    "st": "sched",
+    "t": "2026-12-29T21:00:00-03:00"
+   },
+   {
+    "a": "LAC",
+    "ch": "lp",
+    "h": "IND",
+    "st": "sched",
+    "t": "2026-12-29T21:00:00-03:00"
+   },
+   {
+    "a": "ORL",
+    "ch": "lp",
+    "h": "CHA",
+    "st": "sched",
+    "t": "2026-12-29T21:00:00-03:00"
+   },
+   {
+    "a": "MIA",
+    "ch": "lp",
+    "h": "DAL",
+    "st": "sched",
+    "t": "2026-12-29T22:00:00-03:00"
+   },
+   {
+    "a": "SAS",
+    "ch": "lp",
+    "h": "MEM",
+    "st": "sched",
+    "t": "2026-12-29T22:00:00-03:00"
+   },
+   {
+    "a": "MIL",
+    "ch": "lp",
+    "h": "OKC",
+    "st": "sched",
+    "t": "2026-12-29T22:00:00-03:00"
+   }
+  ],
   "yesterday": [
+   {
+    "c": "PHI",
+    "r": "W",
+    "x": "119-117 en Clippers"
+   },
+   {
+    "c": "CLE",
+    "r": "W",
+    "x": "123-104 vs Wizards"
+   },
    {
     "c": "DET",
     "r": "W",
-    "x": "115-106 en Bulls"
+    "x": "104-97 vs Trail Blazers"
+   },
+   {
+    "c": "MIA",
+    "r": "L",
+    "x": "123-129 vs Hornets"
+   },
+   {
+    "c": "MIN",
+    "r": "L",
+    "x": "104-105 en Warriors"
+   },
+   {
+    "c": "OKC",
+    "r": "W",
+    "x": "119-102 en Rockets"
    },
    {
     "c": "GSW",
+    "r": "W",
+    "x": "105-104 vs Timberwolves"
+   },
+   {
+    "c": "LAL",
+    "r": "W",
+    "x": "110-98 vs Grizzlies"
+   },
+   {
+    "c": "SAS",
+    "r": "W",
+    "x": "132-96 vs Hawks"
+   },
+   {
+    "c": "MEM",
+    "r": "W",
+    "x": "122-100 en Clippers"
+   },
+   {
+    "c": "LAC",
     "r": "L",
-    "x": "108-116 vs Nuggets"
+    "x": "100-122 vs Grizzlies"
+   },
+   {
+    "c": "HOU",
+    "r": "L",
+    "x": "102-119 vs Thunder"
+   },
+   {
+    "c": "WAS",
+    "r": "L",
+    "x": "104-123 en Cavaliers"
+   },
+   {
+    "c": "CHA",
+    "r": "W",
+    "x": "129-123 en Heat"
+   },
+   {
+    "c": "NYK",
+    "r": "W",
+    "x": "115-106 vs Nets"
+   },
+   {
+    "c": "BKN",
+    "r": "L",
+    "x": "106-115 en Knicks"
+   },
+   {
+    "c": "ORL",
+    "r": "W",
+    "x": "113-92 vs Bucks"
+   },
+   {
+    "c": "MIL",
+    "r": "L",
+    "x": "92-113 en Magic"
+   },
+   {
+    "c": "UTA",
+    "r": "W",
+    "x": "122-117 en Kings"
+   },
+   {
+    "c": "SAC",
+    "r": "L",
+    "x": "117-122 vs Jazz"
+   },
+   {
+    "c": "POR",
+    "r": "L",
+    "x": "97-104 en Pistons"
+   },
+   {
+    "c": "ATL",
+    "r": "L",
+    "x": "96-132 en Spurs"
+   },
+   {
+    "c": "DEN",
+    "r": "W",
+    "x": "125-102 vs Pacers"
+   },
+   {
+    "c": "IND",
+    "r": "L",
+    "x": "102-125 en Nuggets"
+   },
+   {
+    "c": "LAC",
+    "r": "L",
+    "x": "117-119 vs 76ers"
+   },
+   {
+    "c": "MEM",
+    "r": "L",
+    "x": "98-110 en Lakers"
    }
   ]
  },
@@ -699,22 +766,9 @@
    }
   ],
   "manana": {
-   "label": "lunes 28",
-   "note": "Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
-   "rows": [
-    {
-     "right": "Netflix",
-     "t": "13:30",
-     "what": "Musetti vs Alcaraz",
-     "who": "Six Kings Slam"
-    },
-    {
-     "right": "Netflix",
-     "t": "15:00",
-     "what": "Zverev vs Djokovic",
-     "who": "Six Kings Slam"
-    }
-   ]
+   "label": "martes 29",
+   "note": "Día de descanso en el Six Kings Slam. Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
+   "rows": []
   },
   "motor": [
    {
@@ -778,12 +832,44 @@
       ],
       "dur": 100,
       "k": "ev",
+      "sport": "ten",
+      "st": "sched",
+      "sub": "Exhibición. No suma puntos ATP.",
+      "t": "2026-12-28T13:30:00-03:00",
+      "tag": "Hoy · semifinal",
+      "title": "Musetti vs Alcaraz"
+     },
+     {
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Netflix"
+       }
+      ],
+      "dur": 100,
+      "k": "ev",
+      "sport": "ten",
+      "st": "sched",
+      "sub": "Exhibición. No suma puntos ATP.",
+      "t": "2026-12-28T15:00:00-03:00",
+      "tag": "Hoy · semifinal",
+      "title": "Zverev vs Djokovic"
+     },
+     {
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Netflix"
+       }
+      ],
+      "dur": 100,
+      "k": "ev",
       "res": "5-7, 3-6",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Musetti y jugará la semifinal con Alcaraz. No suma puntos ATP.",
+      "sub": "Ganó Musetti. No suma puntos ATP.",
       "t": "2026-12-27T13:30:00-03:00",
-      "tag": "Hoy · cuartos",
+      "tag": "Domingo 27 · cuartos",
       "title": "Medvedev vs Musetti"
      },
      {
@@ -799,15 +885,15 @@
       "resk": "win",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Zverev y jugará la semifinal con Djokovic. No suma puntos ATP.",
+      "sub": "Ganó Zverev. No suma puntos ATP.",
       "t": "2026-12-27T15:00:00-03:00",
-      "tag": "Hoy · cuartos",
+      "tag": "Domingo 27 · cuartos",
       "title": "Zverev vs Ruud"
      },
      {
-      "b": "Sigue el torneo",
+      "b": "Lo que viene",
       "k": "panel",
-      "s": "Semifinales el lunes 28: Musetti vs Alcaraz (13:30) y después Zverev vs Djokovic. Descanso el martes 29. Final el miércoles 30."
+      "s": "Descanso el martes 29. Final el miércoles 30."
      }
     ]
    },
@@ -828,7 +914,7 @@
    }
   ]
  },
- "updated": "2026-12-27T19:28:00-03:00",
+ "updated": "2026-12-28T02:55:00-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -904,7 +990,7 @@
      14
     ],
     "CHA": [
-     5,
+     6,
      17
     ],
     "TOR": [
@@ -917,7 +1003,7 @@
     ],
     "WAS": [
      9,
-     15
+     16
     ],
     "MIL": [
      5,
@@ -991,13 +1077,6 @@
      103,
      "MEM",
      136
-    ],
-    [
-     "2026-12-12T21:00",
-     "CHA",
-     96,
-     "WAS",
-     90
     ],
     [
      "2026-12-12T21:30",
@@ -1754,6 +1833,90 @@
      122,
      "LAC",
      100
+    ],
+    [
+     "2026-12-27T23:59",
+     "PHI",
+     119,
+     "LAC",
+     117
+    ],
+    [
+     "2026-12-27T23:59",
+     "WAS",
+     104,
+     "CLE",
+     123
+    ],
+    [
+     "2026-12-27T23:59",
+     "POR",
+     97,
+     "DET",
+     104
+    ],
+    [
+     "2026-12-27T23:59",
+     "CHA",
+     129,
+     "MIA",
+     123
+    ],
+    [
+     "2026-12-27T23:59",
+     "MIN",
+     104,
+     "GSW",
+     105
+    ],
+    [
+     "2026-12-27T23:59",
+     "OKC",
+     119,
+     "HOU",
+     102
+    ],
+    [
+     "2026-12-27T23:59",
+     "MEM",
+     98,
+     "LAL",
+     110
+    ],
+    [
+     "2026-12-27T23:59",
+     "ATL",
+     96,
+     "SAS",
+     132
+    ],
+    [
+     "2026-12-27T23:59",
+     "BKN",
+     106,
+     "NYK",
+     115
+    ],
+    [
+     "2026-12-27T23:59",
+     "MIL",
+     92,
+     "ORL",
+     113
+    ],
+    [
+     "2026-12-27T23:59",
+     "UTA",
+     122,
+     "SAC",
+     117
+    ],
+    [
+     "2026-12-27T23:59",
+     "IND",
+     102,
+     "DEN",
+     125
     ]
    ]
   },
