@@ -2,7 +2,7 @@
  "dateLabel": "Martes 29 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "De lo que seguís, hoy solo hay NBA: juegan Heat, Spurs y Thunder, y Timberwolves ya ganó de madrugada. El Six Kings Slam tiene día de descanso.",
+  "note": "De lo que seguís, hoy solo hay NBA: juegan Heat (también por HBO Max y TNT Sports), Spurs y Thunder, y Timberwolves ya ganó de madrugada. El Six Kings Slam tiene día de descanso.",
   "off": [
    {
     "b": "Tenis",
@@ -10,11 +10,11 @@
    },
    {
     "b": "Real Madrid",
-    "s": "Parón invernal. Próximo: domingo 3 de enero vs Getafe, 12:15 (canal sin confirmar)."
+    "s": "Parón invernal. Próximo: domingo 3 de enero vs Getafe, 12:15, por ESPN y Disney+."
    },
    {
     "b": "Como",
-    "s": "Próximo: domingo 3 de enero vs Lecce, 11:00 (canal sin confirmar)."
+    "s": "Próximo: domingo 3 de enero vs Lecce, 11:00, por ESPN 2 y Disney+ Premium."
    },
    {
     "b": "River",
@@ -255,7 +255,7 @@
     "L"
    ]
   },
-  "note": "Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00. MIA en DAL va además por NBC en EE.UU. Horarios en hora argentina.",
+  "note": "Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00. MIA en DAL y HOU en LAL van además por HBO Max y TNT Sports. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -415,7 +415,7 @@
   "today": [
    {
     "a": "MIN",
-    "ch": "lp",
+    "ch": "tv",
     "h": "DEN",
     "sc": {
      "a": 113,
@@ -447,7 +447,7 @@
    },
    {
     "a": "MIA",
-    "ch": "lp",
+    "ch": "tv",
     "h": "DAL",
     "st": "sched",
     "t": "2026-12-29T22:00:00-03:00"
@@ -484,7 +484,7 @@
    },
    {
     "a": "HOU",
-    "ch": "lp",
+    "ch": "tv",
     "h": "LAL",
     "st": "sched",
     "t": "2026-12-30T00:30:00-03:00"
@@ -610,7 +610,7 @@
      {
       "b": "Próximo: Real Madrid vs Getafe",
       "k": "panel",
-      "s": "Domingo 3 de enero, 12:15, LaLiga. Canal sin confirmar."
+      "s": "Domingo 3 de enero, 12:15, LaLiga. Por ESPN y Disney+ (también DSports)."
      },
      {
       "b": "Copa del Rey: octavos en cancha del CE Europa",
@@ -643,7 +643,7 @@
      {
       "b": "Próximo: Como vs Lecce",
       "k": "panel",
-      "s": "Domingo 3 de enero, 11:00, Serie A. Canal sin confirmar."
+      "s": "Domingo 3 de enero, 11:00, Serie A. Por ESPN 2 y Disney+ Premium."
      },
      {
       "chips": [
@@ -844,7 +844,7 @@
    }
   ]
  },
- "updated": "2026-12-29T08:52:00-03:00",
+ "updated": "2026-12-29T16:36:33-03:00",
  "v": 1,
  "forma": {
   "river": [
