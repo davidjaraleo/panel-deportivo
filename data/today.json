@@ -2,7 +2,7 @@
  "dateLabel": "Martes 29 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "De lo que seguís, hoy hay NBA (juegan Heat, Spurs y Thunder; Timberwolves jugó de madrugada). El Six Kings Slam tiene día de descanso. El armado completo se hace a las 8:43.",
+  "note": "De lo que seguís, hoy solo hay NBA: juegan Heat, Spurs y Thunder, y Timberwolves ya ganó de madrugada. El Six Kings Slam tiene día de descanso.",
   "off": [
    {
     "b": "Tenis",
@@ -18,7 +18,7 @@
    },
    {
     "b": "River",
-    "s": "Vuelve a entrenar el 5 y 6 de enero."
+    "s": "De vacaciones. La pretemporada arranca el 6 de enero."
    },
    {
     "b": "Deportivo Morón",
@@ -40,8 +40,8 @@
  },
  "nba": {
   "callout": {
-   "b": "Celtics ganó 134-120 a Cavaliers y suma 12 seguidas",
-   "s": "Suns venció 110-107 a Warriors (32 puntos de Devin Booker; no jugó Curry) y Raptors superó 108-95 a Pelicans."
+   "b": "Timberwolves ganó 113-101 a Nuggets; Celtics suma 12 seguidas",
+   "s": "Celtics venció 134-120 a Cavaliers y Suns 110-107 a Warriors (32 puntos de Devin Booker; no jugó Curry). Esta noche juegan Heat, Spurs y Thunder."
   },
   "form": {
    "ATL": [
@@ -87,11 +87,11 @@
     "L"
    ],
    "DEN": [
-    "L",
     "W",
     "W",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "DET": [
     "L",
@@ -158,10 +158,10 @@
    ],
    "MIN": [
     "L",
-    "L",
     "W",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "NOP": [
     "L",
@@ -255,7 +255,7 @@
     "L"
    ]
   },
-  "note": "Timberwolves en Nuggets seguía en juego al armar el panel: 86-70 para Minnesota es el último marcador visto. Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00. Horarios en hora argentina.",
+  "note": "Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00. MIA en DAL va además por NBC en EE.UU. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -358,7 +358,7 @@
     {
      "c": "MIN",
      "l": 12,
-     "w": 21
+     "w": 22
     },
     {
      "c": "DAL",
@@ -367,7 +367,7 @@
     },
     {
      "c": "DEN",
-     "l": 12,
+     "l": 13,
      "w": 18
     },
     {
@@ -418,10 +418,10 @@
     "ch": "lp",
     "h": "DEN",
     "sc": {
-     "a": 86,
-     "h": 70
+     "a": 113,
+     "h": 101
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-29T00:30:00-03:00"
    },
    {
@@ -565,24 +565,24 @@
     "h": "River",
     "items": [
      {
-      "b": "Rumor: Kevin Viveros",
+      "b": "Mercado: los nombres de Ponzio",
       "k": "panel",
-      "s": "Según MDZ (28 de diciembre), River sigue al delantero colombiano de Athletico Paranaense, que pediría unos 20 millones de dólares, más de lo que el club planea gastar. Sin confirmación oficial."
+      "s": "Según Ámbito (28 de diciembre), Ponzio dijo que llegarán pocos refuerzos pero de nivel y nombró a Tagliafico, Cristian Medina y Álvaro Montoro. La Página Millonaria suma a Álex Arce (Independiente Rivadavia lo tasa en 7 millones de dólares) y Mauro Coronel. Nada oficial todavía."
      },
      {
-      "b": "Mercado de pases",
+      "b": "Posibles salidas",
       "k": "panel",
-      "s": "Según Infobae, River abrió negociaciones por Álex Arce (Independiente Rivadavia pide 7 millones de dólares), compraría otro 15% del pase de Tobías Andrada y no usaría la opción de compra por Fausto Vera."
+      "s": "Fausto Vera vuelve a Atlético Mineiro y Arambarri tendría acordado un préstamo a Osasuna, según La Página Millonaria y Ámbito."
      },
      {
-      "b": "Plan 2027",
+      "b": "Calendario de verano",
       "k": "panel",
-      "s": "Ponzio firmó hasta fines de 2028. Pretemporada en Cantilo desde el 5-6 de enero, con un amistoso ante Inter Miami (fecha sin confirmar). Debut en el Apertura ante Gimnasia en el Monumental, fin de semana del 24 de enero."
+      "s": "Según Ámbito: pretemporada desde el 6 de enero, amistosos con Peñarol (15 de enero, en Uruguay) e Inter Miami (19 de enero, Monumental) y debut en el Apertura ante Gimnasia el fin de semana del 24."
      },
      {
       "b": "Copa Argentina 2027",
       "k": "panel",
-      "s": "32avos: River vs Sol de América (Formosa). Fecha y sede sin confirmar. Supercopas ante Boca sin fecha."
+      "s": "32avos: River vs Sol de América (Formosa). Fecha y sede sin confirmar."
      },
      {
       "chips": [
@@ -682,7 +682,7 @@
   ],
   "manana": {
    "label": "miércoles 30",
-   "note": "La final figura no antes de las 15:00; ESPN indica 15:30. Netflix no figura entre tus servicios. Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
+   "note": "La final figura no antes de las 15:00. Netflix no figura entre tus servicios. Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
    "rows": [
     {
      "right": "Netflix",
@@ -752,6 +752,11 @@
     "h": "Six Kings Slam (exhibición)",
     "items": [
      {
+      "b": "Miércoles 30",
+      "k": "panel",
+      "s": "Tercer puesto Alcaraz vs Zverev a las 13:30 y final Musetti vs Djokovic no antes de las 15:00. Por Netflix. No suma puntos ATP."
+     },
+     {
       "chips": [
        {
         "k": "unk",
@@ -763,7 +768,7 @@
       "res": "6-4, 7-5",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Musetti. No suma puntos ATP.",
+      "sub": "Ganó Musetti.",
       "t": "2026-12-28T13:30:00-03:00",
       "tag": "Lunes 28 · semifinal",
       "title": "Musetti vs Alcaraz"
@@ -777,13 +782,13 @@
       ],
       "dur": 100,
       "k": "ev",
-      "res": "3-6, 4-6",
+      "res": "6-3, 6-4",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Djokovic. No suma puntos ATP.",
+      "sub": "Ganó Djokovic.",
       "t": "2026-12-28T15:00:00-03:00",
       "tag": "Lunes 28 · semifinal",
-      "title": "Zverev vs Djokovic"
+      "title": "Djokovic vs Zverev"
      },
      {
       "chips": [
@@ -797,7 +802,7 @@
       "res": "5-7, 3-6",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Musetti. No suma puntos ATP.",
+      "sub": "Ganó Musetti.",
       "t": "2026-12-27T13:30:00-03:00",
       "tag": "Domingo 27 · cuartos",
       "title": "Medvedev vs Musetti"
@@ -815,15 +820,10 @@
       "resk": "win",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Zverev. No suma puntos ATP.",
+      "sub": "Ganó Zverev.",
       "t": "2026-12-27T15:00:00-03:00",
       "tag": "Domingo 27 · cuartos",
       "title": "Zverev vs Ruud"
-     },
-     {
-      "b": "Lo que viene",
-      "k": "panel",
-      "s": "Hoy, martes 29, es día de descanso. El miércoles 30: tercer puesto Alcaraz vs Zverev desde las 13:30 y final Musetti vs Djokovic no antes de las 15:00 (ESPN indica no antes de las 15:30)."
      }
     ]
    },
@@ -844,7 +844,7 @@
    }
   ]
  },
- "updated": "2026-12-29T02:43:39-03:00",
+ "updated": "2026-12-29T08:52:00-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -956,7 +956,7 @@
      9
     ],
     "MIN": [
-     18,
+     19,
      7
     ],
     "DAL": [
@@ -981,7 +981,7 @@
     ],
     "PHX": [
      10,
-     13
+     14
     ],
     "UTA": [
      7,
@@ -1021,13 +1021,6 @@
      98,
      "MIA",
      104
-    ],
-    [
-     "2026-12-12T23:00",
-     "MIN",
-     131,
-     "PHX",
-     119
     ],
     [
      "2026-12-12T23:30",
@@ -1861,6 +1854,13 @@
      95,
      "TOR",
      108
+    ],
+    [
+     "2026-12-29T00:30",
+     "MIN",
+     113,
+     "DEN",
+     101
     ]
    ]
   },
