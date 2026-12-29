@@ -255,7 +255,7 @@
     "L"
    ]
   },
-  "note": "Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00. MIA en DAL y HOU en LAL van además por HBO Max y TNT Sports. Horarios en hora argentina.",
+  "note": "Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00, por League Pass y NBA TV. MIA en DAL y HOU en LAL van además por HBO Max y TNT Sports. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -682,7 +682,7 @@
   ],
   "manana": {
    "label": "miércoles 30",
-   "note": "La final figura no antes de las 15:00. Netflix no figura entre tus servicios. Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
+   "note": "La final figura no antes de las 15:30. Netflix no figura entre tus servicios. Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
    "rows": [
     {
      "right": "Netflix",
@@ -692,7 +692,7 @@
     },
     {
      "right": "Netflix",
-     "t": "15:00",
+     "t": "15:30",
      "what": "Six Kings Slam · final · exhibición",
      "who": "Musetti vs Djokovic"
     }
@@ -754,7 +754,7 @@
      {
       "b": "Miércoles 30",
       "k": "panel",
-      "s": "Tercer puesto Alcaraz vs Zverev a las 13:30 y final Musetti vs Djokovic no antes de las 15:00. Por Netflix. No suma puntos ATP."
+      "s": "Tercer puesto Alcaraz vs Zverev a las 13:30 y final Musetti vs Djokovic no antes de las 15:30. Por Netflix. No suma puntos ATP."
      },
      {
       "chips": [
@@ -844,7 +844,7 @@
    }
   ]
  },
- "updated": "2026-12-29T16:36:33-03:00",
+ "updated": "2026-12-29T19:27:03-03:00",
  "v": 1,
  "forma": {
   "river": [
