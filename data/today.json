@@ -69,8 +69,8 @@
  },
  "nba": {
   "callout": {
-   "b": "Flagg hizo 39 y Dallas venció 115-99 a Miami; Spurs ganó 123-104 en Memphis",
-   "s": "Thunder superó 116-104 a Bucks con 40 de Gilgeous-Alexander y 76ers arrasó 128-85 en Sacramento. Lakers ganaba 102-83 a Rockets en el último cuarto."
+   "b": "Lakers 131-113 a Rockets con 40 de Doncic; Flagg hizo 39 y Dallas venció 115-99 a Miami",
+   "s": "Spurs ganó 123-104 en Memphis, Thunder superó 116-104 a Bucks con 40 de Gilgeous-Alexander y 76ers arrasó 128-85 en Sacramento."
   },
   "form": {
    "ATL": [
@@ -138,9 +138,9 @@
    ],
    "HOU": [
     "W",
-    "W",
     "L",
     "W",
+    "L",
     "L"
    ],
    "IND": [
@@ -159,9 +159,9 @@
    ],
    "LAL": [
     "W",
+    "L",
+    "L",
     "W",
-    "L",
-    "L",
     "W"
    ],
    "MEM": [
@@ -284,7 +284,7 @@
     "L"
    ]
   },
-  "note": "HOU en LAL seguía en juego al cierre. Posiciones calculadas sumando los resultados finales a la tabla anterior, sin contar ese partido. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00, por League Pass y NBA TV. HOU en LAL va además por HBO Max y TNT Sports. Horarios en hora argentina.",
+  "note": "HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00, por League Pass y NBA TV. DEN en MIN (jueves 31) figura además en Amazon Prime Video en la guía consultada. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -372,11 +372,11 @@
     {
      "c": "LAL",
      "l": 8,
-     "w": 24
+     "w": 25
     },
     {
      "c": "HOU",
-     "l": 9,
+     "l": 10,
      "w": 22
     },
     {
@@ -469,10 +469,10 @@
     "ch": "tv",
     "h": "LAL",
     "sc": {
-     "a": 83,
-     "h": 102
+     "a": 113,
+     "h": 131
     },
-    "st": "live",
+    "st": "final",
     "t": "2026-12-30T00:30:00-03:00"
    },
    {
@@ -663,9 +663,14 @@
     "h": "River",
     "items": [
      {
-      "b": "Mercado: los nombres de Ponzio",
+      "b": "Mercado: todavía sin anuncios",
       "k": "panel",
-      "s": "Según Ámbito (28 de diciembre), Ponzio dijo que llegarán pocos refuerzos pero de nivel y nombró a Tagliafico, Cristian Medina y Álvaro Montoro. La Página Millonaria suma a Álex Arce (Independiente Rivadavia lo tasa en 7 millones de dólares) y Mauro Coronel. Nada oficial todavía."
+      "s": "Según Soy del Millo (29 de diciembre), habría acuerdo de contrato con Tagliafico y falta definir si llega en enero o en junio. Ponzio puso en órbita a Tagliafico, Montoro y Cristian Medina, y el cuerpo técnico quiere al menos cuatro refuerzos. Nada oficial del club."
+     },
+     {
+      "b": "Montoro y Galarza Fonda",
+      "k": "panel",
+      "s": "Según Urgente24, River negocia con Botafogo por un porcentaje de Montoro, sin cierre. La Página Millonaria informa que Galarza Fonda termina su préstamo en Inter Miami y que Cerro Porteño lo quiere. Son versiones periodísticas."
      },
      {
       "b": "Posibles salidas",
@@ -929,7 +934,7 @@
    }
   ]
  },
- "updated": "2026-12-30T02:45:24-03:00",
+ "updated": "2026-12-30T08:51:32-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -1960,6 +1965,13 @@
      128,
      "SAC",
      85
+    ],
+    [
+     "2026-12-30T00:30",
+     "HOU",
+     113,
+     "LAL",
+     131
     ]
    ]
   },
