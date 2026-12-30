@@ -1,13 +1,42 @@
 {
- "dateLabel": "Martes 29 de diciembre de 2026",
+ "dateLabel": "Miércoles 30 de diciembre de 2026",
  "hoy": {
-  "events": [],
-  "note": "De lo que seguís, hoy solo hay NBA: juegan Heat (también por HBO Max y TNT Sports), Spurs y Thunder, y Timberwolves ya ganó de madrugada. El Six Kings Slam tiene día de descanso.",
-  "off": [
+  "events": [
    {
-    "b": "Tenis",
-    "s": "Descanso en el Six Kings Slam. Tercer puesto y final el miércoles 30."
+    "chips": [
+     {
+      "k": "unk",
+      "x": "Netflix"
+     }
+    ],
+    "dur": 100,
+    "k": "ev",
+    "sport": "ten",
+    "st": "sched",
+    "sub": "Exhibición en Riad. No suma puntos ATP.",
+    "t": "2026-12-30T13:30:00-03:00",
+    "tag": "Six Kings Slam · tercer puesto · exhibición",
+    "title": "Alcaraz vs Zverev"
    },
+   {
+    "chips": [
+     {
+      "k": "unk",
+      "x": "Netflix"
+     }
+    ],
+    "dur": 100,
+    "k": "ev",
+    "sport": "ten",
+    "st": "sched",
+    "sub": "No antes de las 15:30. No suma puntos ATP.",
+    "t": "2026-12-30T15:30:00-03:00",
+    "tag": "Six Kings Slam · final · exhibición",
+    "title": "Musetti vs Djokovic"
+   }
+  ],
+  "note": "Hoy: tercer puesto y final del Six Kings Slam por Netflix, y jornada de NBA. Sin fútbol, motor ni rugby conocidos de lo que seguís.",
+  "off": [
    {
     "b": "Real Madrid",
     "s": "Parón invernal. Próximo: domingo 3 de enero vs Getafe, 12:15, por ESPN y Disney+."
@@ -18,7 +47,7 @@
    },
    {
     "b": "River",
-    "s": "De vacaciones. La pretemporada arranca el 6 de enero."
+    "s": "De vacaciones. La pretemporada arranca el 6 de enero. Canal sin confirmar."
    },
    {
     "b": "Deportivo Morón",
@@ -30,7 +59,7 @@
    },
    {
     "b": "Los Pumas y Pumas 7s",
-    "s": "Sin partidos. Pumas 7s: próxima etapa en Singapur, 30 y 31 de enero."
+    "s": "Sin partidos. Pumas 7s: próxima etapa en Singapur, 30 y 31 de enero. Canal sin confirmar."
    },
    {
     "b": "Dodgers y Phillies",
@@ -40,22 +69,22 @@
  },
  "nba": {
   "callout": {
-   "b": "Timberwolves ganó 113-101 a Nuggets; Celtics suma 12 seguidas",
-   "s": "Celtics venció 134-120 a Cavaliers y Suns 110-107 a Warriors (32 puntos de Devin Booker; no jugó Curry). Esta noche juegan Heat, Spurs y Thunder."
+   "b": "Flagg hizo 39 y Dallas venció 115-99 a Miami; Spurs ganó 123-104 en Memphis",
+   "s": "Thunder superó 116-104 a Bucks con 40 de Gilgeous-Alexander y 76ers arrasó 128-85 en Sacramento. Lakers ganaba 102-83 a Rockets en el último cuarto."
   },
   "form": {
    "ATL": [
-    "W",
     "L",
     "W",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "BKN": [
     "W",
-    "W",
     "L",
     "W",
+    "L",
     "L"
    ],
    "BOS": [
@@ -66,17 +95,17 @@
     "W"
    ],
    "CHA": [
-    "L",
+    "W",
     "W",
     "W",
     "W",
     "W"
    ],
    "CHI": [
-    "W",
     "L",
     "L",
     "W",
+    "L",
     "L"
    ],
    "CLE": [
@@ -115,16 +144,16 @@
     "L"
    ],
    "IND": [
-    "W",
     "L",
     "W",
     "W",
-    "L"
+    "L",
+    "W"
    ],
    "LAC": [
     "L",
-    "L",
     "W",
+    "L",
     "L",
     "L"
    ],
@@ -136,15 +165,15 @@
     "W"
    ],
    "MEM": [
+    "W",
+    "W",
+    "W",
     "L",
-    "W",
-    "W",
-    "W",
     "L"
    ],
    "MIA": [
     "W",
-    "W",
+    "L",
     "L",
     "L",
     "L"
@@ -178,23 +207,23 @@
     "W"
    ],
    "OKC": [
-    "W",
     "L",
+    "W",
     "W",
     "W",
     "W"
    ],
    "ORL": [
-    "L",
     "W",
     "L",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "PHI": [
+    "L",
+    "L",
     "W",
-    "L",
-    "L",
     "W",
     "W"
    ],
@@ -206,21 +235,21 @@
     "W"
    ],
    "POR": [
-    "W",
     "L",
     "L",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "SAC": [
-    "W",
+    "L",
     "L",
     "L",
     "L",
     "L"
    ],
    "DAL": [
-    "L",
+    "W",
     "W",
     "W",
     "W",
@@ -255,7 +284,7 @@
     "L"
    ]
   },
-  "note": "Posiciones calculadas sumando los resultados del lunes 28 a la tabla anterior. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00, por League Pass y NBA TV. MIA en DAL y HOU en LAL van además por HBO Max y TNT Sports. Horarios en hora argentina.",
+  "note": "HOU en LAL seguía en juego al cierre. Posiciones calculadas sumando los resultados finales a la tabla anterior, sin contar ese partido. HOU en GSW es el miércoles 30 en EE.UU. y empieza el jueves 31 a las 00:00, por League Pass y NBA TV. HOU en LAL va además por HBO Max y TNT Sports. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -266,11 +295,11 @@
     {
      "c": "PHI",
      "l": 11,
-     "w": 21
+     "w": 22
     },
     {
      "c": "MIA",
-     "l": 12,
+     "l": 13,
      "w": 20
     },
     {
@@ -281,11 +310,11 @@
     {
      "c": "ATL",
      "l": 13,
-     "w": 18
+     "w": 19
     },
     {
      "c": "ORL",
-     "l": 14,
+     "l": 15,
      "w": 17
     },
     {
@@ -301,16 +330,16 @@
     {
      "c": "IND",
      "l": 18,
-     "w": 14
-    },
-    {
-     "c": "CHI",
-     "l": 18,
-     "w": 13
+     "w": 15
     },
     {
      "c": "CHA",
      "l": 18,
+     "w": 14
+    },
+    {
+     "c": "CHI",
+     "l": 19,
      "w": 13
     },
     {
@@ -320,7 +349,7 @@
     },
     {
      "c": "BKN",
-     "l": 20,
+     "l": 21,
      "w": 12
     },
     {
@@ -330,7 +359,7 @@
     },
     {
      "c": "MIL",
-     "l": 28,
+     "l": 29,
      "w": 5
     }
    ],
@@ -338,7 +367,7 @@
     {
      "c": "SAS",
      "l": 6,
-     "w": 28
+     "w": 29
     },
     {
      "c": "LAL",
@@ -351,11 +380,6 @@
      "w": 22
     },
     {
-     "c": "MEM",
-     "l": 12,
-     "w": 22
-    },
-    {
      "c": "MIN",
      "l": 12,
      "w": 22
@@ -363,7 +387,12 @@
     {
      "c": "DAL",
      "l": 11,
-     "w": 19
+     "w": 20
+    },
+    {
+     "c": "MEM",
+     "l": 13,
+     "w": 22
     },
     {
      "c": "DEN",
@@ -373,12 +402,12 @@
     {
      "c": "OKC",
      "l": 14,
-     "w": 18
+     "w": 19
     },
     {
      "c": "POR",
      "l": 15,
-     "w": 17
+     "w": 18
     },
     {
      "c": "PHX",
@@ -402,91 +431,48 @@
     },
     {
      "c": "LAC",
-     "l": 25,
+     "l": 26,
      "w": 6
     },
     {
      "c": "SAC",
-     "l": 26,
+     "l": 27,
      "w": 4
     }
    ]
   },
   "today": [
    {
-    "a": "MIN",
-    "ch": "tv",
-    "h": "DEN",
-    "sc": {
-     "a": 113,
-     "h": 101
-    },
-    "st": "final",
-    "t": "2026-12-29T00:30:00-03:00"
-   },
-   {
-    "a": "CHI",
-    "ch": "lp",
-    "h": "ATL",
-    "st": "sched",
-    "t": "2026-12-29T21:00:00-03:00"
-   },
-   {
-    "a": "LAC",
-    "ch": "lp",
-    "h": "IND",
-    "st": "sched",
-    "t": "2026-12-29T21:00:00-03:00"
-   },
-   {
-    "a": "ORL",
-    "ch": "lp",
-    "h": "CHA",
-    "st": "sched",
-    "t": "2026-12-29T21:00:00-03:00"
-   },
-   {
-    "a": "MIA",
-    "ch": "tv",
-    "h": "DAL",
-    "st": "sched",
-    "t": "2026-12-29T22:00:00-03:00"
-   },
-   {
-    "a": "SAS",
-    "ch": "lp",
-    "h": "MEM",
-    "st": "sched",
-    "t": "2026-12-29T22:00:00-03:00"
-   },
-   {
-    "a": "MIL",
-    "ch": "lp",
-    "h": "OKC",
-    "st": "sched",
-    "t": "2026-12-29T22:00:00-03:00"
-   }
-  ],
-  "tomorrow": [
-   {
     "a": "BKN",
     "ch": "lp",
     "h": "POR",
-    "st": "sched",
+    "sc": {
+     "a": 118,
+     "h": 132
+    },
+    "st": "final",
     "t": "2026-12-30T00:00:00-03:00"
    },
    {
     "a": "PHI",
     "ch": "lp",
     "h": "SAC",
-    "st": "sched",
+    "sc": {
+     "a": 128,
+     "h": 85
+    },
+    "st": "final",
     "t": "2026-12-30T00:00:00-03:00"
    },
    {
     "a": "HOU",
     "ch": "tv",
     "h": "LAL",
-    "st": "sched",
+    "sc": {
+     "a": 83,
+     "h": 102
+    },
+    "st": "live",
     "t": "2026-12-30T00:30:00-03:00"
    },
    {
@@ -525,36 +511,148 @@
     "t": "2026-12-30T23:00:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "HOU",
+    "ch": "ntv",
+    "h": "GSW",
+    "st": "sched",
+    "t": "2026-12-31T00:00:00-03:00"
+   },
+   {
+    "a": "SAS",
+    "ch": "ntv",
+    "h": "CHA",
+    "st": "sched",
+    "t": "2026-12-31T15:00:00-03:00"
+   },
+   {
+    "a": "ORL",
+    "ch": "lp",
+    "h": "IND",
+    "st": "sched",
+    "t": "2026-12-31T17:00:00-03:00"
+   },
+   {
+    "a": "LAC",
+    "ch": "lp",
+    "h": "CLE",
+    "st": "sched",
+    "t": "2026-12-31T17:00:00-03:00"
+   },
+   {
+    "a": "MIL",
+    "ch": "lp",
+    "h": "ATL",
+    "st": "sched",
+    "t": "2026-12-31T17:00:00-03:00"
+   },
+   {
+    "a": "DEN",
+    "ch": "lp",
+    "h": "MIN",
+    "st": "sched",
+    "t": "2026-12-31T18:00:00-03:00"
+   },
+   {
+    "a": "BKN",
+    "ch": "lp",
+    "h": "SAC",
+    "st": "sched",
+    "t": "2026-12-31T20:00:00-03:00"
+   },
+   {
+    "a": "LAL",
+    "ch": "lp",
+    "h": "NOP",
+    "st": "sched",
+    "t": "2026-12-31T22:00:00-03:00"
+   },
+   {
+    "a": "MIA",
+    "ch": "lp",
+    "h": "OKC",
+    "st": "sched",
+    "t": "2026-12-31T22:00:00-03:00"
+   },
+   {
+    "a": "NYK",
+    "ch": "ntv",
+    "h": "PHX",
+    "st": "sched",
+    "t": "2026-12-31T23:00:00-03:00"
+   }
+  ],
   "yesterday": [
    {
-    "c": "BOS",
+    "c": "MIN",
     "r": "W",
-    "x": "134-120 vs Cavaliers"
+    "x": "113-101 en Nuggets"
    },
    {
-    "c": "CLE",
-    "r": "L",
-    "x": "120-134 en Celtics"
-   },
-   {
-    "c": "GSW",
-    "r": "L",
-    "x": "107-110 en Suns"
-   },
-   {
-    "c": "PHX",
+    "c": "SAS",
     "r": "W",
-    "x": "110-107 vs Warriors"
+    "x": "123-104 en Grizzlies"
    },
    {
-    "c": "TOR",
-    "r": "W",
-    "x": "108-95 vs Pelicans"
-   },
-   {
-    "c": "NOP",
+    "c": "MIA",
     "r": "L",
-    "x": "95-108 en Raptors"
+    "x": "99-115 en Mavericks"
+   },
+   {
+    "c": "OKC",
+    "r": "W",
+    "x": "116-104 vs Bucks"
+   },
+   {
+    "c": "DEN",
+    "r": "L",
+    "x": "101-113 vs Timberwolves"
+   },
+   {
+    "c": "MEM",
+    "r": "L",
+    "x": "104-123 vs Spurs"
+   },
+   {
+    "c": "DAL",
+    "r": "W",
+    "x": "115-99 vs Heat"
+   },
+   {
+    "c": "MIL",
+    "r": "L",
+    "x": "104-116 en Thunder"
+   },
+   {
+    "c": "CHI",
+    "r": "L",
+    "x": "111-112 en Hawks"
+   },
+   {
+    "c": "ATL",
+    "r": "W",
+    "x": "112-111 vs Bulls"
+   },
+   {
+    "c": "LAC",
+    "r": "L",
+    "x": "118-120 en Pacers"
+   },
+   {
+    "c": "IND",
+    "r": "W",
+    "x": "120-118 vs Clippers"
+   },
+   {
+    "c": "ORL",
+    "r": "L",
+    "x": "79-102 en Hornets"
+   },
+   {
+    "c": "CHA",
+    "r": "W",
+    "x": "102-79 vs Magic"
    }
   ]
  },
@@ -577,7 +675,7 @@
      {
       "b": "Calendario de verano",
       "k": "panel",
-      "s": "Según Ámbito: pretemporada desde el 6 de enero, amistosos con Peñarol (15 de enero, en Uruguay) e Inter Miami (19 de enero, Monumental) y debut en el Apertura ante Gimnasia el fin de semana del 24."
+      "s": "Según Ámbito: pretemporada desde el 6 de enero, amistosos con Peñarol (15 de enero, en Uruguay) e Inter Miami (19 de enero, Monumental) y debut en el Apertura ante Gimnasia el fin de semana del 24. Canal sin confirmar."
      },
      {
       "b": "Copa Argentina 2027",
@@ -681,22 +779,9 @@
    }
   ],
   "manana": {
-   "label": "miércoles 30",
-   "note": "La final figura no antes de las 15:30. Netflix no figura entre tus servicios. Sin eventos conocidos de fútbol, motor o rugby de lo que seguís.",
-   "rows": [
-    {
-     "right": "Netflix",
-     "t": "13:30",
-     "what": "Six Kings Slam · tercer puesto · exhibición",
-     "who": "Alcaraz vs Zverev"
-    },
-    {
-     "right": "Netflix",
-     "t": "15:30",
-     "what": "Six Kings Slam · final · exhibición",
-     "who": "Musetti vs Djokovic"
-    }
-   ]
+   "label": "jueves 31",
+   "note": "Sin eventos conocidos de tenis, fútbol, motor o rugby de lo que seguís. La NBA aparece aparte.",
+   "rows": []
   },
   "motor": [
    {
@@ -722,7 +807,7 @@
      {
       "b": "Campeones en Ciudad del Cabo",
       "k": "panel",
-      "s": "Final: Argentina 24-17 Sudáfrica. Próxima etapa: Singapur, 30 y 31 de enero."
+      "s": "Final: Argentina 24-17 Sudáfrica. Próxima etapa: Singapur, 30 y 31 de enero. Canal sin confirmar."
      }
     ]
    },
@@ -752,7 +837,7 @@
     "h": "Six Kings Slam (exhibición)",
     "items": [
      {
-      "b": "Miércoles 30",
+      "b": "Hoy, miércoles 30",
       "k": "panel",
       "s": "Tercer puesto Alcaraz vs Zverev a las 13:30 y final Musetti vs Djokovic no antes de las 15:30. Por Netflix. No suma puntos ATP."
      },
@@ -833,7 +918,7 @@
      {
       "b": "Dónde arrancan",
       "k": "panel",
-      "s": "Según Infobae: F. Cerúndolo en Adelaida; Etcheverry en la United Cup; Tirante y Báez en Brisbane; Navone, J. M. Cerúndolo y Ugo Carabelli en Auckland. El Australian Open empieza el 17 de enero."
+      "s": "Según Infobae: F. Cerúndolo en Adelaida; Etcheverry en la United Cup; Tirante y Báez en Brisbane; Navone, J. M. Cerúndolo y Ugo Carabelli en Auckland. El Australian Open empieza el 17 de enero. Canal sin confirmar."
      },
      {
       "b": "Sinner, en duda para Australia",
@@ -844,7 +929,7 @@
    }
   ]
  },
- "updated": "2026-12-29T19:27:03-03:00",
+ "updated": "2026-12-30T02:45:24-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -892,12 +977,12 @@
      7
     ],
     "ATL": [
-     14,
+     15,
      9
     ],
     "DET": [
      15,
-     8
+     9
     ],
     "ORL": [
      11,
@@ -912,7 +997,7 @@
      15
     ],
     "IND": [
-     9,
+     10,
      15
     ],
     "CHI": [
@@ -925,7 +1010,7 @@
     ],
     "TOR": [
      10,
-     13
+     14
     ],
     "BKN": [
      8,
@@ -937,10 +1022,10 @@
     ],
     "MIL": [
      5,
-     20
+     21
     ],
     "SAS": [
-     20,
+     21,
      5
     ],
     "LAL": [
@@ -952,7 +1037,7 @@
      5
     ],
     "MEM": [
-     16,
+     18,
      9
     ],
     "MIN": [
@@ -969,15 +1054,15 @@
     ],
     "POR": [
      15,
-     9
+     10
     ],
     "OKC": [
-     12,
+     13,
      12
     ],
     "GSW": [
      14,
-     10
+     11
     ],
     "PHX": [
      10,
@@ -993,7 +1078,7 @@
     ],
     "LAC": [
      5,
-     18
+     19
     ],
     "SAC": [
      3,
@@ -1001,13 +1086,6 @@
     ]
    },
    "partidos": [
-    [
-     "2026-12-12T19:00",
-     "MIL",
-     103,
-     "MEM",
-     136
-    ],
     [
      "2026-12-12T21:30",
      "ORL",
@@ -1030,13 +1108,6 @@
      123
     ],
     [
-     "2026-12-13T00:00",
-     "ATL",
-     121,
-     "POR",
-     114
-    ],
-    [
      "2026-12-13T17:00",
      "BOS",
      115,
@@ -1044,32 +1115,11 @@
      105
     ],
     [
-     "2026-12-13T17:30",
-     "TOR",
-     110,
-     "OKC",
-     116
-    ],
-    [
-     "2026-12-13T19:00",
-     "DET",
-     108,
-     "IND",
-     122
-    ],
-    [
      "2026-12-13T20:00",
      "HOU",
      107,
      "CHI",
      115
-    ],
-    [
-     "2026-12-13T21:00",
-     "LAC",
-     106,
-     "SAS",
-     111
     ],
     [
      "2026-12-13T23:00",
@@ -1119,13 +1169,6 @@
      104,
      "DAL",
      119
-    ],
-    [
-     "2026-12-14T22:00",
-     "GSW",
-     129,
-     "MEM",
-     135
     ],
     [
      "2026-12-14T22:30",
@@ -1861,6 +1904,62 @@
      113,
      "DEN",
      101
+    ],
+    [
+     "2026-12-29T23:59",
+     "SAS",
+     123,
+     "MEM",
+     104
+    ],
+    [
+     "2026-12-29T23:59",
+     "MIA",
+     99,
+     "DAL",
+     115
+    ],
+    [
+     "2026-12-29T23:59",
+     "MIL",
+     104,
+     "OKC",
+     116
+    ],
+    [
+     "2026-12-29T23:59",
+     "CHI",
+     111,
+     "ATL",
+     112
+    ],
+    [
+     "2026-12-29T23:59",
+     "LAC",
+     118,
+     "IND",
+     120
+    ],
+    [
+     "2026-12-29T23:59",
+     "ORL",
+     79,
+     "CHA",
+     102
+    ],
+    [
+     "2026-12-30T00:00",
+     "BKN",
+     118,
+     "POR",
+     132
+    ],
+    [
+     "2026-12-30T00:00",
+     "PHI",
+     128,
+     "SAC",
+     85
     ]
    ]
   },
