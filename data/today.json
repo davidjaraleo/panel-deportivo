@@ -11,9 +11,10 @@
     ],
     "dur": 100,
     "k": "ev",
+    "res": "6-3, 6-1",
     "sport": "ten",
-    "st": "sched",
-    "sub": "Exhibición en Riad. No suma puntos ATP.",
+    "st": "final",
+    "sub": "Ganó Alcaraz en 49 minutos. Exhibición, no suma puntos ATP.",
     "t": "2026-12-30T13:30:00-03:00",
     "tag": "Six Kings Slam · tercer puesto · exhibición",
     "title": "Alcaraz vs Zverev"
@@ -27,15 +28,16 @@
     ],
     "dur": 100,
     "k": "ev",
+    "res": "6-2, 5-7, 7-6(4)",
     "sport": "ten",
-    "st": "sched",
-    "sub": "No antes de las 15:30. No suma puntos ATP.",
+    "st": "final",
+    "sub": "Campeón Musetti. Exhibición, no suma puntos ATP.",
     "t": "2026-12-30T15:30:00-03:00",
     "tag": "Six Kings Slam · final · exhibición",
     "title": "Musetti vs Djokovic"
    }
   ],
-  "note": "Hoy: tercer puesto y final del Six Kings Slam por Netflix, y jornada de NBA. Sin fútbol, motor ni rugby conocidos de lo que seguís.",
+  "note": "Musetti le ganó la final del Six Kings Slam a Djokovic y Alcaraz fue tercero. Esta noche hay NBA desde las 21:00. Sin fútbol, motor ni rugby conocidos de lo que seguís.",
   "off": [
    {
     "b": "Real Madrid",
@@ -842,9 +844,43 @@
     "h": "Six Kings Slam (exhibición)",
     "items": [
      {
-      "b": "Hoy, miércoles 30",
+      "b": "Musetti, campeón",
       "k": "panel",
-      "s": "Tercer puesto Alcaraz vs Zverev a las 13:30 y final Musetti vs Djokovic no antes de las 15:30. Por Netflix. No suma puntos ATP."
+      "s": "Le ganó la final a Djokovic 6-2, 5-7, 7-6(4). Alcaraz fue tercero tras vencer 6-3, 6-1 a Zverev. Exhibición, no suma puntos ATP."
+     },
+     {
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Netflix"
+       }
+      ],
+      "dur": 100,
+      "k": "ev",
+      "res": "6-2, 5-7, 7-6(4)",
+      "sport": "ten",
+      "st": "final",
+      "sub": "Campeón Musetti. Exhibición, no suma puntos ATP.",
+      "t": "2026-12-30T15:30:00-03:00",
+      "tag": "Miércoles 30 · final",
+      "title": "Musetti vs Djokovic"
+     },
+     {
+      "chips": [
+       {
+        "k": "unk",
+        "x": "Netflix"
+       }
+      ],
+      "dur": 100,
+      "k": "ev",
+      "res": "6-3, 6-1",
+      "sport": "ten",
+      "st": "final",
+      "sub": "Ganó Alcaraz en 49 minutos. Exhibición, no suma puntos ATP.",
+      "t": "2026-12-30T13:30:00-03:00",
+      "tag": "Miércoles 30 · tercer puesto",
+      "title": "Alcaraz vs Zverev"
      },
      {
       "chips": [
@@ -934,7 +970,7 @@
    }
   ]
  },
- "updated": "2026-12-30T08:51:32-03:00",
+ "updated": "2026-12-30T19:26:34-03:00",
  "v": 1,
  "forma": {
   "river": [
