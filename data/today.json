@@ -2,7 +2,7 @@
  "dateLabel": "Jueves 31 de diciembre de 2026",
  "hoy": {
   "events": [],
-  "note": "Último día del año: de lo que seguís solo hay NBA conocida, desde las 15:00. Sin tenis, fútbol, motor ni rugby confirmados.",
+  "note": "Último día del año: de lo que seguís solo hay NBA, desde las 15:00. Sin partidos de tenis argentino, fútbol, motor ni rugby.",
   "off": [
    {
     "b": "Real Madrid",
@@ -14,11 +14,11 @@
    },
    {
     "b": "River",
-    "s": "De vacaciones. La pretemporada arranca el 6 de enero. Canal sin confirmar."
+    "s": "De vacaciones. La pretemporada arranca en la primera semana de enero. Canal sin confirmar."
    },
    {
     "b": "Tenis",
-    "s": "Argentina debuta en la United Cup el sábado 2 de enero, 20:30, ante Bélgica. Canal sin confirmar."
+    "s": "Argentina debuta en la United Cup el sábado 2 de enero, 20:30, ante Bélgica. Por ESPN y Disney+ Premium según La Brújula 24."
    },
    {
     "b": "Deportivo Morón",
@@ -40,7 +40,7 @@
  },
  "nba": {
   "callout": {
-   "b": "Warriors le ganó 106-105 a Rockets; Suns venció 123-117 a 76ers con 36 de Booker",
+   "b": "Warriors le ganó 106-105 a Rockets; Suns venció 123-117 a 76ers",
    "s": "Celtics ganó 115-100 en Chicago, Pistons 115-97 a Pelicans, Raptors 113-100 a Wizards y Knicks 115-111 en Utah."
   },
   "form": {
@@ -255,7 +255,7 @@
     "L"
    ]
   },
-  "note": "Fin de año con jornada temprana: Spurs en Charlotte 15:00 y tres partidos a las 17:00. A la noche, Lakers en Pelicans y Heat en Thunder a las 22:00. Todo por League Pass. DEN en MIN figura además en Amazon Prime Video. Horarios en hora argentina.",
+  "note": "Fin de año con jornada temprana: Spurs en Charlotte 15:00 y tres partidos a las 17:00. A la noche, Lakers en Pelicans y Heat en Thunder a las 22:00. Todo por League Pass; la guía argentina suma NBA TV en algunos. Nuggets en Timberwolves va además por Amazon Prime Video. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -505,7 +505,7 @@
    },
    {
     "a": "ORL",
-    "ch": "ntv",
+    "ch": "lp",
     "h": "DET",
     "st": "sched",
     "t": "2027-01-01T21:30:00-03:00"
@@ -519,7 +519,7 @@
    },
    {
     "a": "DAL",
-    "ch": "lp",
+    "ch": "ntv",
     "h": "HOU",
     "st": "sched",
     "t": "2027-01-01T22:30:00-03:00"
@@ -622,14 +622,14 @@
     "h": "River",
     "items": [
      {
-      "b": "Mercado: todavía sin anuncios",
+      "b": "Retegui, el nombre del día",
       "k": "panel",
-      "s": "Según Soy del Millo (29 de diciembre), habría acuerdo de contrato con Tagliafico y falta definir si llega en enero o en junio. Ponzio puso en órbita a Tagliafico, Montoro y Cristian Medina, y el cuerpo técnico quiere al menos cuatro refuerzos. Nada oficial del club."
+      "s": "Según Diario Huarpe (31 de diciembre), River hizo una consulta formal por Mateo Retegui, de Al-Qadsiah, con un préstamo y opción de compra en estudio. Bolavip dice que el ofrecimiento salió del entorno del jugador y que todavía no hay negociación formal."
      },
      {
-      "b": "Montoro y Galarza Fonda",
+      "b": "Otros nombres",
       "k": "panel",
-      "s": "Según Urgente24, River negocia con Botafogo por un porcentaje de Montoro, sin cierre. La Página Millonaria informa que Galarza Fonda termina su préstamo en Inter Miami y que Cerro Porteño lo quiere. Son versiones periodísticas."
+      "s": "Según Bolavip (30 de diciembre): Montoro dio el visto bueno para negociar la compra de un porcentaje de su ficha, siguen de cerca a Gastón Ávila (Ajax) y hubo charlas por Álex Arce. Nada oficial del club."
      },
      {
       "b": "Posibles salidas",
@@ -639,7 +639,7 @@
      {
       "b": "Calendario de verano",
       "k": "panel",
-      "s": "Según Ámbito: pretemporada desde el 6 de enero, amistosos con Peñarol (15 de enero, en Uruguay) e Inter Miami (19 de enero, Monumental) y debut en el Apertura ante Gimnasia el fin de semana del 24. Canal sin confirmar."
+      "s": "Según Ámbito: pretemporada desde el 6 de enero (Bolavip habla de vacaciones hasta el martes 5), amistosos con Peñarol (15 de enero, en Uruguay) e Inter Miami (19 de enero, Monumental) y debut en el Apertura ante Gimnasia el fin de semana del 24. Canal sin confirmar."
      },
      {
       "b": "Copa Argentina 2027",
@@ -744,7 +744,7 @@
   ],
   "manana": {
    "label": "viernes 1",
-   "note": "Sin partidos confirmados de argentinos, fútbol, motor o rugby de lo que seguís. La United Cup arranca en estos días: horarios del top-10 sin verificar. La NBA aparece aparte.",
+   "note": "Sin partidos de argentinos, fútbol, motor o rugby de lo que seguís. La United Cup ya está en juego (ESPN y Disney+ Premium según La Brújula 24); Argentina debuta el sábado. La NBA aparece aparte.",
    "rows": []
   },
   "motor": [
@@ -798,12 +798,37 @@
   ],
   "tenis": [
    {
+    "h": "Argentina en la United Cup",
+    "items": [
+     {
+      "b": "Sábado 2, 20:30: Argentina vs Bélgica",
+      "k": "panel",
+      "s": "En Sídney. Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. Por ESPN y Disney+ Premium según La Brújula 24; Diario Uno menciona TyC Sports."
+     },
+     {
+      "b": "Lunes 4, desde las 03:30: Argentina vs España",
+      "k": "panel",
+      "s": "Sierra vs Badosa, luego Etcheverry vs Jódar y el mixto. Horario mínimo previsto. Mismos canales informados para el torneo."
+     },
+     {
+      "b": "Dónde arrancan",
+      "k": "panel",
+      "s": "Según Infobae: F. Cerúndolo en Adelaida; Etcheverry en la United Cup; Tirante y Báez en Brisbane; Navone, J. M. Cerúndolo y Ugo Carabelli en Auckland. El Australian Open empieza el 17 de enero. Canal sin confirmar."
+     },
+     {
+      "b": "Sinner, en duda para Australia",
+      "k": "panel",
+      "s": "Según EFE (25 de diciembre), Sinner se operó la rodilla el 24 de noviembre y su estado de cara al Abierto de Australia es una incógnita."
+     }
+    ]
+   },
+   {
     "h": "Six Kings Slam (exhibición)",
     "items": [
      {
       "b": "Musetti, campeón",
-      "k": "panel",
-      "s": "Le ganó la final a Djokovic 6-2, 5-7, 7-6(4). Alcaraz fue tercero tras vencer 6-3, 6-1 a Zverev. Exhibición, no suma puntos ATP."
+      "k": "callout",
+      "s": "Le ganó la final a Djokovic. Alcaraz fue tercero tras vencer a Zverev. Exhibición, no suma puntos ATP."
      },
      {
       "chips": [
@@ -817,7 +842,7 @@
       "res": "6-2, 5-7, 7-6(4)",
       "sport": "ten",
       "st": "final",
-      "sub": "Campeón Musetti. Exhibición, no suma puntos ATP.",
+      "sub": "Campeón Musetti.",
       "t": "2026-12-30T15:30:00-03:00",
       "tag": "Miércoles 30 · final",
       "title": "Musetti vs Djokovic"
@@ -834,105 +859,16 @@
       "res": "6-3, 6-1",
       "sport": "ten",
       "st": "final",
-      "sub": "Ganó Alcaraz en 49 minutos. Exhibición, no suma puntos ATP.",
+      "sub": "Ganó Alcaraz en 49 minutos.",
       "t": "2026-12-30T13:30:00-03:00",
       "tag": "Miércoles 30 · tercer puesto",
       "title": "Alcaraz vs Zverev"
-     },
-     {
-      "chips": [
-       {
-        "k": "unk",
-        "x": "Netflix"
-       }
-      ],
-      "dur": 100,
-      "k": "ev",
-      "res": "6-4, 7-5",
-      "sport": "ten",
-      "st": "final",
-      "sub": "Ganó Musetti.",
-      "t": "2026-12-28T13:30:00-03:00",
-      "tag": "Lunes 28 · semifinal",
-      "title": "Musetti vs Alcaraz"
-     },
-     {
-      "chips": [
-       {
-        "k": "unk",
-        "x": "Netflix"
-       }
-      ],
-      "dur": 100,
-      "k": "ev",
-      "res": "6-3, 6-4",
-      "sport": "ten",
-      "st": "final",
-      "sub": "Ganó Djokovic.",
-      "t": "2026-12-28T15:00:00-03:00",
-      "tag": "Lunes 28 · semifinal",
-      "title": "Djokovic vs Zverev"
-     },
-     {
-      "chips": [
-       {
-        "k": "unk",
-        "x": "Netflix"
-       }
-      ],
-      "dur": 100,
-      "k": "ev",
-      "res": "5-7, 3-6",
-      "sport": "ten",
-      "st": "final",
-      "sub": "Ganó Musetti.",
-      "t": "2026-12-27T13:30:00-03:00",
-      "tag": "Domingo 27 · cuartos",
-      "title": "Medvedev vs Musetti"
-     },
-     {
-      "chips": [
-       {
-        "k": "unk",
-        "x": "Netflix"
-       }
-      ],
-      "dur": 100,
-      "k": "ev",
-      "res": "7-6, 6-3",
-      "resk": "win",
-      "sport": "ten",
-      "st": "final",
-      "sub": "Ganó Zverev.",
-      "t": "2026-12-27T15:00:00-03:00",
-      "tag": "Domingo 27 · cuartos",
-      "title": "Zverev vs Ruud"
-     }
-    ]
-   },
-   {
-    "h": "Argentinos en 2027",
-    "items": [
-     {
-      "b": "United Cup: Argentina vs Bélgica",
-      "k": "panel",
-      "s": "Sábado 2 de enero desde las 20:30: Sierra vs Mertens y luego Etcheverry vs Blockx y el dobles mixto. Ante España, lunes 4 a las 03:30. Canal sin confirmar: las fuentes no coinciden (TyC Sports o ESPN)."
-     },
-     {
-      "b": "Dónde arrancan",
-      "k": "panel",
-      "s": "Según Infobae: F. Cerúndolo en Adelaida; Etcheverry en la United Cup; Tirante y Báez en Brisbane; Navone, J. M. Cerúndolo y Ugo Carabelli en Auckland. El Australian Open empieza el 17 de enero. Canal sin confirmar."
-     },
-     {
-      "b": "Sinner, en duda para Australia",
-      "k": "panel",
-      "s": "Según EFE (25 de diciembre), Sinner se operó la rodilla el 24 de noviembre y su estado de cara al Abierto de Australia es una incógnita."
      }
     ]
    }
   ]
  },
- "updated": "2026-12-31T02:44:10-03:00",
+ "updated": "2026-12-31T08:53:00-03:00",
  "v": 1,
  "forma": {
   "river": [
