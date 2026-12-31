@@ -40,15 +40,15 @@
  },
  "nba": {
   "callout": {
-   "b": "Warriors le ganó 106-105 a Rockets; Suns venció 123-117 a 76ers",
-   "s": "Celtics ganó 115-100 en Chicago, Pistons 115-97 a Pelicans, Raptors 113-100 a Wizards y Knicks 115-111 en Utah."
+   "b": "Spurs ganó 115-93 en Charlotte; Cavaliers 135-123 a Clippers",
+   "s": "Magic venció 135-110 en Indiana y Hawks 128-111 a Bucks. Anoche: Warriors 106-105 a Rockets y Suns 123-117 a 76ers."
   },
   "form": {
    "ATL": [
-    "L",
     "W",
     "L",
     "L",
+    "W",
     "W"
    ],
    "BKN": [
@@ -70,7 +70,7 @@
     "W",
     "W",
     "W",
-    "W"
+    "L"
    ],
    "CHI": [
     "L",
@@ -83,8 +83,8 @@
     "W",
     "W",
     "W",
-    "W",
-    "L"
+    "L",
+    "W"
    ],
    "DEN": [
     "W",
@@ -115,15 +115,15 @@
     "L"
    ],
    "IND": [
-    "L",
     "W",
     "W",
     "L",
-    "W"
+    "W",
+    "L"
    ],
    "LAC": [
-    "L",
     "W",
+    "L",
     "L",
     "L",
     "L"
@@ -185,11 +185,11 @@
     "W"
    ],
    "ORL": [
-    "W",
     "L",
     "W",
     "W",
-    "L"
+    "L",
+    "W"
    ],
    "PHI": [
     "L",
@@ -255,7 +255,7 @@
     "L"
    ]
   },
-  "note": "Fin de año con jornada temprana: Spurs en Charlotte 15:00 y tres partidos a las 17:00. A la noche, Lakers en Pelicans y Heat en Thunder a las 22:00. Todo por League Pass; la guía argentina suma NBA TV en algunos. Nuggets en Timberwolves va además por Amazon Prime Video. Horarios en hora argentina.",
+  "note": "Ya terminaron los partidos de las 15:00 y las 17:00; Nuggets y Timberwolves empataban 53-53 al entretiempo. Quedan Nets en Kings 20:00, Lakers en Pelicans y Heat en Thunder 22:00 y Knicks en Suns 23:00. Todo por League Pass; Knicks en Suns va además por NBA TV. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -281,12 +281,12 @@
     {
      "c": "ATL",
      "l": 13,
-     "w": 19
+     "w": 20
     },
     {
      "c": "ORL",
      "l": 15,
-     "w": 17
+     "w": 18
     },
     {
      "c": "NYK",
@@ -296,16 +296,16 @@
     {
      "c": "CLE",
      "l": 18,
-     "w": 15
+     "w": 16
     },
     {
      "c": "IND",
-     "l": 18,
+     "l": 19,
      "w": 15
     },
     {
      "c": "CHA",
-     "l": 18,
+     "l": 19,
      "w": 14
     },
     {
@@ -330,7 +330,7 @@
     },
     {
      "c": "MIL",
-     "l": 29,
+     "l": 30,
      "w": 5
     }
    ],
@@ -338,7 +338,7 @@
     {
      "c": "SAS",
      "l": 6,
-     "w": 29
+     "w": 30
     },
     {
      "c": "LAL",
@@ -402,7 +402,7 @@
     },
     {
      "c": "LAC",
-     "l": 26,
+     "l": 27,
      "w": 6
     },
     {
@@ -428,35 +428,55 @@
     "a": "SAS",
     "ch": "ntv",
     "h": "CHA",
-    "st": "sched",
+    "sc": {
+     "a": 115,
+     "h": 93
+    },
+    "st": "final",
     "t": "2026-12-31T15:00:00-03:00"
    },
    {
     "a": "ORL",
     "ch": "lp",
     "h": "IND",
-    "st": "sched",
+    "sc": {
+     "a": 135,
+     "h": 110
+    },
+    "st": "final",
     "t": "2026-12-31T17:00:00-03:00"
    },
    {
     "a": "LAC",
     "ch": "lp",
     "h": "CLE",
-    "st": "sched",
+    "sc": {
+     "a": 123,
+     "h": 135
+    },
+    "st": "final",
     "t": "2026-12-31T17:00:00-03:00"
    },
    {
     "a": "MIL",
     "ch": "lp",
     "h": "ATL",
-    "st": "sched",
+    "sc": {
+     "a": 111,
+     "h": 128
+    },
+    "st": "final",
     "t": "2026-12-31T17:00:00-03:00"
    },
    {
     "a": "DEN",
     "ch": "lp",
     "h": "MIN",
-    "st": "sched",
+    "sc": {
+     "a": 53,
+     "h": 53
+    },
+    "st": "live",
     "t": "2026-12-31T18:00:00-03:00"
    },
    {
@@ -505,7 +525,7 @@
    },
    {
     "a": "ORL",
-    "ch": "lp",
+    "ch": "ntv",
     "h": "DET",
     "st": "sched",
     "t": "2027-01-01T21:30:00-03:00"
@@ -519,7 +539,7 @@
    },
    {
     "a": "DAL",
-    "ch": "ntv",
+    "ch": "lp",
     "h": "HOU",
     "st": "sched",
     "t": "2027-01-01T22:30:00-03:00"
@@ -868,7 +888,7 @@
    }
   ]
  },
- "updated": "2026-12-31T08:53:00-03:00",
+ "updated": "2026-12-31T19:30:00-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -917,7 +937,7 @@
     ],
     "ATL": [
      15,
-     9
+     10
     ],
     "DET": [
      15,
@@ -933,10 +953,10 @@
     ],
     "CLE": [
      10,
-     15
+     16
     ],
     "IND": [
-     10,
+     11,
      15
     ],
     "CHI": [
@@ -944,7 +964,7 @@
      15
     ],
     "CHA": [
-     7,
+     8,
      17
     ],
     "TOR": [
@@ -964,7 +984,7 @@
      21
     ],
     "SAS": [
-     21,
+     22,
      5
     ],
     "LAL": [
@@ -1001,10 +1021,10 @@
     ],
     "GSW": [
      14,
-     11
+     12
     ],
     "PHX": [
-     10,
+     11,
      14
     ],
     "UTA": [
@@ -1017,7 +1037,7 @@
     ],
     "LAC": [
      5,
-     19
+     20
     ],
     "SAC": [
      3,
@@ -1062,24 +1082,10 @@
     ],
     [
      "2026-12-14T23:00",
-     "ATL",
-     106,
-     "PHX",
-     124
-    ],
-    [
-     "2026-12-14T23:00",
      "MIN",
      119,
      "UTA",
      115
-    ],
-    [
-     "2026-12-15T22:00",
-     "SAS",
-     117,
-     "CLE",
-     113
     ],
     [
      "2026-12-16T01:00",
@@ -1097,24 +1103,10 @@
     ],
     [
      "2026-12-16T21:00",
-     "LAC",
-     86,
-     "CHA",
-     109
-    ],
-    [
-     "2026-12-16T21:00",
      "PHX",
      120,
      "DET",
      108
-    ],
-    [
-     "2026-12-16T21:00",
-     "GSW",
-     106,
-     "IND",
-     129
     ],
     [
      "2026-12-16T21:00",
@@ -1885,6 +1877,34 @@
      105,
      "GSW",
      106
+    ],
+    [
+     "2026-12-31T15:00",
+     "SAS",
+     115,
+     "CHA",
+     93
+    ],
+    [
+     "2026-12-31T17:00",
+     "ORL",
+     135,
+     "IND",
+     110
+    ],
+    [
+     "2026-12-31T17:00",
+     "LAC",
+     123,
+     "CLE",
+     135
+    ],
+    [
+     "2026-12-31T17:00",
+     "MIL",
+     111,
+     "ATL",
+     128
     ]
    ]
   },
