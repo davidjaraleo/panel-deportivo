@@ -1,8 +1,8 @@
 {
- "dateLabel": "Jueves 31 de diciembre de 2026",
+ "dateLabel": "Viernes 1 de enero de 2027",
  "hoy": {
   "events": [],
-  "note": "Último día del año: de lo que seguís solo hay NBA, desde las 15:00. Sin partidos de tenis argentino, fútbol, motor ni rugby.",
+  "note": "Primer día del año: de lo que seguís hoy solo hay NBA, desde las 19:00. La United Cup ya se juega, pero Argentina debuta mañana.",
   "off": [
    {
     "b": "Real Madrid",
@@ -14,11 +14,11 @@
    },
    {
     "b": "River",
-    "s": "De vacaciones. La pretemporada arranca en la primera semana de enero. Canal sin confirmar."
+    "s": "De vacaciones. La pretemporada arranca en los próximos días. Canal sin confirmar."
    },
    {
     "b": "Tenis",
-    "s": "Argentina debuta en la United Cup el sábado 2 de enero, 20:30, ante Bélgica. Por ESPN y Disney+ Premium según La Brújula 24."
+    "s": "Argentina debuta en la United Cup mañana, sábado 2, a las 20:30 ante Bélgica. Por Disney+ según Infobae y TyC Sports según Diario Uno."
    },
    {
     "b": "Deportivo Morón",
@@ -40,8 +40,8 @@
  },
  "nba": {
   "callout": {
-   "b": "Spurs ganó 115-93 en Charlotte; Cavaliers 135-123 a Clippers",
-   "s": "Magic venció 135-110 en Indiana y Hawks 128-111 a Bucks. Anoche: Warriors 106-105 a Rockets y Suns 123-117 a 76ers."
+   "b": "Lakers 116-111 a Pelicans; Thunder 114-109 a Heat",
+   "s": "Suns venció 121-102 a Knicks, Nuggets 123-114 a Timberwolves y Nets 129-105 a Kings. Warriors había ganado 106-105 a Rockets."
   },
   "form": {
    "ATL": [
@@ -52,11 +52,11 @@
     "W"
    ],
    "BKN": [
-    "W",
     "L",
     "W",
     "L",
-    "L"
+    "L",
+    "W"
    ],
    "BOS": [
     "W",
@@ -90,8 +90,8 @@
     "W",
     "W",
     "W",
-    "W",
-    "L"
+    "L",
+    "W"
    ],
    "DET": [
     "W",
@@ -129,9 +129,9 @@
     "L"
    ],
    "LAL": [
+    "L",
+    "L",
     "W",
-    "L",
-    "L",
     "W",
     "W"
    ],
@@ -143,7 +143,7 @@
     "L"
    ],
    "MIA": [
-    "W",
+    "L",
     "L",
     "L",
     "L",
@@ -157,11 +157,11 @@
     "L"
    ],
    "MIN": [
-    "L",
     "W",
     "L",
     "L",
-    "W"
+    "W",
+    "L"
    ],
    "NOP": [
     "L",
@@ -173,12 +173,12 @@
    "NYK": [
     "L",
     "L",
-    "L",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "OKC": [
-    "L",
+    "W",
     "W",
     "W",
     "W",
@@ -199,9 +199,9 @@
     "L"
    ],
    "PHX": [
+    "L",
+    "L",
     "W",
-    "L",
-    "L",
     "W",
     "W"
    ],
@@ -255,7 +255,7 @@
     "L"
    ]
   },
-  "note": "Ya terminaron los partidos de las 15:00 y las 17:00; Nuggets y Timberwolves empataban 53-53 al entretiempo. Quedan Nets en Kings 20:00, Lakers en Pelicans y Heat en Thunder 22:00 y Knicks en Suns 23:00. Todo por League Pass; Knicks en Suns va además por NBA TV. Horarios en hora argentina.",
+  "note": "Anoche terminaron los diez partidos del jueves 31. Hoy hay seis, desde las 19:00. Todo por League Pass; Spurs en Wizards, Magic en Pistons y Mavericks en Rockets van además por NBA TV. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -269,11 +269,6 @@
      "w": 22
     },
     {
-     "c": "MIA",
-     "l": 13,
-     "w": 20
-    },
-    {
      "c": "DET",
      "l": 13,
      "w": 20
@@ -284,13 +279,18 @@
      "w": 20
     },
     {
+     "c": "MIA",
+     "l": 14,
+     "w": 20
+    },
+    {
      "c": "ORL",
      "l": 15,
      "w": 18
     },
     {
      "c": "NYK",
-     "l": 16,
+     "l": 17,
      "w": 17
     },
     {
@@ -321,7 +321,7 @@
     {
      "c": "BKN",
      "l": 21,
-     "w": 12
+     "w": 13
     },
     {
      "c": "WAS",
@@ -343,7 +343,7 @@
     {
      "c": "LAL",
      "l": 8,
-     "w": 25
+     "w": 26
     },
     {
      "c": "HOU",
@@ -351,14 +351,14 @@
      "w": 22
     },
     {
-     "c": "MIN",
-     "l": 12,
-     "w": 22
-    },
-    {
      "c": "DAL",
      "l": 11,
      "w": 20
+    },
+    {
+     "c": "MIN",
+     "l": 13,
+     "w": 22
     },
     {
      "c": "MEM",
@@ -368,12 +368,12 @@
     {
      "c": "DEN",
      "l": 13,
-     "w": 18
+     "w": 19
     },
     {
      "c": "OKC",
      "l": 14,
-     "w": 19
+     "w": 20
     },
     {
      "c": "POR",
@@ -383,7 +383,7 @@
     {
      "c": "PHX",
      "l": 16,
-     "w": 17
+     "w": 18
     },
     {
      "c": "GSW",
@@ -397,7 +397,7 @@
     },
     {
      "c": "NOP",
-     "l": 27,
+     "l": 28,
      "w": 8
     },
     {
@@ -407,108 +407,12 @@
     },
     {
      "c": "SAC",
-     "l": 27,
+     "l": 28,
      "w": 4
     }
    ]
   },
   "today": [
-   {
-    "a": "HOU",
-    "ch": "ntv",
-    "h": "GSW",
-    "sc": {
-     "a": 105,
-     "h": 106
-    },
-    "st": "final",
-    "t": "2026-12-31T00:00:00-03:00"
-   },
-   {
-    "a": "SAS",
-    "ch": "ntv",
-    "h": "CHA",
-    "sc": {
-     "a": 115,
-     "h": 93
-    },
-    "st": "final",
-    "t": "2026-12-31T15:00:00-03:00"
-   },
-   {
-    "a": "ORL",
-    "ch": "lp",
-    "h": "IND",
-    "sc": {
-     "a": 135,
-     "h": 110
-    },
-    "st": "final",
-    "t": "2026-12-31T17:00:00-03:00"
-   },
-   {
-    "a": "LAC",
-    "ch": "lp",
-    "h": "CLE",
-    "sc": {
-     "a": 123,
-     "h": 135
-    },
-    "st": "final",
-    "t": "2026-12-31T17:00:00-03:00"
-   },
-   {
-    "a": "MIL",
-    "ch": "lp",
-    "h": "ATL",
-    "sc": {
-     "a": 111,
-     "h": 128
-    },
-    "st": "final",
-    "t": "2026-12-31T17:00:00-03:00"
-   },
-   {
-    "a": "DEN",
-    "ch": "lp",
-    "h": "MIN",
-    "sc": {
-     "a": 53,
-     "h": 53
-    },
-    "st": "live",
-    "t": "2026-12-31T18:00:00-03:00"
-   },
-   {
-    "a": "BKN",
-    "ch": "lp",
-    "h": "SAC",
-    "st": "sched",
-    "t": "2026-12-31T20:00:00-03:00"
-   },
-   {
-    "a": "LAL",
-    "ch": "lp",
-    "h": "NOP",
-    "st": "sched",
-    "t": "2026-12-31T22:00:00-03:00"
-   },
-   {
-    "a": "MIA",
-    "ch": "lp",
-    "h": "OKC",
-    "st": "sched",
-    "t": "2026-12-31T22:00:00-03:00"
-   },
-   {
-    "a": "NYK",
-    "ch": "ntv",
-    "h": "PHX",
-    "st": "sched",
-    "t": "2026-12-31T23:00:00-03:00"
-   }
-  ],
-  "tomorrow": [
    {
     "a": "SAS",
     "ch": "ntv",
@@ -539,7 +443,7 @@
    },
    {
     "a": "DAL",
-    "ch": "lp",
+    "ch": "ntv",
     "h": "HOU",
     "st": "sched",
     "t": "2027-01-01T22:30:00-03:00"
@@ -552,86 +456,171 @@
     "t": "2027-01-01T23:30:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "CLE",
+    "ch": "lp",
+    "h": "CHA",
+    "st": "sched",
+    "t": "2027-01-02T15:00:00-03:00"
+   },
+   {
+    "a": "NYK",
+    "ch": "ntv",
+    "h": "DEN",
+    "st": "sched",
+    "t": "2027-01-02T19:00:00-03:00"
+   },
+   {
+    "a": "MIN",
+    "ch": "lp",
+    "h": "IND",
+    "st": "sched",
+    "t": "2027-01-02T21:00:00-03:00"
+   },
+   {
+    "a": "MIA",
+    "ch": "lp",
+    "h": "NOP",
+    "st": "sched",
+    "t": "2027-01-02T21:00:00-03:00"
+   },
+   {
+    "a": "DAL",
+    "ch": "ntv",
+    "h": "ATL",
+    "st": "sched",
+    "t": "2027-01-02T21:30:00-03:00"
+   },
+   {
+    "a": "LAL",
+    "ch": "lp",
+    "h": "CHI",
+    "st": "sched",
+    "t": "2027-01-02T22:00:00-03:00"
+   },
+   {
+    "a": "UTA",
+    "ch": "lp",
+    "h": "OKC",
+    "st": "sched",
+    "t": "2027-01-02T22:00:00-03:00"
+   },
+   {
+    "a": "BKN",
+    "ch": "lp",
+    "h": "GSW",
+    "st": "sched",
+    "t": "2027-01-02T22:30:00-03:00"
+   },
+   {
+    "a": "SAC",
+    "ch": "lp",
+    "h": "PHX",
+    "st": "sched",
+    "t": "2027-01-02T23:00:00-03:00"
+   }
+  ],
   "yesterday": [
    {
-    "c": "BOS",
-    "r": "W",
-    "x": "115-100 en Bulls"
-   },
-   {
-    "c": "PHI",
+    "c": "HOU",
     "r": "L",
-    "x": "117-123 en Suns"
+    "x": "105-106 en Warriors"
    },
    {
-    "c": "PHI",
+    "c": "GSW",
     "r": "W",
-    "x": "128-85 en Kings"
+    "x": "106-105 vs Rockets"
    },
    {
-    "c": "LAL",
+    "c": "SAS",
     "r": "W",
-    "x": "131-113 vs Rockets"
+    "x": "115-93 en Hornets"
    },
    {
-    "c": "DET",
-    "r": "W",
-    "x": "115-97 vs Pelicans"
-   },
-   {
-    "c": "CHI",
+    "c": "CHA",
     "r": "L",
-    "x": "100-115 vs Celtics"
+    "x": "93-115 vs Spurs"
    },
    {
-    "c": "PHX",
+    "c": "ORL",
     "r": "W",
-    "x": "123-117 vs 76ers"
+    "x": "135-110 en Pacers"
+   },
+   {
+    "c": "IND",
+    "r": "L",
+    "x": "110-135 vs Magic"
+   },
+   {
+    "c": "LAC",
+    "r": "L",
+    "x": "123-135 en Cavaliers"
+   },
+   {
+    "c": "CLE",
+    "r": "W",
+    "x": "135-123 vs Clippers"
+   },
+   {
+    "c": "MIL",
+    "r": "L",
+    "x": "111-128 en Hawks"
+   },
+   {
+    "c": "ATL",
+    "r": "W",
+    "x": "128-111 vs Bucks"
+   },
+   {
+    "c": "DEN",
+    "r": "W",
+    "x": "123-114 en Timberwolves"
+   },
+   {
+    "c": "MIN",
+    "r": "L",
+    "x": "114-123 vs Nuggets"
+   },
+   {
+    "c": "BKN",
+    "r": "W",
+    "x": "129-105 en Kings"
    },
    {
     "c": "SAC",
     "r": "L",
-    "x": "85-128 vs 76ers"
+    "x": "105-129 vs Nets"
    },
    {
-    "c": "HOU",
-    "r": "L",
-    "x": "113-131 en Lakers"
+    "c": "LAL",
+    "r": "W",
+    "x": "116-111 en Pelicans"
    },
    {
     "c": "NOP",
     "r": "L",
-    "x": "97-115 en Pistons"
+    "x": "111-116 vs Lakers"
    },
    {
-    "c": "BKN",
+    "c": "MIA",
     "r": "L",
-    "x": "118-132 en Trail Blazers"
+    "x": "109-114 en Thunder"
    },
    {
-    "c": "POR",
+    "c": "OKC",
     "r": "W",
-    "x": "132-118 vs Nets"
+    "x": "114-109 vs Heat"
    },
    {
     "c": "NYK",
-    "r": "W",
-    "x": "115-111 en Jazz"
-   },
-   {
-    "c": "UTA",
     "r": "L",
-    "x": "111-115 vs Knicks"
+    "x": "102-121 en Suns"
    },
    {
-    "c": "WAS",
-    "r": "L",
-    "x": "100-113 en Raptors"
-   },
-   {
-    "c": "TOR",
+    "c": "PHX",
     "r": "W",
-    "x": "113-100 vs Wizards"
+    "x": "121-102 vs Knicks"
    }
   ]
  },
@@ -642,7 +631,7 @@
     "h": "River",
     "items": [
      {
-      "b": "Retegui, el nombre del día",
+      "b": "Retegui, consulta de River",
       "k": "panel",
       "s": "Según Diario Huarpe (31 de diciembre), River hizo una consulta formal por Mateo Retegui, de Al-Qadsiah, con un préstamo y opción de compra en estudio. Bolavip dice que el ofrecimiento salió del entorno del jugador y que todavía no hay negociación formal."
      },
@@ -763,9 +752,16 @@
    }
   ],
   "manana": {
-   "label": "viernes 1",
-   "note": "Sin partidos de argentinos, fútbol, motor o rugby de lo que seguís. La United Cup ya está en juego (ESPN y Disney+ Premium según La Brújula 24); Argentina debuta el sábado. La NBA aparece aparte.",
-   "rows": []
+   "label": "sábado 2",
+   "note": "Sin fútbol, motor ni rugby de lo que seguís. La NBA aparece aparte.",
+   "rows": [
+    {
+     "right": "Disney+ / TyC Sports",
+     "t": "20:30",
+     "what": "United Cup, Sídney: Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto",
+     "who": "Argentina vs Bélgica"
+    }
+   ]
   },
   "motor": [
    {
@@ -801,7 +797,7 @@
      {
       "b": "Sin partidos",
       "k": "panel",
-      "s": "No hay partidos conocidos del seleccionado de XV para lo que queda del año."
+      "s": "No hay partidos confirmados del seleccionado de XV por ahora."
      }
     ]
    },
@@ -823,12 +819,12 @@
      {
       "b": "Sábado 2, 20:30: Argentina vs Bélgica",
       "k": "panel",
-      "s": "En Sídney. Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. Por ESPN y Disney+ Premium según La Brújula 24; Diario Uno menciona TyC Sports."
+      "s": "En Sídney. Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. Por Disney+ según Infobae y TyC Sports según Diario Uno y Buenos Aires Herald."
      },
      {
       "b": "Lunes 4, desde las 03:30: Argentina vs España",
       "k": "panel",
-      "s": "Sierra vs Badosa, luego Etcheverry vs Jódar y el mixto. Horario mínimo previsto. Mismos canales informados para el torneo."
+      "s": "Sierra vs Badosa, Etcheverry vs Jódar y el mixto. Por Disney+ según Infobae y TyC Sports según Diario Uno."
      },
      {
       "b": "Dónde arrancan",
@@ -888,7 +884,7 @@
    }
   ]
  },
- "updated": "2026-12-31T19:30:00-03:00",
+ "updated": "2027-01-01T02:45:00-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -1032,7 +1028,7 @@
      19
     ],
     "NOP": [
-     7,
+     8,
      19
     ],
     "LAC": [
@@ -1041,17 +1037,10 @@
     ],
     "SAC": [
      3,
-     20
+     21
     ]
    },
    "partidos": [
-    [
-     "2026-12-13T23:00",
-     "NOP",
-     122,
-     "SAC",
-     110
-    ],
     [
      "2026-12-14T21:00",
      "PHI",
@@ -1905,6 +1894,41 @@
      111,
      "ATL",
      128
+    ],
+    [
+     "2026-12-31T23:59",
+     "DEN",
+     123,
+     "MIN",
+     114
+    ],
+    [
+     "2026-12-31T23:59",
+     "BKN",
+     129,
+     "SAC",
+     105
+    ],
+    [
+     "2026-12-31T23:59",
+     "LAL",
+     116,
+     "NOP",
+     111
+    ],
+    [
+     "2026-12-31T23:59",
+     "MIA",
+     109,
+     "OKC",
+     114
+    ],
+    [
+     "2026-12-31T23:59",
+     "NYK",
+     102,
+     "PHX",
+     121
     ]
    ]
   },
