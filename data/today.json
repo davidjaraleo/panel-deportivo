@@ -51,7 +51,7 @@
    },
    {
     "b": "Tenis",
-    "s": "Argentina debuta en la United Cup mañana, sábado 2, a las 20:30 ante Bélgica. Por Disney+ según Infobae y TyC Sports según Diario Uno."
+    "s": "Argentina debuta en la United Cup mañana, sábado 2, a las 20:30 ante Bélgica. Por ESPN y Disney+."
    },
    {
     "b": "Deportivo Morón",
@@ -800,7 +800,7 @@
      "who": "Estados Unidos vs Kazajistán"
     },
     {
-     "right": "Disney+ / TyC Sports",
+     "right": "ESPN / Disney+",
      "t": "20:30",
      "what": "United Cup, Sídney: Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto",
      "who": "Argentina vs Bélgica"
@@ -900,7 +900,7 @@
      {
       "b": "Sábado 2, 20:30: Argentina vs Bélgica",
       "k": "panel",
-      "s": "En Sídney. Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. Por Disney+ según Infobae y TyC Sports según Diario Uno y Buenos Aires Herald."
+      "s": "En Sídney. Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. Por ESPN y Disney+ según Diario Uno; Infobae también indica Disney+."
      },
      {
       "b": "Lunes 4, desde las 03:30: Argentina vs España",
@@ -926,7 +926,7 @@
    }
   ]
  },
- "updated": "2027-01-01T08:55:00-03:00",
+ "updated": "2027-01-01T19:27:47-03:00",
  "v": 1,
  "forma": {
   "river": [
