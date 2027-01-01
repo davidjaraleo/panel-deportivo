@@ -1,8 +1,41 @@
 {
  "dateLabel": "Viernes 1 de enero de 2027",
  "hoy": {
-  "events": [],
-  "note": "Primer día del año: de lo que seguís hoy solo hay NBA, desde las 19:00. La United Cup ya se juega, pero Argentina debuta mañana.",
+  "events": [
+   {
+    "chips": [
+     {
+      "k": "espn",
+      "x": "Disney+"
+     }
+    ],
+    "dur": 300,
+    "k": "ev",
+    "sport": "ten",
+    "st": "sched",
+    "sub": "Arthur Fils (6° ATP) vs Arthur Fery, según la programación previa. El horario es el de inicio de la serie.",
+    "t": "2027-01-01T20:30:00-03:00",
+    "tag": "United Cup · Sídney",
+    "title": "Francia vs Gran Bretaña"
+   },
+   {
+    "chips": [
+     {
+      "k": "espn",
+      "x": "Disney+"
+     }
+    ],
+    "dur": 300,
+    "k": "ev",
+    "sport": "ten",
+    "st": "sched",
+    "sub": "Flavio Cobolli (7° ATP) vs Holger Rune, según la programación previa. El horario es el de inicio de la serie.",
+    "t": "2027-01-01T23:00:00-03:00",
+    "tag": "United Cup · Perth",
+    "title": "Italia vs Dinamarca"
+   }
+  ],
+  "note": "Primer día del año: NBA desde las 19:00 y, en tenis, United Cup con Fils desde las 20:30 y Cobolli desde las 23:00. Argentina debuta mañana.",
   "off": [
    {
     "b": "Real Madrid",
@@ -22,7 +55,7 @@
    },
    {
     "b": "Deportivo Morón",
-    "s": "Jugará con Instituto en 32avos de la Copa Argentina 2027. Fecha sin confirmar."
+    "s": "Debuta en la Primera Nacional 2027 ante Excursionistas, de visitante. Fecha sin confirmar. En Copa Argentina enfrentará a Instituto."
    },
    {
     "b": "Colapinto y Duerksen",
@@ -255,7 +288,7 @@
     "L"
    ]
   },
-  "note": "Anoche terminaron los diez partidos del jueves 31. Hoy hay seis, desde las 19:00. Todo por League Pass; Spurs en Wizards, Magic en Pistons y Mavericks en Rockets van además por NBA TV. Horarios en hora argentina.",
+  "note": "Anoche terminaron los diez partidos del jueves 31. Hoy hay seis, desde las 19:00. Todo por League Pass; Spurs en Wizards, Magic en Pistons y Mavericks en Rockets van además por NBA TV. En la medianoche del sábado al domingo juegan Celtics en Trail Blazers (00:00, NBA TV). Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
@@ -739,6 +772,11 @@
     "h": "Deportivo Morón",
     "items": [
      {
+      "b": "Primera Nacional 2027: Zona A",
+      "k": "panel",
+      "s": "Según Solo Ascenso, Morón debuta de visitante ante Excursionistas y en la fecha 2 recibe a San Martín de San Juan. El interzonal es con Estudiantes. Fechas, horarios y canales sin confirmar."
+     },
+     {
       "b": "Elecciones en el club",
       "k": "panel",
       "s": "Según Diario Anticipos, Juan Carlos Pini ganó las elecciones del 20 de diciembre y seguirá como presidente en 2027-2029. Walter Otta continuaría como entrenador."
@@ -755,6 +793,12 @@
    "label": "sábado 2",
    "note": "Sin fútbol, motor ni rugby de lo que seguís. La NBA aparece aparte.",
    "rows": [
+    {
+     "right": "Disney+",
+     "t": "06:00",
+     "what": "United Cup, Perth: Shelton (4° ATP) vs Shevchenko, según la programación previa",
+     "who": "Estados Unidos vs Kazajistán"
+    },
     {
      "right": "Disney+ / TyC Sports",
      "t": "20:30",
@@ -814,6 +858,43 @@
   ],
   "tenis": [
    {
+    "h": "Top 10 en la United Cup hoy",
+    "items": [
+     {
+      "chips": [
+       {
+        "k": "espn",
+        "x": "Disney+"
+       }
+      ],
+      "dur": 300,
+      "k": "ev",
+      "sport": "ten",
+      "st": "sched",
+      "sub": "Arthur Fils (6° ATP) vs Arthur Fery, según la programación previa. El horario es el de inicio de la serie.",
+      "t": "2027-01-01T20:30:00-03:00",
+      "tag": "United Cup · Sídney",
+      "title": "Francia vs Gran Bretaña"
+     },
+     {
+      "chips": [
+       {
+        "k": "espn",
+        "x": "Disney+"
+       }
+      ],
+      "dur": 300,
+      "k": "ev",
+      "sport": "ten",
+      "st": "sched",
+      "sub": "Flavio Cobolli (7° ATP) vs Holger Rune, según la programación previa. El horario es el de inicio de la serie.",
+      "t": "2027-01-01T23:00:00-03:00",
+      "tag": "United Cup · Perth",
+      "title": "Italia vs Dinamarca"
+     }
+    ]
+   },
+   {
     "h": "Argentina en la United Cup",
     "items": [
      {
@@ -832,59 +913,20 @@
       "s": "Según Infobae: F. Cerúndolo en Adelaida; Etcheverry en la United Cup; Tirante y Báez en Brisbane; Navone, J. M. Cerúndolo y Ugo Carabelli en Auckland. El Australian Open empieza el 17 de enero. Canal sin confirmar."
      },
      {
+      "b": "Top 10 ATP",
+      "k": "panel",
+      "s": "1 Zverev, 2 Sinner, 3 Alcaraz, 4 Shelton, 5 Medvedev, 6 Fils, 7 Cobolli, 8 Tiafoe, 9 Fritz, 10 Jodar (lista del 21 de diciembre). Argentinos mejor ubicados: F. Cerúndolo 20° y Etcheverry 29°."
+     },
+     {
       "b": "Sinner, en duda para Australia",
       "k": "panel",
       "s": "Según EFE (25 de diciembre), Sinner se operó la rodilla el 24 de noviembre y su estado de cara al Abierto de Australia es una incógnita."
      }
     ]
-   },
-   {
-    "h": "Six Kings Slam (exhibición)",
-    "items": [
-     {
-      "b": "Musetti, campeón",
-      "k": "callout",
-      "s": "Le ganó la final a Djokovic. Alcaraz fue tercero tras vencer a Zverev. Exhibición, no suma puntos ATP."
-     },
-     {
-      "chips": [
-       {
-        "k": "unk",
-        "x": "Netflix"
-       }
-      ],
-      "dur": 100,
-      "k": "ev",
-      "res": "6-2, 5-7, 7-6(4)",
-      "sport": "ten",
-      "st": "final",
-      "sub": "Campeón Musetti.",
-      "t": "2026-12-30T15:30:00-03:00",
-      "tag": "Miércoles 30 · final",
-      "title": "Musetti vs Djokovic"
-     },
-     {
-      "chips": [
-       {
-        "k": "unk",
-        "x": "Netflix"
-       }
-      ],
-      "dur": 100,
-      "k": "ev",
-      "res": "6-3, 6-1",
-      "sport": "ten",
-      "st": "final",
-      "sub": "Ganó Alcaraz en 49 minutos.",
-      "t": "2026-12-30T13:30:00-03:00",
-      "tag": "Miércoles 30 · tercer puesto",
-      "title": "Alcaraz vs Zverev"
-     }
-    ]
    }
   ]
  },
- "updated": "2027-01-01T02:45:00-03:00",
+ "updated": "2027-01-01T08:55:00-03:00",
  "v": 1,
  "forma": {
   "river": [
