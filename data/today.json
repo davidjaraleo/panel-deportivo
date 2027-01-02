@@ -12,8 +12,8 @@
     "dur": 300,
     "k": "ev",
     "sport": "ten",
-    "st": "sched",
-    "sub": "Ben Shelton (4° ATP) vs Shevchenko y Gauff vs Putintseva, según la programación previa. El horario es el de inicio de la serie.",
+    "st": "live",
+    "sub": "Gauff vs Putintseva y Ben Shelton (4° ATP) vs Shevchenko, más el mixto. Por horario ya empezó; todavía sin resultado verificado.",
     "t": "2027-01-02T06:00:00-03:00",
     "tag": "United Cup · Perth",
     "title": "Estados Unidos vs Kazajistán"
@@ -641,6 +641,11 @@
     "h": "River",
     "items": [
      {
+      "b": "Oferta formal por Montoro",
+      "k": "panel",
+      "s": "Según El Día (2 de enero), River ofreció unos 10 millones de dólares por un alto porcentaje del pase de Álvaro Montoro y espera la respuesta de Botafogo. No hay acuerdo."
+     },
+     {
       "b": "Retegui, consulta de River",
       "k": "panel",
       "s": "Según Diario Huarpe (31 de diciembre), River hizo una consulta formal por Mateo Retegui, de Al-Qadsiah, con un préstamo y opción de compra en estudio. Bolavip dice que el ofrecimiento salió del entorno del jugador y que todavía no hay negociación formal."
@@ -648,7 +653,7 @@
      {
       "b": "Otros nombres",
       "k": "panel",
-      "s": "Según Bolavip (30 de diciembre): Montoro dio el visto bueno para negociar la compra de un porcentaje de su ficha, siguen de cerca a Gastón Ávila (Ajax) y hubo charlas por Álex Arce. Nada oficial del club."
+      "s": "Según Bolavip (30 de diciembre), siguen de cerca a Gastón Ávila (Ajax) y hubo charlas por Álex Arce. Nada oficial del club."
      },
      {
       "b": "Posibles salidas",
@@ -748,6 +753,11 @@
    {
     "h": "Deportivo Morón",
     "items": [
+     {
+      "b": "14 refuerzos",
+      "k": "panel",
+      "s": "Según Solo Ascenso (2 de enero): Finochietto, Correa, Mercado, Nievas, Volpe, Ortiz, Elías Martínez, Pereira, Romero, Rojas, Acosta, Alastra, Tomás Rodríguez y Rivas. Se fueron 19 jugadores."
+     },
      {
       "b": "Primera Nacional 2027: Zona A",
       "k": "panel",
@@ -853,8 +863,8 @@
       "dur": 300,
       "k": "ev",
       "sport": "ten",
-      "st": "sched",
-      "sub": "Ben Shelton (4° ATP) vs Shevchenko y Gauff vs Putintseva, según la programación previa. El horario es el de inicio de la serie.",
+      "st": "live",
+      "sub": "Gauff vs Putintseva y Ben Shelton (4° ATP) vs Shevchenko, más el mixto. Por horario ya empezó; todavía sin resultado verificado.",
       "t": "2027-01-02T06:00:00-03:00",
       "tag": "United Cup · Perth",
       "title": "Estados Unidos vs Kazajistán"
@@ -868,11 +878,12 @@
       ],
       "dur": 300,
       "k": "ev",
+      "res": "0-3",
       "sport": "ten",
-      "st": "live",
-      "sub": "Tauson venció a Cocciaretto 6-4, 1-6, 6-3 (Dinamarca 1-0). Sin resultado todavía de Cobolli (7° ATP) vs Rune ni del mixto.",
+      "st": "final",
+      "sub": "Tauson venció a Cocciaretto 6-4, 1-6, 6-3; Rune a Cobolli (7° ATP) 6-4, 7-6; y Tauson/Rune ganaron el mixto 4-6, 6-4, 10-8.",
       "t": "2027-01-01T23:00:00-03:00",
-      "tag": "United Cup · Perth",
+      "tag": "United Cup · Perth · viernes 1",
       "title": "Italia vs Dinamarca"
      },
      {
@@ -926,7 +937,7 @@
    }
   ]
  },
- "updated": "2027-01-02T02:42:16-03:00",
+ "updated": "2027-01-02T08:51:36-03:00",
  "v": 1,
  "forma": {
   "river": [
