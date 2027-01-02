@@ -1,5 +1,5 @@
 {
- "dateLabel": "Viernes 1 de enero de 2027",
+ "dateLabel": "Sábado 2 de enero de 2027",
  "hoy": {
   "events": [
    {
@@ -13,45 +13,41 @@
     "k": "ev",
     "sport": "ten",
     "st": "sched",
-    "sub": "Arthur Fils (6° ATP) vs Arthur Fery, según la programación previa. El horario es el de inicio de la serie.",
-    "t": "2027-01-01T20:30:00-03:00",
-    "tag": "United Cup · Sídney",
-    "title": "Francia vs Gran Bretaña"
+    "sub": "Ben Shelton (4° ATP) vs Shevchenko y Gauff vs Putintseva, según la programación previa. El horario es el de inicio de la serie.",
+    "t": "2027-01-02T06:00:00-03:00",
+    "tag": "United Cup · Perth",
+    "title": "Estados Unidos vs Kazajistán"
    },
    {
     "chips": [
      {
       "k": "espn",
-      "x": "Disney+"
+      "x": "ESPN / Disney+"
      }
     ],
     "dur": 300,
     "k": "ev",
     "sport": "ten",
     "st": "sched",
-    "sub": "Flavio Cobolli (7° ATP) vs Holger Rune, según la programación previa. El horario es el de inicio de la serie.",
-    "t": "2027-01-01T23:00:00-03:00",
-    "tag": "United Cup · Perth",
-    "title": "Italia vs Dinamarca"
+    "sub": "Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. El horario es el de inicio de la serie.",
+    "t": "2027-01-02T20:30:00-03:00",
+    "tag": "United Cup · Sídney",
+    "title": "Argentina vs Bélgica"
    }
   ],
-  "note": "Primer día del año: NBA desde las 19:00 y, en tenis, United Cup con Fils desde las 20:30 y Cobolli desde las 23:00. Argentina debuta mañana.",
+  "note": "Debut argentino en la United Cup a las 20:30. La NBA arranca a las 15:00 y aparece aparte.",
   "off": [
    {
     "b": "Real Madrid",
-    "s": "Parón invernal. Próximo: domingo 3 de enero vs Getafe, 12:15, por ESPN y Disney+."
+    "s": "Mañana, domingo 3, vs Getafe, 12:15, por ESPN y Disney+."
    },
    {
     "b": "Como",
-    "s": "Próximo: domingo 3 de enero vs Lecce, 11:00, por ESPN 2 y Disney+ Premium."
+    "s": "Mañana, domingo 3, vs Lecce, 11:00, por ESPN 2 y Disney+ Premium."
    },
    {
     "b": "River",
     "s": "De vacaciones. La pretemporada arranca en los próximos días. Canal sin confirmar."
-   },
-   {
-    "b": "Tenis",
-    "s": "Argentina debuta en la United Cup mañana, sábado 2, a las 20:30 ante Bélgica. Por ESPN y Disney+."
    },
    {
     "b": "Deportivo Morón",
@@ -73,8 +69,8 @@
  },
  "nba": {
   "callout": {
-   "b": "Lakers 116-111 a Pelicans; Thunder 114-109 a Heat",
-   "s": "Suns venció 121-102 a Knicks, Nuggets 123-114 a Timberwolves y Nets 129-105 a Kings. Warriors había ganado 106-105 a Rockets."
+   "b": "Spurs 120-101 a Wizards; Celtics 121-107 a Jazz",
+   "s": "Además: Raptors 130-95 a Clippers, Pistons 119-104 a Magic, 76ers 113-101 a Bucks y Mavericks 114-104 a Rockets."
   },
   "form": {
    "ATL": [
@@ -127,8 +123,8 @@
     "W"
    ],
    "DET": [
-    "W",
     "L",
+    "W",
     "W",
     "W",
     "W"
@@ -141,8 +137,8 @@
     "W"
    ],
    "HOU": [
-    "L",
     "W",
+    "L",
     "L",
     "L",
     "L"
@@ -155,7 +151,7 @@
     "L"
    ],
    "LAC": [
-    "W",
+    "L",
     "L",
     "L",
     "L",
@@ -218,18 +214,18 @@
     "W"
    ],
    "ORL": [
+    "W",
+    "W",
     "L",
+    "W",
+    "L"
+   ],
+   "PHI": [
+    "W",
     "W",
     "W",
     "L",
     "W"
-   ],
-   "PHI": [
-    "L",
-    "W",
-    "W",
-    "W",
-    "L"
    ],
    "PHX": [
     "L",
@@ -269,42 +265,42 @@
    "TOR": [
     "L",
     "L",
-    "L",
+    "W",
     "W",
     "W"
    ],
    "UTA": [
-    "L",
     "W",
     "L",
     "W",
+    "L",
     "L"
    ],
    "WAS": [
-    "W",
     "L",
     "W",
+    "L",
     "L",
     "L"
    ]
   },
-  "note": "Anoche terminaron los diez partidos del jueves 31. Hoy hay seis, desde las 19:00. Todo por League Pass; Spurs en Wizards, Magic en Pistons y Mavericks en Rockets van además por NBA TV. En la medianoche del sábado al domingo juegan Celtics en Trail Blazers (00:00, NBA TV). Horarios en hora argentina.",
+  "note": "Anoche terminaron los seis partidos del viernes 1. Hoy hay nueve, desde las 15:00. Todo por League Pass; Knicks en Nuggets y Mavericks en Hawks van además por NBA TV. A las 00:00 (noche del sábado al domingo) juegan Celtics en Trail Blazers, por NBA TV. Horarios en hora argentina.",
   "stand": {
    "Este": [
     {
      "c": "BOS",
      "l": 8,
-     "w": 25
+     "w": 26
     },
     {
      "c": "PHI",
      "l": 12,
-     "w": 22
+     "w": 23
     },
     {
      "c": "DET",
      "l": 13,
-     "w": 20
+     "w": 21
     },
     {
      "c": "ATL",
@@ -318,7 +314,7 @@
     },
     {
      "c": "ORL",
-     "l": 15,
+     "l": 16,
      "w": 18
     },
     {
@@ -337,12 +333,12 @@
      "w": 15
     },
     {
-     "c": "CHA",
+     "c": "TOR",
      "l": 19,
-     "w": 14
+     "w": 15
     },
     {
-     "c": "TOR",
+     "c": "CHA",
      "l": 19,
      "w": 14
     },
@@ -358,12 +354,12 @@
     },
     {
      "c": "WAS",
-     "l": 22,
+     "l": 23,
      "w": 12
     },
     {
      "c": "MIL",
-     "l": 30,
+     "l": 31,
      "w": 5
     }
    ],
@@ -371,7 +367,7 @@
     {
      "c": "SAS",
      "l": 6,
-     "w": 30
+     "w": 31
     },
     {
      "c": "LAL",
@@ -379,14 +375,14 @@
      "w": 26
     },
     {
-     "c": "HOU",
-     "l": 11,
-     "w": 22
-    },
-    {
      "c": "DAL",
      "l": 11,
-     "w": 20
+     "w": 21
+    },
+    {
+     "c": "HOU",
+     "l": 12,
+     "w": 22
     },
     {
      "c": "MIN",
@@ -425,7 +421,7 @@
     },
     {
      "c": "UTA",
-     "l": 25,
+     "l": 26,
      "w": 9
     },
     {
@@ -435,7 +431,7 @@
     },
     {
      "c": "LAC",
-     "l": 27,
+     "l": 28,
      "w": 6
     },
     {
@@ -446,50 +442,6 @@
    ]
   },
   "today": [
-   {
-    "a": "SAS",
-    "ch": "ntv",
-    "h": "WAS",
-    "st": "sched",
-    "t": "2027-01-01T19:00:00-03:00"
-   },
-   {
-    "a": "LAC",
-    "ch": "lp",
-    "h": "TOR",
-    "st": "sched",
-    "t": "2027-01-01T21:30:00-03:00"
-   },
-   {
-    "a": "ORL",
-    "ch": "ntv",
-    "h": "DET",
-    "st": "sched",
-    "t": "2027-01-01T21:30:00-03:00"
-   },
-   {
-    "a": "PHI",
-    "ch": "lp",
-    "h": "MIL",
-    "st": "sched",
-    "t": "2027-01-01T22:00:00-03:00"
-   },
-   {
-    "a": "DAL",
-    "ch": "ntv",
-    "h": "HOU",
-    "st": "sched",
-    "t": "2027-01-01T22:30:00-03:00"
-   },
-   {
-    "a": "BOS",
-    "ch": "lp",
-    "h": "UTA",
-    "st": "sched",
-    "t": "2027-01-01T23:30:00-03:00"
-   }
-  ],
-  "tomorrow": [
    {
     "a": "CLE",
     "ch": "lp",
@@ -554,106 +506,131 @@
     "t": "2027-01-02T23:00:00-03:00"
    }
   ],
+  "tomorrow": [
+   {
+    "a": "BOS",
+    "ch": "ntv",
+    "h": "POR",
+    "st": "sched",
+    "t": "2027-01-03T00:00:00-03:00"
+   },
+   {
+    "a": "DET",
+    "ch": "lp",
+    "h": "DEN",
+    "st": "sched",
+    "t": "2027-01-03T19:00:00-03:00"
+   },
+   {
+    "a": "CHA",
+    "ch": "lp",
+    "h": "MIL",
+    "st": "sched",
+    "t": "2027-01-03T19:30:00-03:00"
+   },
+   {
+    "a": "MEM",
+    "ch": "lp",
+    "h": "ORL",
+    "st": "sched",
+    "t": "2027-01-03T20:00:00-03:00"
+   },
+   {
+    "a": "LAL",
+    "ch": "lp",
+    "h": "TOR",
+    "st": "sched",
+    "t": "2027-01-03T21:00:00-03:00"
+   },
+   {
+    "a": "LAC",
+    "ch": "lp",
+    "h": "WAS",
+    "st": "sched",
+    "t": "2027-01-03T21:00:00-03:00"
+   },
+   {
+    "a": "CLE",
+    "ch": "lp",
+    "h": "HOU",
+    "st": "sched",
+    "t": "2027-01-03T21:00:00-03:00"
+   },
+   {
+    "a": "SAS",
+    "ch": "ntv",
+    "h": "MIN",
+    "st": "sched",
+    "t": "2027-01-03T21:00:00-03:00"
+   },
+   {
+    "a": "SAC",
+    "ch": "lp",
+    "h": "OKC",
+    "st": "sched",
+    "t": "2027-01-03T22:00:00-03:00"
+   }
+  ],
   "yesterday": [
-   {
-    "c": "HOU",
-    "r": "L",
-    "x": "105-106 en Warriors"
-   },
-   {
-    "c": "GSW",
-    "r": "W",
-    "x": "106-105 vs Rockets"
-   },
    {
     "c": "SAS",
     "r": "W",
-    "x": "115-93 en Hornets"
+    "x": "120-101 en Wizards"
    },
    {
-    "c": "CHA",
+    "c": "WAS",
     "r": "L",
-    "x": "93-115 vs Spurs"
-   },
-   {
-    "c": "ORL",
-    "r": "W",
-    "x": "135-110 en Pacers"
-   },
-   {
-    "c": "IND",
-    "r": "L",
-    "x": "110-135 vs Magic"
+    "x": "101-120 vs Spurs"
    },
    {
     "c": "LAC",
     "r": "L",
-    "x": "123-135 en Cavaliers"
+    "x": "95-130 en Raptors"
    },
    {
-    "c": "CLE",
+    "c": "TOR",
     "r": "W",
-    "x": "135-123 vs Clippers"
+    "x": "130-95 vs Clippers"
+   },
+   {
+    "c": "ORL",
+    "r": "L",
+    "x": "104-119 en Pistons"
+   },
+   {
+    "c": "DET",
+    "r": "W",
+    "x": "119-104 vs Magic"
+   },
+   {
+    "c": "PHI",
+    "r": "W",
+    "x": "113-101 en Bucks"
    },
    {
     "c": "MIL",
     "r": "L",
-    "x": "111-128 en Hawks"
+    "x": "101-113 vs 76ers"
    },
    {
-    "c": "ATL",
+    "c": "DAL",
     "r": "W",
-    "x": "128-111 vs Bucks"
+    "x": "114-104 en Rockets"
    },
    {
-    "c": "DEN",
-    "r": "W",
-    "x": "123-114 en Timberwolves"
-   },
-   {
-    "c": "MIN",
+    "c": "HOU",
     "r": "L",
-    "x": "114-123 vs Nuggets"
+    "x": "104-114 vs Mavericks"
    },
    {
-    "c": "BKN",
+    "c": "BOS",
     "r": "W",
-    "x": "129-105 en Kings"
+    "x": "121-107 en Jazz"
    },
    {
-    "c": "SAC",
+    "c": "UTA",
     "r": "L",
-    "x": "105-129 vs Nets"
-   },
-   {
-    "c": "LAL",
-    "r": "W",
-    "x": "116-111 en Pelicans"
-   },
-   {
-    "c": "NOP",
-    "r": "L",
-    "x": "111-116 vs Lakers"
-   },
-   {
-    "c": "MIA",
-    "r": "L",
-    "x": "109-114 en Thunder"
-   },
-   {
-    "c": "OKC",
-    "r": "W",
-    "x": "114-109 vs Heat"
-   },
-   {
-    "c": "NYK",
-    "r": "L",
-    "x": "102-121 en Suns"
-   },
-   {
-    "c": "PHX",
-    "r": "W",
-    "x": "121-102 vs Knicks"
+    "x": "107-121 vs Celtics"
    }
   ]
  },
@@ -790,20 +767,26 @@
    }
   ],
   "manana": {
-   "label": "sábado 2",
-   "note": "Sin fútbol, motor ni rugby de lo que seguís. La NBA aparece aparte.",
+   "label": "domingo 3",
+   "note": "Argentina vuelve a jugar el lunes 4 desde las 03:30 ante España. La NBA aparece aparte.",
    "rows": [
     {
      "right": "Disney+",
      "t": "06:00",
-     "what": "United Cup, Perth: Shelton (4° ATP) vs Shevchenko, según la programación previa",
-     "who": "Estados Unidos vs Kazajistán"
+     "what": "United Cup, Perth: Cobolli (7° ATP) vs Auger-Aliassime, según la programación previa",
+     "who": "Canadá vs Italia"
+    },
+    {
+     "right": "ESPN 2 / Disney+",
+     "t": "11:00",
+     "what": "Serie A",
+     "who": "Como vs Lecce"
     },
     {
      "right": "ESPN / Disney+",
-     "t": "20:30",
-     "what": "United Cup, Sídney: Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto",
-     "who": "Argentina vs Bélgica"
+     "t": "12:15",
+     "what": "LaLiga",
+     "who": "Real Madrid vs Getafe"
     }
    ]
   },
@@ -858,7 +841,7 @@
   ],
   "tenis": [
    {
-    "h": "Top 10 en la United Cup hoy",
+    "h": "Top 10 en la United Cup",
     "items": [
      {
       "chips": [
@@ -871,10 +854,10 @@
       "k": "ev",
       "sport": "ten",
       "st": "sched",
-      "sub": "Arthur Fils (6° ATP) vs Arthur Fery, según la programación previa. El horario es el de inicio de la serie.",
-      "t": "2027-01-01T20:30:00-03:00",
-      "tag": "United Cup · Sídney",
-      "title": "Francia vs Gran Bretaña"
+      "sub": "Ben Shelton (4° ATP) vs Shevchenko y Gauff vs Putintseva, según la programación previa. El horario es el de inicio de la serie.",
+      "t": "2027-01-02T06:00:00-03:00",
+      "tag": "United Cup · Perth",
+      "title": "Estados Unidos vs Kazajistán"
      },
      {
       "chips": [
@@ -886,11 +869,28 @@
       "dur": 300,
       "k": "ev",
       "sport": "ten",
-      "st": "sched",
-      "sub": "Flavio Cobolli (7° ATP) vs Holger Rune, según la programación previa. El horario es el de inicio de la serie.",
+      "st": "live",
+      "sub": "Tauson venció a Cocciaretto 6-4, 1-6, 6-3 (Dinamarca 1-0). Sin resultado todavía de Cobolli (7° ATP) vs Rune ni del mixto.",
       "t": "2027-01-01T23:00:00-03:00",
       "tag": "United Cup · Perth",
       "title": "Italia vs Dinamarca"
+     },
+     {
+      "chips": [
+       {
+        "k": "espn",
+        "x": "Disney+"
+       }
+      ],
+      "dur": 300,
+      "k": "ev",
+      "res": "0-3",
+      "sport": "ten",
+      "st": "final",
+      "sub": "Raducanu venció a Parry, Fery a Blancaneaux (reemplazo de Fils, enfermo) 6-0 6-0 y Gran Bretaña ganó también el mixto.",
+      "t": "2027-01-01T20:30:00-03:00",
+      "tag": "United Cup · Sídney · viernes 1",
+      "title": "Francia vs Gran Bretaña"
      }
     ]
    },
@@ -898,7 +898,7 @@
     "h": "Argentina en la United Cup",
     "items": [
      {
-      "b": "Sábado 2, 20:30: Argentina vs Bélgica",
+      "b": "Hoy, 20:30: Argentina vs Bélgica",
       "k": "panel",
       "s": "En Sídney. Etcheverry vs Blockx, Sierra vs Mertens y dobles mixto. Por ESPN y Disney+ según Diario Uno; Infobae también indica Disney+."
      },
@@ -926,7 +926,7 @@
    }
   ]
  },
- "updated": "2027-01-01T19:27:47-03:00",
+ "updated": "2027-01-02T02:42:16-03:00",
  "v": 1,
  "forma": {
   "river": [
@@ -962,7 +962,7 @@
   "nba": {
    "base": {
     "BOS": [
-     17,
+     18,
      8
     ],
     "MIA": [
@@ -971,7 +971,7 @@
     ],
     "PHI": [
      18,
-     8
+     9
     ],
     "ATL": [
      15,
@@ -979,14 +979,14 @@
     ],
     "DET": [
      15,
-     10
+     11
     ],
     "ORL": [
-     12,
+     13,
      11
     ],
     "NYK": [
-     13,
+     14,
      12
     ],
     "CLE": [
@@ -1007,7 +1007,7 @@
     ],
     "TOR": [
      10,
-     15
+     16
     ],
     "BKN": [
      9,
@@ -1015,14 +1015,14 @@
     ],
     "WAS": [
      9,
-     16
+     17
     ],
     "MIL": [
      5,
-     21
+     22
     ],
     "SAS": [
-     22,
+     23,
      5
     ],
     "LAL": [
@@ -1031,18 +1031,18 @@
     ],
     "HOU": [
      19,
-     6
+     7
     ],
     "MEM": [
      18,
      9
     ],
     "MIN": [
-     19,
+     20,
      7
     ],
     "DAL": [
-     13,
+     14,
      10
     ],
     "DEN": [
@@ -1062,12 +1062,12 @@
      12
     ],
     "PHX": [
-     11,
+     12,
      14
     ],
     "UTA": [
      7,
-     19
+     20
     ],
     "NOP": [
      8,
@@ -1084,41 +1084,6 @@
    },
    "partidos": [
     [
-     "2026-12-14T21:00",
-     "PHI",
-     101,
-     "ORL",
-     133
-    ],
-    [
-     "2026-12-14T21:30",
-     "WAS",
-     103,
-     "BOS",
-     134
-    ],
-    [
-     "2026-12-14T22:00",
-     "MIL",
-     104,
-     "DAL",
-     119
-    ],
-    [
-     "2026-12-14T22:30",
-     "NYK",
-     113,
-     "HOU",
-     107
-    ],
-    [
-     "2026-12-14T23:00",
-     "MIN",
-     119,
-     "UTA",
-     115
-    ],
-    [
      "2026-12-16T01:00",
      "DEN",
      120,
@@ -1134,13 +1099,6 @@
     ],
     [
      "2026-12-16T21:00",
-     "PHX",
-     120,
-     "DET",
-     108
-    ],
-    [
-     "2026-12-16T21:00",
      "CLE",
      130,
      "ORL",
@@ -1152,13 +1110,6 @@
      124,
      "BKN",
      118
-    ],
-    [
-     "2026-12-16T21:30",
-     "SAS",
-     106,
-     "TOR",
-     93
     ],
     [
      "2026-12-16T22:00",
@@ -1971,6 +1922,48 @@
      102,
      "PHX",
      121
+    ],
+    [
+     "2027-01-01T23:59",
+     "SAS",
+     120,
+     "WAS",
+     101
+    ],
+    [
+     "2027-01-01T23:59",
+     "LAC",
+     95,
+     "TOR",
+     130
+    ],
+    [
+     "2027-01-01T23:59",
+     "ORL",
+     104,
+     "DET",
+     119
+    ],
+    [
+     "2027-01-01T23:59",
+     "PHI",
+     113,
+     "MIL",
+     101
+    ],
+    [
+     "2027-01-01T23:59",
+     "DAL",
+     114,
+     "HOU",
+     104
+    ],
+    [
+     "2027-01-01T23:59",
+     "BOS",
+     121,
+     "UTA",
+     107
     ]
    ]
   },
